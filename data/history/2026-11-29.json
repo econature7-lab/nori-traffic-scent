@@ -1,0 +1,276 @@
+{
+  "date": "2026-11-29",
+  "issue": {
+    "no": 21,
+    "label": "No.21 (11.29)",
+    "date": "2026-11-29"
+  },
+  "generated_at": "2026-11-29T03:14:34+09:00",
+  "brief": {
+    "no": "No.21",
+    "date": "2026-11-29",
+    "label": "11.29",
+    "weekday": "일",
+    "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워 · 줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'의 진화 · 고령층 부동산 자산은 많은데 현금은 부족… 노후 자금 관리 실",
+    "lead": "IT·AI에서는 '줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '고령층 부동산 자산은 많은데 현금은 부족… …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261129002400109",
+        "img": "https://img.yna.co.kr/photo/etc/epa/2026/04/29/PEP20260429070001009_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "부동산·정책",
+        "title": "고령층 부동산 자산은 많은데 현금은 부족… 노후 자금 관리 실패",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/11/29/NVZH244P4ZHEHENW3CKNFWWBCU/",
+        "img": "https://www.chosun.com/resizer/v2/XF25M4HVZZG53OFNXCQTBKFNWU.png?auth=e6dbe1c75019f9320a0d4072fbfcc56aaecbc73f6b21f53932ff92ef1ff41875&smart=true&width=1920&height=1080"
+      },
+      {
+        "rank": 3,
+        "label": "IT·AI",
+        "title": "줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'의 진화",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261127000283",
+        "img": "https://img.etnews.com/news/article/2026/11/27/news-p.v1.20261127.470148f89c354bc68fbd1a10ae336dbb_P1.png"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "인터넷·예매 앱 없던 시절… 손으로 그린 ‘극장 간판’에 발길 멈췄다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/2026/11/29/DKFXYFCESJG5RMTNVGODBBUEJ4/",
+        "img": "https://www.chosun.com/resizer/v2/Q2BUWYPM3BAFVOMEHKA54EJWTU.jpg?auth=330829256eef43302ffe50feef410fa7bf854b3df5bd435e53e3fcb5f04e8aba&smart=true&width=2560&height=1707"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "고물가에 체류비 눈덩이…뉴욕 강풍탓 발묶인 거리악단에 일어난 기적",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12220780",
+        "img": "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.578ec7725a6d4cf8beac35371564283f_R.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 추락하는 이란 리알화…사상 최저치 또 갈아치워 이어서 '고물가에 체류비 눈덩이…뉴욕 강풍탓 발묶인 거리악단에 일어난 기적', '[속보] 로또 1등 16명, 17억6천만원씩… ‘9, 19, 23, 28'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261129002400109"
+          },
+          {
+            "text": "고물가에 체류비 눈덩이…뉴욕 강풍탓 발묶인 거리악단에 일어난 기적",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12220780"
+          },
+          {
+            "text": "[속보] 로또 1등 16명, 17억6천만원씩… ‘9, 19, 23, 28, 33, 44’",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12220771"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'의 진화",
+        "body": "전자신문·연합뉴스 사회·매일경제 등이 전한 IT·AI 흐름입니다. 줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'의 진화 이어서 'AI 부정행위 우려 속 경북대 논술고사…감시 강화에도 불안 여전(종합)', '“복리의 마법으로 손실 방어”…AI로 노후자금 굴리는 시대 [여의도란도란'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "줄 타고 벽까지 내려온다…中 '휴머노이드 로봇'의 진화",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261127000283"
+          },
+          {
+            "text": "AI 부정행위 우려 속 경북대 논술고사…감시 강화에도 불안 여전(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261128023351053"
+          },
+          {
+            "text": "“복리의 마법으로 손실 방어”…AI로 노후자금 굴리는 시대 [여의도란도란]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12220762"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "고령층 부동산 자산은 많은데 현금은 부족… 노후 자금 관리 실패",
+        "body": "조선일보·매일경제·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. 고령층 부동산 자산은 많은데 현금은 부족… 노후 자금 관리 실패 이어서 '“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳', '분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "고령층 부동산 자산은 많은데 현금은 부족… 노후 자금 관리 실패",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/11/29/NVZH244P4ZHEHENW3CKNFWWBCU/"
+          },
+          {
+            "text": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12220767"
+          },
+          {
+            "text": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261128042900003"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "인터넷·예매 앱 없던 시절… 손으로 그린 ‘극장 간판’에 발길 멈췄다",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. 인터넷·예매 앱 없던 시절… 손으로 그린 ‘극장 간판’에 발길 멈췄다 이어서 '정보 문외한 강금실은 어쩌다 ‘명픽’ 원장이 됐나', '“날 방에서 나오게 해줘서 고마워”'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "인터넷·예매 앱 없던 시절… 손으로 그린 ‘극장 간판’에 발길 멈췄다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/2026/11/29/DKFXYFCESJG5RMTNVGODBBUEJ4/"
+          },
+          {
+            "text": "정보 문외한 강금실은 어쩌다 ‘명픽’ 원장이 됐나",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/politics/2026/11/29/IKGNWSAS6JHZNAGEK5BAGZ5GOY/"
+          },
+          {
+            "text": "“날 방에서 나오게 해줘서 고마워”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/book/2026/11/29/QTGYRL7VBJHP5ENSBJT6LHIHNE/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
+        "body": "매일경제 부동산에서 '아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12220683"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "'AI 커닝' 삼엄한 보안 속 부산대 논술…전자기기 2건 적발(종합)",
+        "body": "연합뉴스 사회에서 ''AI 커닝' 삼엄한 보안 속 부산대 논술…전자기기 2건 적발(종합)' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "'AI 커닝' 삼엄한 보안 속 부산대 논술…전자기기 2건 적발(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261128040851051"
+          },
+          {
+            "text": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217900"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 23,
+    "skipped_sources": 3,
+    "elapsed_sec": 24.2
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 264,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128023351053_04_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "엘체 대 아틀레티코",
+      "r": 240,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSefSBnYL76T7h-0n_5rnZiIyOnIdnxpHlpZdTDNFIYZVPfNSNV8lp97cmop4M",
+      "src": "Google Trends"
+    },
+    {
+      "k": "5원",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "1원",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "플랫폼·커머스",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "Special Post",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스&트렌드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/lw5QpAdo3WI/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "김범수",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/11/Kakao-2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
