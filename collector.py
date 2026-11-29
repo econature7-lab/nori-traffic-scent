@@ -728,16 +728,34 @@ def _naver_api(path: str, params: dict) -> dict | None:
         note(f"네이버 {path}", "key-missing", 0, "NAVER_CLIENT_ID/SECRET 미설정", kind="api")
         return None
     q = urllib.parse.urlencode(params)
-    req = urllib.request.Request(f"https://openapi.naver.com/v1/search/{path}?{q}", headers={
-        "X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret,
-        "User-Agent": UA, "Accept": "application/json",
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-            return json.loads(resp.read())
-    except Exception as exc:  # noqa: BLE001
-        note(f"네이버 {path}", "error", 0, str(exc), kind="api")
-        return None
+    # 2026-11 기준 네이버 검색은 클라우드 'API HUB'(naverapihub.apigw.ntruss.com) 로 옮겨졌습니다.
+    # 같은 키를 옛 개발자센터 주소(openapi.naver.com)로 보내면 401 이 나므로 API HUB 를 먼저 쓰고,
+    # 401·403·404 면 옛 방식(2027-06-30 종료 예정)으로 한 번 더 시도합니다.
+    attempts = (
+        ("https://naverapihub.apigw.ntruss.com/search/v1",
+         {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret}, "API HUB"),
+        ("https://openapi.naver.com/v1/search",
+         {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}, "오픈API"),
+    )
+    detail = ""
+    for base, headers, label in attempts:
+        req = urllib.request.Request(f"{base}/{path}?{q}", headers={
+            **headers, "User-Agent": UA, "Accept": "application/json",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as exc:
+            detail = (detail + " / " if detail else "") + f"{label} HTTP {exc.code}"
+            if exc.code in (401, 403, 404):
+                continue  # 이 방식에서 키가 안 맞거나 그 검색을 제공하지 않음 → 다음 방식 시도
+            note(f"네이버 {path}", "error", 0, detail, kind="api")
+            return None
+        except Exception as exc:  # noqa: BLE001
+            note(f"네이버 {path}", "error", 0, f"{label} {exc}", kind="api")
+            return None
+    note(f"네이버 {path}", "skip", 0, f"{detail} · 키에 이 검색 API 권한 없음", kind="api")
+    return None
 
 
 def collect_blogs() -> list[dict]:
