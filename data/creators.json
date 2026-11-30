@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-11-30T12:28:43+09:00",
+  "generated_at": "2026-12-01T08:23:18+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 25,
-    "label": "No.25 (11.30)",
-    "date": "2026-11-30"
+    "no": 26,
+    "label": "No.26 (12.01)",
+    "date": "2026-12-01"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "혼인",
-      "rise": 520,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 206,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "노시환",
-      "rise": 520,
+      "keyword": "이도현",
+      "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "우크라이나",
-      "rise": 320,
-      "source": "Google Trends",
+      "keyword": "게임",
+      "rise": 177,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "AI",
-      "rise": 249,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "멸망전",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 6,
       "keyword": "흉기",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 5,
+      "keyword": "피습",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "중학교",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 7,
-      "keyword": "세종 중학교",
-      "rise": 160,
-      "source": "Google Trends",
+      "keyword": "끝내",
+      "rise": 163,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "서울",
-      "rise": 148,
+      "keyword": "사망",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "투자",
-      "rise": 148,
-      "source": "트렌드픽 수집",
+      "keyword": "수소연료전지",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "금감원",
-      "rise": 148,
-      "source": "트렌드픽 수집",
+      "keyword": "국민연금공단",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.25",
-    "date": "2026-11-30",
-    "label": "11.30",
-    "title": "코스피 급등과 AI 데이터센터 투자 확대, 주택 공급 변화에 주목",
-    "lead": "오늘 국내 증시는 코스피의 4%대 급등과 함께 글로벌 자산운용사의 서울 투자 확대 소식이 전해졌습니다. AI 데이터센터 관련 산업계의 움직임과 함께 주택 시장의 공급 변화도 주요 이슈로 떠올랐습니다. 전반적인 경제 지표와 정책 변화를 통해 오늘의 흐름을 파악할 수 있습니다.",
+    "no": "No.26",
+    "date": "2026-12-01",
+    "label": "12.01",
+    "title": "AI 기술 발전과 사회적 이슈, 부동산 시장의 복합적 흐름",
+    "lead": "오늘의 트렌드픽은 AI 기술의 진화와 그에 따른 사회적 논의, 그리고 부동산 시장의 상반된 흐름을 조명합니다. 급변하는 기술 환경 속에서 개인과 사회가 직면한 과제들을 살펴보고, 경제 및 생활 분야의 주요 소식들을 통해 오늘 하루의 핵심 흐름을 파악할 수 있습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘의 핵심 흐름은 국내 증시의 강세와 AI 산업의 확장입니다. 코스피가 4%대 급등하며 매수 사이드카가 발동되었고, 글로벌 자산운용사 브룩필드는 서울의 경쟁력을 높이 평가하며 투자 확대를 시사했습니다. 이는 국내 시장에 대한 긍정적인 신호로 해석될 수 있습니다. 동시에 SK에코플랜트가 효성중공업과 인공지능 데이터센터 전력설계 고도화를 위해 협력하는 등 AI 데이터센터 관련 산업계의 움직임이 활발하며, 미국에서는 AI 데이터센터 붐으로 인한 인력난과 방산 타격, 도심 진출 등의 부작용도 함께 논의되고 있습니다. 이러한 흐름은 기술 발전과 경제 성장이 맞물리면서도 새로운 도전 과제를 제시하고 있음을 보여줍니다.",
-      "경제·증시 분야에서는 코스피의 급등과 함께 고난도 ELS 투자 시 원금손실 가능성을 투자자에게 직접 알리는 방안이 추진되는 등 투자자 보호 강화 움직임에 주목해야 합니다. IT·AI 분야에서는 SK에코플랜트와 효성중공업의 AI 데이터센터 협력 사례와 함께 K-반도체 위기 경고가 나오는 등 기술 경쟁력 확보의 중요성을 확인해야 합니다. 부동산·정책 분야에서는 12월 전국 아파트 분양 물량이 전년 대비 49% 증가한 반면, 서울 주택 준공은 감소하는 등 지역별 공급 불균형과 정책 효과를 면밀히 살펴야 합니다. 사회·생활 분야에서는 국정원의 김정은 방중 및 대미 메시지 조율 소식과 함께 세종 중학교 흉기 사건의 피의자가 스토킹 가해 전력이 있었다는 점을 통해 사회 안전 문제에 대한 경각심을 가져야 합니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드 중 '혼인'과 'AI'가 눈에 띄며, 사회적 관심사와 기술 트렌드를 반영합니다. 앱스토어 순위에서는 '피클: 나만의 AI 에이전트'와 'Claude by Anthropic'이 생산성 분야에서 상위권을 차지하며 AI 관련 앱의 강세를 보여주고 있습니다. 또한, 유튜브 인기 영상 중 '마블이 또 깠습니다.. ≪어벤져스: 둠스데이≫ 신규 예고편 나노 분석 & 떡밥 총정리'와 '와...≪검 강화하는 게임≫ 최종 끝판왕 검 299강 만들었습니다ㄷㄷ'는 대중의 관심사를 반영하는 콘텐츠로 확인해 볼 만합니다."
+      "오늘의 핵심 흐름은 AI 기술의 급속한 발전과 그에 따른 사회적 논의, 그리고 부동산 시장의 복합적인 움직임으로 요약됩니다. AI 분야에서는 삼성전자의 HBM 가격 인상 전망과 AWS의 고객 상담 기능 업그레이드 소식처럼 기술 혁신이 지속되는 한편, 챗GPT 개발을 이끈 CEO들이 속도 조절을 언급하고 양자내성암호의 취약점이 발견되는 등 기술의 안전성과 윤리적 측면에 대한 고민이 심화되고 있습니다. 이와 함께, 세종시 중학교 교직원 흉기 피습 사망 사건과 강릉 산불 등 안타까운 사회적 이슈들이 급상승 키워드를 통해 주목받으며, 우리 사회가 당면한 문제들에 대한 관심이 높아지고 있습니다.",
+      "경제·증시 분야에서는 IBK증권이 휴메딕스 기업분석을 개시하고 대신증권이 제일기획의 주주환원 전망을 내놓는 등 개별 기업의 실적과 투자 의견이 주목받고 있으며, 증안펀드 기대감과 미국 증시 훈풍 속 코스피의 추가 반등 여부가 관심사입니다. IT·AI 분야는 삼성전자의 메모리 공급 부족 심화와 HBM 가격 인상 전망이 나왔고, AI가 반품 및 환불을 처리하는 등 고객상담 기능이 업그레이드되는 가운데, 양자컴퓨터 암호의 AI 안전성 문제와 AI 혁명을 이끈 CEO들의 속도 조절 발언이 눈에 띕니다. 부동산·정책 분야에서는 감사원의 부동산 통계 감사 관련 중징계 소식과 함께 원베일리와 한남더힐의 극과 극 집값 변동, 그리고 사내대출을 통한 주택 구매 급증 현상이 시장의 다양한 단면을 보여주고 있습니다. 사회·생활 분야에서는 새벽 강릉 산불로 주민과 학생 478명이 대피하는 등 재난 상황이 발생했으며, 세종시 중학교 교직원 흉기 피습 사망 사건이 커뮤니티에서 큰 이슈로 다뤄지고 있습니다.",
+      "오늘 챙겨볼 실용 포인트로는 ‘AI’, ‘흉기’, ‘피습’, ‘중학교’, ‘끝내’, ‘사망’ 등 사회적 이슈 관련 키워드들이 급상승 키워드에 올랐다는 점입니다. 앱스토어 순위에서는 ‘피클: 나만의 AI 에이전트’, ‘Claude by Anthropic’, ‘Google Gemini’ 등 AI 관련 생산성 앱들이 상위권을 차지하며 AI 기술에 대한 높은 관심을 반영하고 있습니다. 유튜브 인기 영상으로는 ‘마블이 또 깠습니다.. ≪어벤져스: 둠스데이≫ 신규 예고편 나노 분석 & 떡밥 총정리’와 ‘떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!’ 등이 높은 조회수를 기록하며 엔터테인먼트 콘텐츠의 인기를 보여줍니다. 전반적으로 AI 기술의 실생활 적용과 함께 사회 안전망에 대한 관심이 필요한 하루입니다."
     ],
     "highlights": [
       {
-        "label": "경제·증시",
-        "text": "코스피가 4%대 급등하며 매수 사이드카가 발동되었고, 투자자 보호 강화 움직임도 포착됩니다.",
-        "url": "https://www.mk.co.kr/news/stock/12221563",
+        "label": "IT·AI",
+        "text": "AI 기술 발전과 함께 양자내성암호의 취약점 및 윤리적 논의가 부각됩니다.",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/01/GVSWEZBUHE3DANBVG5QTKYRWHE/",
         "source": "매일경제"
       },
       {
-        "label": "IT·AI",
-        "text": "AI 데이터센터 관련 협력이 활발하며, K-반도체 위기 경고 속 경쟁력 확보가 중요합니다.",
-        "url": "https://www.mk.co.kr/news/business/12221564",
-        "source": "매일경제"
+        "label": "사회·생활",
+        "text": "세종시 중학교 흉기 피습 사망 사건 등 사회 안전 관련 이슈가 주목받습니다.",
+        "url": "https://www.chosun.com/national/regional/2026/12/01/SATKPAYLMBDY7BXA5QRXCCW25U/",
+        "source": "더쿠"
       },
       {
         "label": "부동산·정책",
-        "text": "12월 아파트 분양 물량은 증가했지만 서울 주택 준공은 감소하여 공급 불균형이 나타납니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12221512",
+        "text": "부동산 통계 감사와 함께 서울 아파트값의 극과 극 변동이 관측됩니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261130159300001",
         "source": "매일경제 부동산"
       }
     ],
@@ -125,129 +125,129 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12221563"
+        "title": "IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261201024500008"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "“시스템 통합 역량 강화”…SK에코플랜트, 효성중공업과 인공지능 데이터센터 차세대 전력설계 고도화 맞손",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12221564"
+        "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/01/GVSWEZBUHE3DANBVG5QTKYRWHE/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "12월 전국 아파트 2만 3223가구 분양…전년 대비 49% 증가",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12221512"
+        "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261130159300001"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "“위험관리 부문 기관상 영예”…동서발전, 대한민국 내부통제경영대상 수상",
+        "title": "새벽 강릉 산불에 주민·학생 478명 대피… 헬기 투입해 진화 중",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12221561"
+        "url": "https://www.mk.co.kr/news/society/12222306"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "글로벌 자산운용사 브룩필드 \"서울 경쟁력 높아…투자 확대\"(종합)",
+        "title": "부산시, 체납액 41억원 징수…생계곤란자 47명은 복지연계",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261129030651004"
+        "url": "https://www.yna.co.kr/view/AKR20261201021500051"
       }
     ],
     "sections": [
       {
-        "key": "econ",
-        "label": "경제·증시",
-        "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
-        "body": "오늘 국내 증시에서 코스피가 4%대 급등하며 매수 사이드카가 발동되었습니다. 이는 시장에 긍정적인 신호로 해석되며, 투자 심리 회복에 기여할 것으로 보입니다. 한편, 글로벌 자산운용사 브룩필드는 서울의 경쟁력을 높이 평가하며 투자 확대를 시사하여 외국인 투자 유치에도 긍정적인 영향을 줄 수 있습니다.",
-        "points": [
-          {
-            "text": "코스피 급등의 원인과 추가 상승 가능성을 확인하세요.",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12221563"
-          },
-          {
-            "text": "브룩필드의 서울 투자 확대가 국내 시장에 미칠 영향을 분석하세요.",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261129030651004"
-          },
-          {
-            "text": "고난도 ELS 투자자 보호 강화 방안의 구체적인 내용을 살펴보세요.",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12221484"
-          }
-        ]
-      },
-      {
         "key": "ai",
         "label": "IT·AI",
-        "title": "“시스템 통합 역량 강화”…SK에코플랜트, 효성중공업과 인공지능 데이터센터 차세대 전력설계 고도화 맞손",
-        "body": "SK에코플랜트가 효성중공업과 손잡고 인공지능 데이터센터의 차세대 전력설계 고도화에 나섰습니다. 이는 AI 인프라 구축의 핵심인 전력 효율성 강화를 위한 움직임으로, 관련 산업의 성장을 가속화할 것으로 기대됩니다. 그러나 미국에서는 AI 데이터센터 붐으로 인한 인력난, 방산 타격, 도심 진출 등 예상치 못한 부작용도 발생하고 있어 균형 있는 접근이 필요합니다.",
+        "title": "AI 기술의 진화와 안전성 논의: HBM 가격 인상과 양자내성암호 취약점",
+        "body": "AI 기술은 메모리 공급 부족과 HBM 가격 인상 전망 속에서 지속적으로 발전하고 있습니다. AWS는 AI를 활용한 고객상담 기능을 업그레이드하며 실생활 적용을 확대하고 있습니다. 그러나 양자컴퓨터에 대비해 개발된 암호의 AI 안전성 문제가 제기되고, 챗GPT를 이끈 CEO들이 AI 발전 속도 조절을 언급하는 등 기술의 윤리적, 안전성 측면에 대한 논의도 활발합니다.",
         "points": [
           {
-            "text": "SK에코플랜트와 효성중공업의 협력 시너지를 분석하세요.",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12221564"
+            "text": "삼성전자의 HBM 가격 인상 전망과 메모리 공급 부족 심화 여부를 확인하세요.",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/stock-finance/2026/12/01/GVSWEZBUHE3DANBVG5QTKYRWHE/"
           },
           {
-            "text": "AI 데이터센터 붐이 산업계에 미치는 긍정적·부정적 영향을 확인하세요.",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=217931"
-          },
-          {
-            "text": "K-반도체 위기 경고에 대한 대응 전략을 살펴보세요.",
+            "text": "AWS의 AI 고객상담 기능 업그레이드가 서비스에 미칠 영향을 살펴보세요.",
             "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261130086600017"
+            "url": "https://www.yna.co.kr/view/AKR20261201013200017"
+          },
+          {
+            "text": "양자내성암호의 AI 취약점 발견과 AI 개발 속도 조절 논의를 주시하세요.",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12222301"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "12월 전국 아파트 2만 3223가구 분양…전년 대비 49% 증가",
-        "body": "12월 전국 아파트 분양 물량이 2만 3223가구로 전년 대비 49% 증가했습니다. 이는 주택 공급 확대에 대한 기대감을 높이는 소식입니다. 그러나 서울 주택 인허가는 늘었지만 준공은 15% 감소하여 지역별 공급 불균형 문제가 여전히 존재함을 보여줍니다. LH는 5년간 182조 규모의 공공주택 발주 계획을 밝히며 공급 안정화에 나설 예정입니다.",
+        "title": "부동산 시장의 양극화와 정책 감사: 서울 집값 변동 및 사내대출 급증",
+        "body": "감사원이 윤 정부 당시 부동산 통계 감사 관련 직원들을 중징계하며 정책의 투명성 문제가 부각되었습니다. 서울 아파트 시장은 원베일리와 한남더힐의 사례처럼 극과 극의 가격 변동을 보이며 양극화 현상이 심화되고 있습니다. 한편, 올해 집 구매에 사용된 사내대출이 작년 대비 40% 급증하여 8천억 원을 돌파하는 등 주택 구매 방식에도 변화가 감지됩니다.",
         "points": [
           {
-            "text": "12월 전국 아파트 분양 증가가 시장에 미칠 영향을 예측하세요.",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12221512"
+            "text": "감사원의 부동산 통계 감사 결과와 정책 영향에 주목하세요.",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261130159300001"
           },
           {
-            "text": "서울 주택 인허가와 준공의 차이가 의미하는 바를 확인하세요.",
+            "text": "서울 주요 아파트 단지의 가격 변동 추이를 비교 분석해 보세요.",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/economy/12221511"
+            "url": "https://www.mk.co.kr/news/realestate/12221694"
           },
           {
-            "text": "LH의 공공주택 발주 계획이 주택 시장에 미칠 파급력을 분석하세요.",
+            "text": "사내대출을 통한 주택 구매 증가 현상과 그 배경을 확인하세요.",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12221443"
+            "url": "https://www.mk.co.kr/news/realestate/12221938"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "[속보] 국정원 \"김정은 내달 3일 귀북…방중서 대미 메시지 조율\"",
-        "body": "국정원은 김정은이 내달 3일 귀북할 예정이며, 방중 기간 동안 대미 메시지를 조율했다고 밝혔습니다. 이는 한반도 정세에 중요한 영향을 미칠 수 있는 소식입니다. 한편, 세종 중학교 흉기 사건의 피의자가 스토킹 가해 전력이 있었다는 사실이 드러나면서 사회 안전망과 범죄 예방 시스템에 대한 논의가 필요해 보입니다.",
+        "title": "사회 안전 이슈와 재난 상황: 중학교 교직원 피습 사망 및 강릉 산불",
+        "body": "세종시 중학교 교직원 흉기 피습 사건이 안타깝게도 사망으로 이어지며 사회적 충격을 주고 있습니다. 이와 함께 강남에서 이별 통보에 흉기를 사용한 사건도 발생하여 사회 내 폭력 문제에 대한 경각심이 높아지고 있습니다. 새벽 강릉 산불로 주민과 학생 478명이 대피하는 등 재난 상황도 발생하여 안전에 대한 관심이 요구됩니다.",
         "points": [
           {
-            "text": "김정은의 방중 결과와 대미 메시지 조율 내용에 주목하세요.",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261130089600001"
-          },
-          {
-            "text": "세종 중학교 흉기 사건의 경과와 사회적 파장을 확인하세요.",
+            "text": "세종시 중학교 흉기 피습 사건의 경과와 후속 조치를 확인하세요.",
             "source": "더쿠",
-            "url": "https://theqoo.net/hot/4422120808"
+            "url": "https://www.chosun.com/national/regional/2026/12/01/SATKPAYLMBDY7BXA5QRXCCW25U/"
           },
           {
-            "text": "내부통제경영대상 수상 사례를 통해 기업의 위험관리 노력을 살펴보세요.",
+            "text": "강릉 산불의 진화 상황과 이재민 지원 대책을 살펴보세요.",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12221561"
+            "url": "https://www.mk.co.kr/news/society/12222306"
+          },
+          {
+            "text": "이별 통보 관련 흉기 사건 등 사회 내 폭력 문제에 대한 논의를 주시하세요.",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4422955555"
+          }
+        ]
+      },
+      {
+        "key": "econ",
+        "label": "경제·증시",
+        "title": "기업 실적 분석과 시장 전망: 휴메딕스, 제일기획, CJ 투자 의견",
+        "body": "IBK증권은 휴메딕스의 기업분석을 개시하며 리투오 이익 기여 본격화를 전망했습니다. 대신증권은 제일기획의 실적 부진에도 불구하고 2300억 원의 주주환원을 예상하며 목표가를 유지했습니다. KB증권은 CJ에 대해 올해가 이익 저점이라며 투자의견 '매수'를 유지하는 등 개별 기업의 실적과 투자 전망이 시장의 주요 관심사입니다.",
+        "points": [
+          {
+            "text": "휴메딕스의 리투오 이익 기여 본격화 전망을 확인하세요.",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261201024500008"
+          },
+          {
+            "text": "제일기획의 주주환원 규모와 실적 부진에도 목표가 유지 배경을 살펴보세요.",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12222296"
+          },
+          {
+            "text": "CJ의 이익 저점 전망과 KB증권의 투자의견 '매수' 유지 근거를 분석하세요.",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12222290"
           }
         ]
       }
@@ -256,46 +256,46 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 10,
+      "count": 9,
       "items": [
         {
-          "title": "“시스템 통합 역량 강화”…SK에코플랜트, 효성중공업과 인공지능 데이터센터 차세대 전력설계 고도화 맞손",
+          "title": "양자컴퓨터 막으려 만든 암호…AI에 안전성 흔들?",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12221564",
+          "url": "https://www.mk.co.kr/news/it/12222301",
           "kind": "news",
-          "time": "방금 전",
-          "hot": 80
-        },
-        {
-          "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=217931",
-          "kind": "news",
-          "time": "17분 전",
+          "time": "20분 전",
           "hot": 79
         },
         {
-          "title": "\"'AI 소비자 역량' 점수 62.8점…10명 중 7명, 거래·정보 불편\"",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261129029100030",
+          "title": "AI가 반품부터 환불까지 처리…AWS, 고객상담 기능 업그레이드",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261201013200017",
           "kind": "news",
-          "time": "27분 전",
+          "time": "22분 전",
           "hot": 78
         },
         {
-          "title": "\"D램·HBM·낸드 수성 골든타임 1~2년…K-반도체 위기 경고\"",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261130086600017",
+          "title": "LSK아이로봇, AI 주방 설계 자동화 플랫폼 개발…CAD 설계 사업 확장",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/stock/12222299",
           "kind": "news",
-          "time": "28분 전",
+          "time": "23분 전",
+          "hot": 77
+        },
+        {
+          "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+          "kind": "news",
+          "time": "38분 전",
           "hot": 76
         },
         {
-          "title": "신성델타테크, 로봇사업 영토 넓힌다",
+          "title": "챗GPT 등장 4년…AI 혁명 이끈 두 CEO “이제 속도 줄여야”",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12221555",
+          "url": "https://www.mk.co.kr/news/it/12222292",
           "kind": "news",
-          "time": "33분 전",
+          "time": "41분 전",
           "hot": 75
         }
       ]
@@ -305,60 +305,51 @@
       "count": 9,
       "items": [
         {
-          "title": "12월 전국 아파트 2만 3223가구 분양…전년 대비 49% 증가",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12221512",
+          "title": "떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!",
+          "source": "혜안",
+          "url": "https://www.youtube.com/watch?v=ZfkpiIZd9to",
+          "kind": "video",
+          "time": "12시간 전",
+          "hot": 75
+        },
+        {
+          "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261130159300001",
           "kind": "news",
           "time": "1시간 전",
           "hot": 72
         },
         {
-          "title": "서울 주택 인허가 44% 늘었지만 준공은 15% 감소",
+          "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [손품브리핑]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/economy/12221511",
+          "url": "https://www.mk.co.kr/news/realestate/12221694",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "2시간 전",
           "hot": 71
         },
         {
-          "title": "경사로·골목 자투리땅의 변신…서울에 ‘5분 보행쉼터’ 생긴다",
+          "title": "2028년 ‘절벽’ 지나 2030년대 입주 몰린다…향후 20년 서울 공급 대해부 [손품100]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12221422",
+          "url": "https://www.mk.co.kr/news/realestate/12222102",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "10시간 전",
           "hot": 70
         },
         {
-          "title": "“옆집 전세는 10억인데 나는 15억”…올파포 세입자들의 엇갈린 운명, 왜?",
+          "title": "“사옥 마련 비용 만큼 중요한 출퇴근”…물류 동선 갖춘 업무시설 보니",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12221473",
+          "url": "https://www.mk.co.kr/news/realestate/12222001",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "14시간 전",
           "hot": 69
-        },
-        {
-          "title": "‘관리비 0원’ 청년 유혹하고 “계단청소비 내라”…대학가 허위광고 무더기 적발",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12221424",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "덕분에 올해도 보육원에 햅쌀 150kg 전달하고 왔습니다.",
-          "source": "보배드림",
-          "url": "https://www.bobaedream.co.kr/view?code=best&No=1051091&vdate=",
-          "kind": "post",
-          "time": "최근",
-          "hot": 63
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
@@ -370,43 +361,43 @@
       "count": 12,
       "items": [
         {
-          "title": "환생천마",
+          "title": "괴력 난신",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=822657",
+          "url": "https://comic.naver.com/webtoon/list?titleId=821597",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "귀촌리",
+          "title": "절대회귀",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=822573",
+          "url": "https://comic.naver.com/webtoon/list?titleId=828715",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "파브르 in 사천당가",
+          "title": "44교시 생존수업",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=833702",
+          "url": "https://comic.naver.com/webtoon/list?titleId=836848",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "계속 써도 돈이 쌓임",
+          "title": "회귀한 용병은 다 계획이 있다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=851687",
+          "url": "https://comic.naver.com/webtoon/list?titleId=832557",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "똑 닮은 딸",
+          "title": "양치기 마법사",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=774866",
+          "url": "https://comic.naver.com/webtoon/list?titleId=848349",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         }
       ]
