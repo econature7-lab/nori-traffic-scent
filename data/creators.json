@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-01T17:01:07+09:00",
+  "generated_at": "2026-12-01T19:56:59+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 27,
-    "label": "No.27 (12.01)",
+    "no": 28,
+    "label": "No.28 (12.01)",
     "date": "2026-12-01"
   },
   "schedule": {
@@ -20,260 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "한일전",
-      "rise": 520,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 2,
-      "keyword": "다올투자증권",
+      "keyword": "mc 캉캉",
       "rise": 320,
       "source": "Google Trends",
       "url": ""
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "AI",
-      "rise": 206,
+      "rise": 220,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 3,
+      "keyword": "게임",
+      "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "식중독",
-      "rise": 200,
-      "source": "Google Trends",
+      "keyword": "투자",
+      "rise": 163,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "뉴스 모음",
-      "rise": 177,
+      "keyword": "비율",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "뉴스&트렌드",
-      "rise": 177,
-      "source": "트렌드픽 수집",
+      "keyword": "디나미스원",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
-      "source": "트렌드픽 수집",
+      "keyword": "첫 출근",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "게임",
-      "rise": 163,
+      "keyword": "검증해야",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "지원",
-      "rise": 163,
+      "keyword": "청년",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "수출",
+      "keyword": "인기가요",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.27",
+    "no": "No.28",
     "date": "2026-12-01",
     "label": "12.01",
-    "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수…",
-    "lead": "2026-12-01 기준 기사 32건과 커뮤니티·영상·블로그 40건을 6개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "title": "AI 투자 열기 속 기술 검증 요구, 서울 집값 양극화 심화",
+    "lead": "오늘의 트렌드픽 브리프는 AI 기술 투자 열기 속에서 경제성 검증이 필요하다는 목소리와 함께 서울 집값의 극심한 양극화가 두드러진 하루였습니다. 국민연금 예산 증액과 소상공인 판로 확대 소식도 주목됩니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0%…’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘AI 통제권, 인간이 가져야…앤트로픽·오픈AI 한목소리’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘르노코리아, 11월 판매량 5371대…수출 2…’ 소식이 가장 눈에 띄고, ‘증시 상승 속 국고채 금리 일제히 올라…’도 함께 올라왔습니다. IT·AI는 ‘AI 통제권, 인간이 가져야…앤트로픽·오픈AI…’ 보도와 ‘장병규 크래프톤 의장의 AI 승부수’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘[동정] 강주택 부산시의원, 전국복지대상 장애…’ 소식이 중심이고, ‘HS화성, 대구 수성구 랜드마크 궁전맨…’도 같이 볼 만합니다. 사회·생활에서는 ‘한컴 시총 10% 주주께 돌려드려요’를 비롯해 ‘데이터 용량 무제한 … 덜쓰면 포인트…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘한일전’, ‘다올투자증권’, ‘AI’, ‘식중독’, ‘뉴스 모음’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘In My Head’ — 조회 262,152회로 가장 앞섰습니다. ‘마블이 또 깠습니다.. ≪어벤져스: 둠스데…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘의 핵심 흐름은 AI 기술 분야의 뜨거운 투자 열기 속에서 실질적인 경제성 검증이 필요하다는 지적이 제기된 점입니다. 휴머노이드와 AI 추론 최적화 기술에 대한 투자가 활발하지만, 향후 5년간의 경제성을 검증해야 한다는 분석이 나왔습니다. 동시에 서울 부동산 시장에서는 특정 지역의 아파트 가격이 크게 하락한 반면, 다른 지역의 고급 주택은 급등하는 극심한 양극화 현상이 나타나며 시장의 불확실성이 커지고 있습니다. 이러한 경제적 변동성 속에서 국민연금 지급 예산이 증액되고, 강원도와 카카오가 손잡고 소상공인 판로를 확대하는 등 민생 안정과 지역 경제 활성화를 위한 움직임도 포착되었습니다.",
+      "경제·증시 분야에서는 휴머노이드 투자 열기에도 불구하고 향후 5년 경제성 검증이 필요하다는 점을 먼저 살펴봐야 합니다. IT·AI 분야에서는 오픈AI의 투자 유치 난항과 노타의 대규모 투자 유치 소식을 통해 AI 산업 내 경쟁 구도와 기술 트렌드를 확인해야 합니다. 부동산·정책 분야에서는 원베일리와 한남더힐 사례를 통해 서울 집값의 극심한 양극화 현상을 주목하고, 무단 용도변경 건축물 사용승인 기회 등 정책 변화를 파악해야 합니다. 사회·생활 분야에서는 엔화 가치 19년 만의 최저치 소식을 통해 환율 변동이 우리 경제와 생활에 미칠 영향을 점검해야 합니다.",
+      "오늘 급상승 키워드로는 'mc 캉캉', 'AI', '게임', '투자', '비율', '디나미스원', '첫 출근', '검증해야' 등이 있습니다. 앱스토어에서는 '피클: 나만의 AI 에이전트'와 'Claude by Anthropic', 'Google Gemini' 등 AI 관련 생산성 앱들이 상위권을 차지하며 AI 기술에 대한 높은 관심을 보여줍니다. 유튜브 인기 영상으로는 '떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!'와 '마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.' 등이 주목받고 있습니다."
     ],
     "highlights": [
       {
-        "label": "경제·증시",
-        "text": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
-        "url": "https://www.mk.co.kr/news/business/12222939",
-        "source": "매일경제"
-      },
-      {
         "label": "IT·AI",
-        "text": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
-        "url": "https://www.mk.co.kr/news/it/12222938",
-        "source": "매일경제"
+        "text": "AI 기술 투자 열기가 뜨겁지만, 오픈AI는 투자 유치에 난항을 겪고 있습니다.",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+        "source": "AI타임스"
       },
       {
         "label": "부동산·정책",
-        "text": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
-        "url": "https://www.yna.co.kr/view/AKR20261201147100051",
-        "source": "연합뉴스 정치"
+        "text": "서울 아파트값이 극과 극으로 움직이며 지역별 양극화가 심화되고 있습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12223202",
+        "source": "매일경제"
+      },
+      {
+        "label": "경제·증시",
+        "text": "국민연금 지급 예산이 1조2천500억원 증액되어 총 55조7천600억원에 달합니다.",
+        "url": "https://www.mk.co.kr/news/society/12223203",
+        "source": "연합뉴스 경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
+        "title": "휴머노이드 ‘투자 열기’ 기술과 괴리...향후 5년 경제성 검증해야 [특파원 인사이트]",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12222939"
+        "url": "https://www.mk.co.kr/news/society/12223203"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12222938"
+        "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218001"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
-        "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20261201147100051"
+        "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’…극과 극 서울 집값 [손품브리핑]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/realestate/12223202"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "한컴 \"시총 10% 주주께 돌려드려요\"",
+        "title": "'핵 보유' 화룡점정 노리는 김정은 … 韓 '안보패싱' 우려 고조",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12222936"
+        "url": "https://www.mk.co.kr/news/world/12223209"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261201159351008"
+        "title": "“증안펀드 가동으로 바닥 지지…FOMC 이후 본격 반등 가능성” [머니닥터 시장진단]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12223201"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
-        "body": "경제·증시에서는 ‘르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)’, ‘해수부, 14일까지 해양생태과장 직위 공개모집’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "휴머노이드 투자 열기 속 경제성 검증 요구…국민연금 예산 증액",
+        "body": "휴머노이드 분야에 대한 투자 열기가 뜨겁지만, 향후 5년간의 경제성을 검증해야 한다는 분석이 제기되었습니다. 기술 발전과 실제 시장 가치 사이의 괴리를 면밀히 살펴볼 필요가 있습니다. 한편, 올해 국민연금 지급 예산이 1조2천500억원 증액되어 총 55조7천600억원으로 확정되었으며, 이는 노인 복지 및 사회 안전망 강화에 기여할 것으로 보입니다.",
         "points": [
           {
-            "text": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
+            "text": "휴머노이드 기술 투자의 경제성 검증 필요성을 확인하세요.",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12222939"
+            "url": "https://www.mk.co.kr/news/society/12223203"
           },
           {
-            "text": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
+            "text": "국민연금 지급 예산 증액 규모와 배경을 파악하세요.",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261201159351008"
+            "url": "https://www.yna.co.kr/view/AKR20261201177900530"
           },
           {
-            "text": "해수부, 14일까지 해양생태과장 직위 공개모집",
+            "text": "씨메스로보틱스의 100억원 유상증자 소식을 확인하세요.",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261201162000051"
+            "url": "https://www.yna.co.kr/view/AKR20261201175600008"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
-        "body": "IT·AI에서는 ‘AI 통제권, 인간이 가져야…앤트로픽·오픈AI 한목소리’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘장병규 크래프톤 의장의 AI 승부수’, ‘메가존클라우드, 韓 기업 최초 AWS AI컨설팅 파트너상 수상’도 함께 올라왔습니다. 매일경제 등이 전한 소식입니다.",
+        "title": "오픈AI 투자 유치 난항 속 노타 334억 투자 유치…AI 경쟁 심화",
+        "body": "오픈AI가 기업가치를 낮췄음에도 투자 유치에 난항을 겪고 있다는 소식이 전해졌습니다. 이는 앤트로픽 상장 여파 등 AI 시장 경쟁 심화의 영향을 보여줍니다. 반면, AI 추론 최적화 기술 기업 노타는 SBVA와 SK네트웍스 등으로부터 334억원의 투자를 유치하며 글로벌 확대를 추진합니다. 구글은 검색을 넘어 AI로 맞춤형 정보를 생성하는 방향으로 나아가고 있으며, 포항에는 3조2천억원 규모의 대규모 AI 데이터센터가 추진되는 등 AI 산업 전반의 변화가 가속화되고 있습니다.",
         "points": [
           {
-            "text": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222938"
+            "text": "오픈AI의 투자 유치 난항 원인을 분석하세요.",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218001"
           },
           {
-            "text": "장병규 크래프톤 의장의 AI 승부수",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222937"
+            "text": "노타의 334억 투자 유치 배경과 사업 계획을 확인하세요.",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218003"
           },
           {
-            "text": "메가존클라우드, 韓 기업 최초 AWS AI컨설팅 파트너상 수상",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222935"
+            "text": "구글의 AI 기반 맞춤형 정보 제공 전략을 살펴보세요.",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217977"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
-        "body": "부동산·정책에서는 ‘[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘HS화성, 대구 수성구 랜드마크 궁전맨션 재건축 수주 도전’, ‘18개월 간 양성화 하세요…무단 용도변경 건축물 사용승인 기회 준다’도 함께 올라왔습니다. 연합뉴스 정치, 매일경제 부동산 등이 전한 소식입니다.",
+        "title": "서울 집값 극과 극 양극화…무단 용도변경 건축물 양성화 기회",
+        "body": "서울 집값이 극심한 양극화 현상을 보이고 있습니다. 원베일리 아파트가 18억원 하락한 반면, 한남더힐은 27억원 급등하는 등 지역별로 상이한 흐름을 나타냈습니다. 이는 부동산 시장의 불확실성을 가중시키는 요인으로 작용하고 있습니다. 한편, 무단 용도변경 건축물에 대해 18개월간 양성화 기회를 제공하는 정책이 시행되어, 관련 건축물 소유주들은 사용승인 기회를 활용할 수 있습니다.",
         "points": [
           {
-            "text": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261201147100051"
+            "text": "서울 주요 아파트 단지의 가격 변동 추이를 비교하세요.",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12223202"
           },
           {
-            "text": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12222779"
-          },
-          {
-            "text": "“18개월 간 양성화 하세요”…무단 용도변경 건축물 사용승인 기회 준다",
+            "text": "무단 용도변경 건축물 양성화 정책의 내용을 확인하세요.",
             "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12222762"
+          },
+          {
+            "text": "외국인 관광객 증가에 따른 리츠의 호텔 투자 동향을 살펴보세요.",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12222963"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "한컴 \"시총 10% 주주께 돌려드려요\"",
-        "body": "사회·생활에서는 ‘한컴 시총 10% 주주께 돌려드려요’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘데이터 용량 무제한 … 덜쓰면 포인트 적립’, ‘인천 시민단체들 인천공항 5단계 사업, 국가계획에 반영돼야’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "엔화 19년 만의 최저치 기록…김정은 핵 보유 화룡점정 우려 고조",
+        "body": "엔화 가치가 100엔당 820원대로 떨어지며 19년 만에 최저치를 기록했습니다. 이는 일본 경제 상황과 글로벌 금융 시장의 변화를 반영하며, 국내 경제에도 영향을 미칠 수 있습니다. 동시에 김정은 위원장이 핵 보유의 화룡점정을 노린다는 분석이 나오면서 한국의 안보패싱 우려가 고조되고 있습니다. 국제 정세와 환율 변동에 대한 지속적인 관심이 필요한 시점입니다.",
         "points": [
           {
-            "text": "한컴 \"시총 10% 주주께 돌려드려요\"",
+            "text": "엔화 가치 하락의 원인과 국내 경제 영향을 분석하세요.",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222936"
+            "url": "https://www.mk.co.kr/news/economy/12223208"
           },
           {
-            "text": "데이터 용량 무제한 … 덜쓰면 포인트 적립",
+            "text": "김정은 위원장의 핵 보유 관련 동향과 안보 우려를 확인하세요.",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222934"
+            "url": "https://www.mk.co.kr/news/world/12223209"
           },
           {
-            "text": "인천 시민단체들 \"인천공항 5단계 사업, 국가계획에 반영돼야\"",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261201161200065"
-          }
-        ]
-      },
-      {
-        "key": "estate",
-        "label": "부동산·경매",
-        "title": "\"한국여자\" 라는 단어는 이제 전세계적으로 엄청나게 심한 욕이 되어버렸다.",
-        "body": "더쿠에서 ‘한국여자 라는 단어는 이제 전세계적으로 엄청나게 심한 욕이 되어버렸다.’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "\"한국여자\" 라는 단어는 이제 전세계적으로 엄청나게 심한 욕이 되어버렸다.",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4423317406"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "title": "ai로 인해 종말론적 분위기를 맞이했다는 일본 수학 학계",
-        "body": "더쿠에서 ‘ai로 인해 종말론적 분위기를 맞이했다는 일본 수학 학계’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "ai로 인해 종말론적 분위기를 맞이했다는 일본 수학 학계",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4423329209"
+            "text": "공형진의 공황장애 고백 소식을 확인하세요.",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GE3TGZBTGQ3TEOBVGBSDMOJQME/"
           }
         ]
       }
@@ -285,87 +259,87 @@
       "count": 10,
       "items": [
         {
-          "title": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12222938",
+          "title": "[만물상] ‘인기가요’ 1위한 AI가수",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/opinion/manmulsang/2026/12/01/A7FCVNDFZRCHJLRLWCR663WOOA/",
           "kind": "news",
-          "time": "2분 전",
+          "time": "6분 전",
           "hot": 80
         },
         {
-          "title": "장병규 크래프톤 의장의 AI 승부수",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12222937",
+          "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
           "kind": "news",
-          "time": "2분 전",
+          "time": "1시간 전",
           "hot": 79
         },
         {
-          "title": "메가존클라우드, 韓 기업 최초 AWS AI컨설팅 파트너상 수상",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12222935",
+          "title": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
           "kind": "news",
-          "time": "2분 전",
+          "time": "1시간 전",
           "hot": 78
         },
         {
-          "title": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
+          "title": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218000",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217977",
           "kind": "news",
-          "time": "8분 전",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "‘반도체 기술유출 가담혐의’…대형로펌 대표변호사 구속기로",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12222926",
+          "title": "[게임스냅] 원스토어, AI 기반 게임 출시 지원 도구 공개",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261201173000017",
           "kind": "news",
-          "time": "15분 전",
-          "hot": 75
+          "time": "2시간 전",
+          "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 10,
+      "count": 9,
       "items": [
         {
           "title": "떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!",
           "source": "혜안",
           "url": "https://www.youtube.com/watch?v=ZfkpiIZd9to",
           "kind": "video",
-          "time": "21시간 전",
+          "time": "1일 전",
           "hot": 75
         },
         {
-          "title": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
-          "source": "연합뉴스 정치",
-          "url": "https://www.yna.co.kr/view/AKR20261201147100051",
+          "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’…극과 극 서울 집값 [손품브리핑]",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12223202",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "18분 전",
           "hot": 72
         },
         {
-          "title": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12222779",
+          "title": "16평 주택에 개·고양이 152마리…50대 자매의 도움 요청",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261201180100053",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "43분 전",
           "hot": 71
         },
         {
-          "title": "“18개월 간 양성화 하세요”…무단 용도변경 건축물 사용승인 기회 준다",
+          "title": "\"공실 줄이고 임대수익 높이려면\" … 19일 '죽은 건물 살리기' 세미나",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12222762",
+          "url": "https://www.mk.co.kr/news/realestate/12222965",
           "kind": "news",
           "time": "2시간 전",
           "hot": 70
         },
         {
-          "title": "노동부 ‘400명 심야호출’ DL이앤씨 기획감독 착수…“추가갑질 점검”",
+          "title": "군인 청약통장 사들여 반포 당첨 … 특별공급 구멍",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12222687",
+          "url": "https://www.mk.co.kr/news/realestate/12222962",
           "kind": "news",
           "time": "2시간 전",
           "hot": 69
@@ -374,30 +348,22 @@
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "아이랑 요아정 처음 사먹고 기절하겠다는 학부모",
+          "source": "더쿠",
+          "url": "https://theqoo.net/hot/4423485614",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        }
+      ]
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 2,
-      "items": [
-        {
-          "title": "데이터 용량 무제한 … 덜쓰면 포인트 적립",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12222934",
-          "kind": "news",
-          "time": "2분 전",
-          "hot": 63
-        },
-        {
-          "title": "매일 8시간 써도 전기요금 월 2만원대, 난방비 확 줄이는 카본 히터 5만원대 특가",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4/",
-          "kind": "news",
-          "time": "8분 전",
-          "hot": 57
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "webtoon": {
       "label": "웹툰·엔터",
