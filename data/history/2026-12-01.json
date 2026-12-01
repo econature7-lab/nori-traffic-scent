@@ -1,62 +1,62 @@
 {
   "date": "2026-12-01",
   "issue": {
-    "no": 26,
-    "label": "No.26 (12.01)",
+    "no": 27,
+    "label": "No.27 (12.01)",
     "date": "2026-12-01"
   },
-  "generated_at": "2026-12-01T08:23:18+09:00",
+  "generated_at": "2026-12-01T17:01:07+09:00",
   "brief": {
-    "no": "No.26",
+    "no": "No.27",
     "date": "2026-12-01",
     "label": "12.01",
     "weekday": "화",
-    "title": "IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\" · KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것… · 감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중",
-    "lead": "IT·AI에서는 'KB證 “삼성전자, 2027년 메모리 공급 부족…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '감사원, 尹정부 당시 부동산통계 감사 직원 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고  · \"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리 · [동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
+    "lead": "IT·AI에서는 '\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈A…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '[동정] 강주택 부산시의원, 전국복지대상 장…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\"",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261201024500008",
-        "img": "https://img.yna.co.kr/photo/cms/2021/04/07/15/PCM20210407000015017_P2.jpg"
+        "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12222939",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.e762e5d5995f4ae5909718cbbb11502d_R.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/stock-finance/2026/12/01/GVSWEZBUHE3DANBVG5QTKYRWHE/",
-        "img": "https://www.chosun.com/resizer/v2/MY2GMNBYGA4TKMLEGRRGKMZSMQ.jpg?auth=651d99c9256d0cbdbdfdac56739e12543c7783f703940df04ee5a1986cde0960&smart=true&width=3985&height=2417"
+        "title": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12222938",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01110117000006_M00.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
+        "title": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
         "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20261130159300001",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2025/12/04/PYH2025120410040001300_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261201147100051",
+        "img": "https://img.yna.co.kr/photo/cms/2026/11/20/31/PCM20261120000031990_P2.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "새벽 강릉 산불에 주민·학생 478명 대피… 헬기 투입해 진화 중",
+        "title": "한컴 \"시총 10% 주주께 돌려드려요\"",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12222306",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.bf9da7c49d07477699540a0312ab5a7b_R.jpg"
+        "url": "https://www.mk.co.kr/news/it/12222936",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01110117000004_M00.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "부산시, 체납액 41억원 징수…생계곤란자 47명은 복지연계",
+        "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261201021500051",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201021500051_01_i_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261201159351008",
+        "img": "https://img.yna.co.kr/photo/cms/2024/03/04/44/PCM20240304000144990_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 6,
+      "topics": 7,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\"",
-        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\" 이어서 '부산시, 체납액 41억원 징수…생계곤란자 47명은 복지연계', '[마켓뷰] 증안펀드 기대감·美증시 훈풍…코스피, 추가반등? 숨고르기?'도 함께 다뤄졌습니다.",
+        "title": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
+        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어 이어서 '증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)', '해수부, 14일까지 해양생태과장 직위 공개모집'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "IBK증권, 휴메딕스 기업분석 개시…\"리투오 이익기여 본격화\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261201024500008"
+            "text": "르노코리아, 11월 판매량 5371대…수출 210.4% 늘고 내수 43.0% 줄어",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12222939"
           },
           {
-            "text": "부산시, 체납액 41억원 징수…생계곤란자 47명은 복지연계",
+            "text": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261201021500051"
+            "url": "https://www.yna.co.kr/view/AKR20261201159351008"
           },
           {
-            "text": "[마켓뷰] 증안펀드 기대감·美증시 훈풍…코스피, 추가반등? 숨고르기?",
+            "text": "해수부, 14일까지 해양생태과장 직위 공개모집",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261201022100008"
+            "url": "https://www.yna.co.kr/view/AKR20261201162000051"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
-        "body": "조선일보·매일경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상” 이어서 '양자컴퓨터 막으려 만든 암호…AI에 안전성 흔들?', 'AI가 반품부터 환불까지 처리…AWS, 고객상담 기능 업그레이드'도 함께 다뤄졌습니다.",
+        "title": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
+        "body": "매일경제 등이 전한 IT·AI 흐름입니다. \"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리 이어서 '장병규 크래프톤 의장의 AI 승부수', '메가존클라우드, 韓 기업 최초 AWS AI컨설팅 파트너상 수상'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "KB證 “삼성전자, 2027년 메모리 공급 부족은 심화될 것…HBM 가격 150% 인상”",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/stock-finance/2026/12/01/GVSWEZBUHE3DANBVG5QTKYRWHE/"
-          },
-          {
-            "text": "양자컴퓨터 막으려 만든 암호…AI에 안전성 흔들?",
+            "text": "\"AI 통제권, 인간이 가져야\"…앤트로픽·오픈AI 한목소리",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12222301"
+            "url": "https://www.mk.co.kr/news/it/12222938"
           },
           {
-            "text": "AI가 반품부터 환불까지 처리…AWS, 고객상담 기능 업그레이드",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261201013200017"
+            "text": "장병규 크래프톤 의장의 AI 승부수",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12222937"
+          },
+          {
+            "text": "메가존클라우드, 韓 기업 최초 AWS AI컨설팅 파트너상 수상",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12222935"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
-        "body": "연합뉴스 정치·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계 이어서 '원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [', '2028년 ‘절벽’ 지나 2030년대 입주 몰린다…향후 20년 서울 공급'도 함께 다뤄졌습니다.",
+        "title": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
+        "body": "연합뉴스 정치·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. [동정] 강주택 부산시의원, 전국복지대상 장애극복 대상 이어서 'HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전', '“18개월 간 양성화 하세요”…무단 용도변경 건축물 사용승인 기회 준다'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "감사원, 尹정부 당시 부동산통계 감사 직원 10명 파면 등 중징계",
+            "text": "[동정] 강주택 부산시의원, 전국복지대상 장애극복 대상",
             "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261130159300001"
+            "url": "https://www.yna.co.kr/view/AKR20261201147100051"
           },
           {
-            "text": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’ … 극과 극 서울 집값 [손품브리핑]",
+            "text": "HS화성, 대구 수성구 랜드마크 ‘궁전맨션’ 재건축 수주 도전",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12221694"
+            "url": "https://www.mk.co.kr/news/realestate/12222779"
           },
           {
-            "text": "2028년 ‘절벽’ 지나 2030년대 입주 몰린다…향후 20년 서울 공급 대해부 [손품100]",
+            "text": "“18개월 간 양성화 하세요”…무단 용도변경 건축물 사용승인 기회 준다",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12222102"
+            "url": "https://www.mk.co.kr/news/realestate/12222762"
           }
         ]
       },
@@ -137,23 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "새벽 강릉 산불에 주민·학생 478명 대피… 헬기 투입해 진화 중",
-        "body": "매일경제·연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 새벽 강릉 산불에 주민·학생 478명 대피… 헬기 투입해 진화 중 이어서 '\"골목대장 이순신이 돌아왔다\"…중구 '충무로 프렌즈' 캐릭터', ''산불 진화' 김민, '나혼산' 조작 의혹 일축..\"소중한 집인데 속상해'도 함께 다뤄졌습니다.",
+        "title": "한컴 \"시총 10% 주주께 돌려드려요\"",
+        "body": "매일경제·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. 한컴 \"시총 10% 주주께 돌려드려요\" 이어서 '데이터 용량 무제한 … 덜쓰면 포인트 적립', '인천 시민단체들 \"인천공항 5단계 사업, 국가계획에 반영돼야\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "새벽 강릉 산불에 주민·학생 478명 대피… 헬기 투입해 진화 중",
+            "text": "한컴 \"시총 10% 주주께 돌려드려요\"",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12222306"
+            "url": "https://www.mk.co.kr/news/it/12222936"
           },
           {
-            "text": "\"골목대장 이순신이 돌아왔다\"…중구 '충무로 프렌즈' 캐릭터",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261201025100004"
+            "text": "데이터 용량 무제한 … 덜쓰면 포인트 적립",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12222934"
           },
           {
-            "text": "'산불 진화' 김민, '나혼산' 조작 의혹 일축..\"소중한 집인데 속상해\" 억측 자제 당부 [핫피플]",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MY4TENTGGU4TGZBTGRRWCN3EHE/"
+            "text": "인천 시민단체들 \"인천공항 5단계 사업, 국가계획에 반영돼야\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261201161200065"
           }
         ]
       },
@@ -162,7 +162,7 @@
         "label": "부동산·경매",
         "emoji": "🏢",
         "title": "떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!",
-        "body": "혜안에서 '떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!' 글이 올라왔습니다. 전자신문에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "body": "혜안에서 '떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
             "text": "떴다...\"전세계 인구 80억명\"을 회전문으로 통과시키는 미친 게임 정식발매!!!!",
@@ -170,9 +170,9 @@
             "url": "https://www.youtube.com/watch?v=ZfkpiIZd9to"
           },
           {
-            "text": "“28억 아파트 사는데 월수입 120만원”…생활고 호소하는 은퇴부부",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261130000483"
+            "text": "장기복무 군인 청약통장 노렸다…‘군인 청약 전문 브로커’ 활개",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12222680"
           }
         ]
       },
@@ -180,18 +180,18 @@
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "LSK아이로봇, AI 주방 설계 자동화 플랫폼 개발…CAD 설계 사업 확장",
-        "body": "매일경제에서 'LSK아이로봇, AI 주방 설계 자동화 플랫폼 개발…CAD 설계 사업 확장' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
+        "body": "AI타임스에서 '광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기' 글이 올라왔습니다. 매일경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "LSK아이로봇, AI 주방 설계 자동화 플랫폼 개발…CAD 설계 사업 확장",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12222299"
+            "text": "광주 자율주행 실증 시작…보행자 원본 영상 AI 학습 가능, 5년 지나면 파기",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218000"
           },
           {
-            "text": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=217961"
+            "text": "‘반도체 기술유출 가담혐의’…대형로펌 대표변호사 구속기로",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12222926"
           }
         ]
       }
@@ -200,82 +200,82 @@
     "past": []
   },
   "stats": {
-    "sources": 35,
+    "sources": 34,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 30.8
+    "elapsed_sec": 31.2
   },
   "ranks": [
+    {
+      "k": "한일전",
+      "r": 520,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHGm8yCgOzRpZZe1jwdlNKM2Kq1StZLGYu2GUBPcY5QHFb6pcXk84yzEmiMaM",
+      "src": "Google Trends"
+    },
+    {
+      "k": "다올투자증권",
+      "r": 320,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-qyEEa60e4j8GQyKyn-NAENqOc4xuqF7ZTtSLetX4nm9DUFt8E1yXibU0ZfU",
+      "src": "Google Trends"
+    },
     {
       "k": "AI",
       "r": 206,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.eee3122a13684862b96126b442700214_R.png",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01110117000006_M00.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "이도현",
+      "k": "식중독",
       "r": 200,
       "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS92dI1FwZykXNjKfRf1IzqXwU6S-xQfw-zrsL5gGGs0PqpOD4QGge7Cei1q5M",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxt9yeE660SGeohAGAI5weFrwZ6y-KHXWWTzZ_UhQdVT9x3v00PmSkLwX73tg",
       "src": "Google Trends"
     },
     {
-      "k": "게임",
+      "k": "뉴스 모음",
       "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스&트렌드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "게임",
+      "r": 163,
       "url": "",
       "img": "https://i.ytimg.com/vi/ZfkpiIZd9to/hqdefault.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "흉기",
+      "k": "지원",
       "r": 163,
       "url": "",
-      "img": "https://www.chosun.com/resizer/v2/GMYDONBVHE3WEZBXMQ3WENRUMU.jpg?auth=a9e216e98b40bd19ec0ab7b55cf0772c9a539dec98b4a0e841e6ba84b7a5ec67&width=1200&height=630&smart=true",
+      "img": "https://www.chosun.com/resizer/v2/APNBPL34SRNV5AAWO2IU46V7RE.jpg?auth=92f83ef75d20cb95a8c5b63e639e5fb1438c55b55ca3881b281c2f5f061f4218&smart=true&width=4985&height=2491",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "피습",
-      "r": 163,
+      "k": "수출",
+      "r": 148,
       "url": "",
-      "img": "https://www.chosun.com/resizer/v2/GMYDONBVHE3WEZBXMQ3WENRUMU.jpg?auth=a9e216e98b40bd19ec0ab7b55cf0772c9a539dec98b4a0e841e6ba84b7a5ec67&width=1200&height=630&smart=true",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.e762e5d5995f4ae5909718cbbb11502d_R.jpg",
       "src": "트렌드픽 수집"
-    },
-    {
-      "k": "중학교",
-      "r": 163,
-      "url": "",
-      "img": "https://www.chosun.com/resizer/v2/GMYDONBVHE3WEZBXMQ3WENRUMU.jpg?auth=a9e216e98b40bd19ec0ab7b55cf0772c9a539dec98b4a0e841e6ba84b7a5ec67&width=1200&height=630&smart=true",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "끝내",
-      "r": 163,
-      "url": "",
-      "img": "https://www.chosun.com/resizer/v2/GMYDONBVHE3WEZBXMQ3WENRUMU.jpg?auth=a9e216e98b40bd19ec0ab7b55cf0772c9a539dec98b4a0e841e6ba84b7a5ec67&width=1200&height=630&smart=true",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "사망",
-      "r": 163,
-      "url": "",
-      "img": "https://www.chosun.com/resizer/v2/GMYDONBVHE3WEZBXMQ3WENRUMU.jpg?auth=a9e216e98b40bd19ec0ab7b55cf0772c9a539dec98b4a0e841e6ba84b7a5ec67&width=1200&height=630&smart=true",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "수소연료전지",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzps3yaO5jDmXsA3kTeUsjLeIS9_K4qRpI3yP0owaHlrlJS9uiLZ49TDwsmoo",
-      "src": "Google Trends"
-    },
-    {
-      "k": "국민연금공단",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBJN0DOXSC2IVNsq5JUFANDN_KslursubzXlp39ogYRqLxuUn15jPfv9YeCtM",
-      "src": "Google Trends"
     }
   ]
 }
