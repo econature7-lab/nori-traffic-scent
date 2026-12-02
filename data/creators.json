@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-02T22:07:55+09:00",
+  "generated_at": "2026-12-03T02:28:53+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 31,
-    "label": "No.31 (12.02)",
-    "date": "2026-12-02"
+    "no": 32,
+    "label": "No.32 (12.03)",
+    "date": "2026-12-03"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,63 +20,63 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "전북 대 감바 오사카",
-      "rise": 440,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 2,
-      "keyword": "정을영",
-      "rise": 320,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 3,
-      "keyword": "대구 대 화성",
-      "rise": 240,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 4,
       "keyword": "AI",
-      "rise": 235,
+      "rise": 249,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 5,
-      "keyword": "베스티",
+      "rank": 2,
+      "keyword": "예고편",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "keyword": "정치",
+      "rise": 177,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 4,
       "keyword": "엔터프라이즈 IT",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 5,
+      "keyword": "현혹",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "티저",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 7,
-      "keyword": "예고편",
+      "keyword": "이유",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "유퀴즈",
+      "keyword": "유시민",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "티켓링크",
+      "keyword": "파울루 벤투",
       "rise": 160,
       "source": "Google Trends",
       "url": ""
@@ -90,164 +90,210 @@
     }
   ],
   "brief": {
-    "no": "No.31",
-    "date": "2026-12-02",
-    "label": "12.02",
-    "title": "시대의 어른, 버핏이 남긴 난소 로또 철학 [논설실 Pick]",
-    "lead": "2026-12-02 기준 기사 32건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "no": "No.32",
+    "date": "2026-12-03",
+    "label": "12.03",
+    "title": "경제와 기술 분야의 주요 현안과 부동산 정책 변화의 흐름",
+    "lead": "국회 본회의를 통과한 예산안과 종부세 공제 법안을 비롯해 경제·증시, IT·AI, 부동산·정책 분야의 주요 수집 목록을 정리했습니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘시대의 어른, 버핏이 남긴 난소 로또 철학 [논설실 Pick]’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는…’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘국회, 실거주 차등 종합부동산세·장특공제 본회의 처리’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘시대의 어른, 버핏이 남긴 난소 로또 철학 […’ 소식이 가장 눈에 띄고, ‘[인사] 농협중앙회·농협경제지주’도 함께 올라왔습니다. IT·AI는 ‘美 데이터센터 건설 유예 땐 中이 웃는다?…뉴…’ 보도와 ‘[속보] 가상자산 소득 과세 2년 유예…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘국회, 실거주 차등 종합부동산세·장특공제 본회…’ 소식이 중심이고, ‘[속보] 1주택 종부세 공제, 거주 1…’도 같이 볼 만합니다. 사회·생활에서는 ‘인생 처음 내 명함 생겨 트와이스 지효, 1인…’를 비롯해 ‘혁신당, 與·국힘 예산안 합의 처리에…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘전북 대 감바 오사카’, ‘정을영’, ‘대구 대 화성’, ‘AI’, ‘베스티’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘My Wish’ — 조회 228,333회로 가장 앞섰습니다. ‘토르가 진짜 미쳤습니다.. ≪어벤져스: 둠…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 트렌드픽 브리프의 핵심 흐름은 국회 본회의를 통과한 주요 예산안 및 부동산 정책 관련 법안과 산업계 전반의 소식입니다. 경제·증시 분야에서는 국힘이 예산안 처리에 나선 가운데 추경호 현장 행정으로 국내생산세액공제 대상에 전기차가 포함되었습니다. 부동산·정책 분야에서는 1주택 종부세 공제가 거주 14억 원, 비거주 12억 원으로 확정되어 본회의를 통과했으며, 안 팔리는 세 낀 집을 공공임대로 돌리는 방안 등이 함께 다뤄졌습니다.",
+      "경제·증시 분야에서는 추경호 현장 행정으로 국내생산세액공제 대상에 '전기차'가 포함된 소식과 코스닥社 임원이 PEF 임원에 인수정보를 흘려 200억대 부당이득을 챙긴 사건을 살펴봐야 합니다. IT·AI 분야에서는 사람 대신 AI가 응답하는 여론조사와 함께 AI 활용 내역 공개 요구가 제기된 점을 확인해야 합니다. 부동산·정책 분야에서는 1주택 종부세 공제가 '거주 14억·비거주 12억'으로 본회의를 통과한 내용을 가장 먼저 확인해야 합니다. 사회·생활 분야에서는 러시아의 키이우 주재 외교관 철수 요구와 타격왕 출신 선수의 보류권 해제 및 이적 가능성 관련 소식을 볼 수 있습니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 AI, 예고편, 정치, 엔터프라이즈 IT, 현혹, 티저, 이유, 유시민 등이 있습니다. 유튜브와 커뮤니티에서는 디즈니+ '현혹' 티저 예고편과 수지 송정화 관련 게시글이 주목받고 있습니다. 앱스토어 순위에서는 피클과 Claude by Anthropic, 하나은행 등이 상위권을 차지하고 있습니다."
     ],
     "highlights": [
       {
-        "label": "경제·증시",
-        "text": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
-        "url": "https://www.mk.co.kr/news/economy/12224469",
+        "label": "부동산·정책",
+        "text": "1주택 종부세 공제 ‘거주 14억·비거주 12억’ 법안 본회의 통과",
+        "url": "",
         "source": "매일경제"
       },
       {
         "label": "IT·AI",
-        "text": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
-        "url": "https://www.mk.co.kr/news/it/12224475",
-        "source": "매일경제"
+        "text": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+        "url": "",
+        "source": "조선일보"
       },
       {
-        "label": "부동산·정책",
-        "text": "국회, ‘실거주 차등’ 종합부동산세·장특공제 본회의 처리",
-        "url": "https://www.chosun.com/politics/assembly/2026/12/02/TSADNG53YVDXDMED4W7K2IHATY/",
-        "source": "조선일보"
+        "label": "경제·증시",
+        "text": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함",
+        "url": "",
+        "source": "연합뉴스 경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12224469"
+        "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202186200001"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12224475"
+        "title": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/03/NLJAKNYLAFFXPEQFYXPRHBHWFQ/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "국회, ‘실거주 차등’ 종합부동산세·장특공제 본회의 처리",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/politics/assembly/2026/12/02/TSADNG53YVDXDMED4W7K2IHATY/"
+        "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202184651001"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "\"인생 처음 내 명함 생겨\" 트와이스 지효, 1인 기획사 근황 공개",
+        "title": "러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요구",
         "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GY3GIMDCMIZDCN3EMYYWMNLEME/"
+        "url": "https://www.chosun.com/international/international_general/2026/12/03/MIZDAMBYMVQTAN3FG4YWIZJSMM/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[인사] 농협중앙회·농협경제지주",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261202185900030"
+        "title": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12224469"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
-        "body": "경제·증시에서는 ‘시대의 어른, 버핏이 남긴 난소 로또 철학 [논설실 Pick]’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[인사] 농협중앙회·농협경제지주’, ‘추경호 현장 행정으로 국내생산세액공제 대상에 전기차 포함(종합)’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+        "body": "국힘이 예산안 처리에 나서며 아쉽지만 나름 최선이라는 입장을 밝혔고, 일각에서는 여당의 들러리라는 지적이 나왔습니다. 추경호 현장 행정으로 국내생산세액공제 대상에 전기차가 포함되었습니다. 코스닥社 임원이 PEF 임원에 인수정보를 흘려 200억대 부당이득을 취한 사건도 함께 수집되었습니다.",
         "points": [
           {
-            "text": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12224469"
+            "text": "예산안 처리 관련 여당 입장을 확인합니다.",
+            "source": "연합뉴스 경제",
+            "url": ""
           },
           {
-            "text": "[인사] 농협중앙회·농협경제지주",
+            "text": "전기차 세액공제 포함 내용을 파악합니다.",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261202185900030"
+            "url": ""
           },
           {
-            "text": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함(종합)",
+            "text": "부당이득 사건의 주요 내용을 점검합니다.",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261202154551053"
+            "url": ""
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
-        "body": "IT·AI에서는 ‘美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 이곳 [MK Biz…’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[속보] 가상자산 소득 과세 2년 유예 소득세법, 본회의 통과’, ‘유료AI 금수저, 무료 흙수저?…패딩·운동화 이어 교실계급도 됐다’도 함께 올라왔습니다. 매일경제 등이 전한 소식입니다.",
+        "title": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+        "body": "사람 대신 AI가 응답하는 여론조사가 등장하면서 AI 활용 내역을 공개해야 한다는 목소리가 나옵니다. 삼성 자회사 반도체 기술 유출에 가담한 변호사가 구속되었습니다. 구글은 100만 회 가상 실험으로 암 치료 후보를 발굴하는 셀젬마를 공개했습니다.",
         "points": [
           {
-            "text": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Bi…",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12224475"
+            "text": "AI 여론조사 관련 공개 요구를 확인합니다.",
+            "source": "조선일보",
+            "url": ""
           },
           {
-            "text": "[속보] ‘가상자산 소득 과세 2년 유예’ 소득세법, 본회의 통과",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/politics/12224457"
+            "text": "반도체 기술 유출 구속 건을 파악합니다.",
+            "source": "연합뉴스 사회",
+            "url": "https://www.mk.co.kr/news/society/12224497"
           },
           {
-            "text": "유료AI 금수저, 무료 흙수저?…패딩·운동화 이어 ‘교실계급도’ 됐다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12224439"
+            "text": "구글의 셀젬마 공개 소식을 점검합니다.",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218025"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "국회, ‘실거주 차등’ 종합부동산세·장특공제 본회의 처리",
-        "body": "부동산·정책에서는 ‘국회, 실거주 차등 종합부동산세·장특공제 본회의 처리’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[속보] 1주택 종부세 공제, 거주 14억·비거주 12억 법안 본회의…’, ‘안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년’도 함께 올라왔습니다. 조선일보, 매일경제, 매일경제 부동산 등이 전한 소식입니다.",
+        "title": "1주택 종부세 공제, ‘거주 14억·비거주 12억’ 법안 본회의 통과",
+        "body": "1주택 종부세 공제가 거주 14억 원, 비거주 12억 원으로 확정되는 법안이 본회의를 통과했습니다. 안 팔리는 세 낀 집을 공공임대로 돌려 무주택자에게 최장 20년 공급하는 방안이 추진됩니다. LH는 내년에 64조 8천억 원을 투자할 예정입니다.",
         "points": [
           {
-            "text": "국회, ‘실거주 차등’ 종합부동산세·장특공제 본회의 처리",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/politics/assembly/2026/12/02/TSADNG53YVDXDMED4W7K2IHATY/"
-          },
-          {
-            "text": "[속보] 1주택 종부세 공제, ‘거주 14억·비거주 12억’ 법안 본회의 통과",
+            "text": "종부세 공제 본회의 통과 안을 확인합니다.",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/politics/12224462"
+            "url": ""
           },
           {
-            "text": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+            "text": "공공임대 활용 방안을 파악합니다.",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12224324"
+            "url": ""
+          },
+          {
+            "text": "LH 투자 계획을 점검합니다.",
+            "source": "매일경제 부동산",
+            "url": ""
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "\"인생 처음 내 명함 생겨\" 트와이스 지효, 1인 기획사 근황 공개",
-        "body": "사회·생활에서는 ‘인생 처음 내 명함 생겨 트와이스 지효, 1인 기획사 근황 공개’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘혁신당, 與·국힘 예산안 합의 처리에 10조 넘게 밀실 증액’, ‘베스티, 완전체 결성 빠른 이유 송혜교·강동원 활약···사고친 멤버 없…’도 함께 올라왔습니다. 조선일보, 연합뉴스 정치 등이 전한 소식입니다.",
+        "title": "\"선수 앞길 어떻게 막겠나\" 보류권 풀렸다! 타격왕 출신에 수비상 싹쓸이, 이적 가능할까",
+        "body": "러시아가 키이우 주재 외교관에게 철수를 요구하며 대사관을 공격하고 싶지 않다는 입장을 밝혔습니다. 타격왕 출신에 수비상을 싹쓸이한 선수의 보류권이 풀리면서 이적 가능성이 제기되었습니다. 관련 소식이 조선일보를 통해 보도되었습니다.",
         "points": [
           {
-            "text": "\"인생 처음 내 명함 생겨\" 트와이스 지효, 1인 기획사 근황 공개",
+            "text": "키이우 주재 외교관 철수 요구를 확인합니다.",
             "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GY3GIMDCMIZDCN3EMYYWMNLEME/"
+            "url": ""
           },
           {
-            "text": "혁신당, 與·국힘 '예산안 합의 처리'에 \"10조 넘게 밀실 증액\"",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261202189700001"
+            "text": "선수 보류권 해제 및 이적설을 파악합니다.",
+            "source": "조선일보",
+            "url": ""
           },
           {
-            "text": "베스티, 완전체 결성 빠른 이유 \"송혜교·강동원 활약···사고친 멤버 없어\"('유퀴즈')",
+            "text": "사회·생활 분야 주요 뉴스를 점검합니다.",
             "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/MZSTAMBQMUZDKMBYMY4WMY3EGQ/"
+            "url": ""
+          }
+        ]
+      },
+      {
+        "key": "comm",
+        "label": "커뮤니티",
+        "title": "'현혹' 수지 송정화 티저 떴다",
+        "body": "커뮤니티와 유튜브에서는 디즈니+ '현혹' 티저 예고편과 수지 송정화 캐스팅 관련 게시글이 큰 관심을 받았습니다. 유시민 관련 보배드림 게시글과 다양한 더쿠 인기글이 수집되었습니다. 대중의 관심이 집중된 키워드와 콘텐츠 순위가 확인되었습니다.",
+        "points": [
+          {
+            "text": "현혹 티저 예고편 반응을 확인합니다.",
+            "source": "디즈니 플러스 코리아",
+            "url": "https://www.youtube.com/watch?v=csBdXFyENq4"
+          },
+          {
+            "text": "커뮤니티 내 인기글 주제를 파악합니다.",
+            "source": "네이트판",
+            "url": ""
+          },
+          {
+            "text": "유튜브 인기 영상을 점검합니다.",
+            "source": "무비띵크_Movie Think",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "key": "apptech",
+        "label": "앱·게임",
+        "title": "앱스토어 1위 피클: 나만의 AI 에이전트 외 상위 순위",
+        "body": "앱스토어 생산성 부문에서 피클이 1위를 차지했으며 Claude by Anthropic이 2위에 올랐습니다. 금융 부문에서는 새로워진 하나원큐를 선보인 하나은행이 3위를 기록했습니다. 땡겨요와 Google Gemini 등이 그 뒤를 이었습니다.",
+        "points": [
+          {
+            "text": "앱스토어 생산성 순위를 확인합니다.",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "금융 앱 순위 변동을 파악합니다.",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "기타 인기 앱 순위를 점검합니다.",
+            "source": "앱스토어",
+            "url": ""
           }
         ]
       }
@@ -256,47 +302,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 10,
       "items": [
+        {
+          "title": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/03/NLJAKNYLAFFXPEQFYXPRHBHWFQ/",
+          "kind": "news",
+          "time": "1시간 전",
+          "hot": 80
+        },
+        {
+          "title": "‘삼성 자회사 반도체 기술 유출’ 가담 변호사 구속",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12224497",
+          "kind": "news",
+          "time": "3시간 전",
+          "hot": 79
+        },
+        {
+          "title": "'반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261202181600004",
+          "kind": "news",
+          "time": "3시간 전",
+          "hot": 78
+        },
         {
           "title": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
           "source": "매일경제",
           "url": "https://www.mk.co.kr/news/it/12224475",
           "kind": "news",
-          "time": "6분 전",
-          "hot": 80
-        },
-        {
-          "title": "유료AI 금수저, 무료 흙수저?…패딩·운동화 이어 ‘교실계급도’ 됐다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12224439",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 78
+          "time": "4시간 전",
+          "hot": 77
         },
         {
           "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
           "kind": "news",
-          "time": "3시간 전",
-          "hot": 76
-        },
-        {
-          "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
-          "kind": "news",
-          "time": "4시간 전",
+          "time": "8시간 전",
           "hot": 75
-        },
-        {
-          "title": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261202174400061",
-          "kind": "news",
-          "time": "4시간 전",
-          "hot": 74
         }
       ]
     },
@@ -305,11 +351,11 @@
       "count": 8,
       "items": [
         {
-          "title": "국회, ‘실거주 차등’ 종합부동산세·장특공제 본회의 처리",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/02/TSADNG53YVDXDMED4W7K2IHATY/",
+          "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261202184651001",
           "kind": "news",
-          "time": "9분 전",
+          "time": "3시간 전",
           "hot": 72
         },
         {
@@ -317,7 +363,7 @@
           "source": "매일경제",
           "url": "https://www.mk.co.kr/news/politics/12224462",
           "kind": "news",
-          "time": "32분 전",
+          "time": "4시간 전",
           "hot": 71
         },
         {
@@ -325,7 +371,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12224324",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "8시간 전",
           "hot": 70
         },
         {
@@ -333,7 +379,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12224237",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "8시간 전",
           "hot": 69
         },
         {
@@ -341,7 +387,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12224238",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "8시간 전",
           "hot": 68
         }
       ]
@@ -360,7 +406,7 @@
           "source": "바이라인네트워크",
           "url": "https://byline.network/2026/12/2-514/",
           "kind": "blog",
-          "time": "2시간 전",
+          "time": "6시간 전",
           "hot": 62
         }
       ]
@@ -370,43 +416,43 @@
       "count": 12,
       "items": [
         {
-          "title": "별을 품은 소드마스터",
+          "title": "육아일기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=816809",
+          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "쪽팔려게임",
+          "title": "재벌집 막내아들",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=847135",
+          "url": "https://comic.naver.com/webtoon/list?titleId=800770",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "천마는 조용히 살고싶다",
+          "title": "게임 속 바바리안으로 살아남기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=834502",
+          "url": "https://comic.naver.com/webtoon/list?titleId=808482",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "전지적 독자 시점",
+          "title": "풍작이에요, 마왕님!",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=747269",
+          "url": "https://comic.naver.com/webtoon/list?titleId=837486",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "멸귀수도전",
+          "title": "전직지존",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=851689",
+          "url": "https://comic.naver.com/webtoon/list?titleId=852845",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         }
       ]

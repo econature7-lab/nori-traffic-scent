@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-03",
+  "issue": {
+    "no": 32,
+    "label": "No.32 (12.03)",
+    "date": "2026-12-03"
+  },
+  "generated_at": "2026-12-03T02:28:53+09:00",
+  "brief": {
+    "no": "No.32",
+    "date": "2026-12-03",
+    "label": "12.03",
+    "weekday": "목",
+    "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러 · 사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야 · 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+    "lead": "IT·AI에서는 '사람 대신 AI가 응답하는 여론조사…“AI 활용…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '미래대응기금 신설·실거주 1주택 종부세 공제…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202186200001",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120204080001300_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/03/NLJAKNYLAFFXPEQFYXPRHBHWFQ/",
+        "img": "https://www.chosun.com/resizer/v2/OVCWIWWTMFFH7FIYX66CK23CNU.jpg?auth=749fb0eb42c7cd44e6197138eb50bf0c8b5c81ce450b4b6ded03fca4ed2113e9&smart=true&width=1448&height=1086"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202184651001",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120220920001301_P2.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요구",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/03/MIZDAMBYMVQTAN3FG4YWIZJSMM/",
+        "img": "https://www.chosun.com/resizer/v2/MJRGCNZWMVSDEMLFME4WGZTCG4.jpg?auth=cab2702c3000a5a148e53a6e500376ebf436fa272b1c82d7e2abd4979f86ad26&smart=true&width=5000&height=3597"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12224469",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.d3ae704be0a443baa7ff41a0a25178b1_R.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\" 이어서 '시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]', '[인사] 농협중앙회·농협경제지주'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202186200001"
+          },
+          {
+            "text": "시대의 어른, 버핏이 남긴 ‘난소 로또’ 철학 [논설실 Pick]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12224469"
+          },
+          {
+            "text": "[인사] 농협중앙회·농협경제지주",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202185900030"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+        "body": "조선일보·매일경제·연합뉴스 사회 등이 전한 IT·AI 흐름입니다. 사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야” 이어서 '‘삼성 자회사 반도체 기술 유출’ 가담 변호사 구속', ''반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "사람 대신 AI가 응답하는 여론조사…“AI 활용 내역 공개해야”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/03/NLJAKNYLAFFXPEQFYXPRHBHWFQ/"
+          },
+          {
+            "text": "‘삼성 자회사 반도체 기술 유출’ 가담 변호사 구속",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12224497"
+          },
+          {
+            "text": "'반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261202181600004"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+        "body": "연합뉴스 경제·매일경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합) 이어서 '[속보] 1주택 종부세 공제, ‘거주 14억·비거주 12억’ 법안 본회의', '안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202184651001"
+          },
+          {
+            "text": "[속보] 1주택 종부세 공제, ‘거주 14억·비거주 12억’ 법안 본회의 통과",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12224462"
+          },
+          {
+            "text": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12224324"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요구",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. 러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요구 이어서 '\"선수 앞길 어떻게 막겠나\" 보류권 풀렸다! 타격왕 출신에 수비상 싹쓸이', '美국무장관, “트럼프, 김정은 만날 의향 있지만 간절히 원하진 않아”'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "러시아 “대사관 공격하고 싶지 않아”… 키이우 주재 외교관에 철수 요구",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/03/MIZDAMBYMVQTAN3FG4YWIZJSMM/"
+          },
+          {
+            "text": "\"선수 앞길 어떻게 막겠나\" 보류권 풀렸다! 타격왕 출신에 수비상 싹쓸이, 이적 가능할까",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/baseball/2026/12/03/MU4GIOLFMM4DKMRSGUZGEZTEMM/"
+          },
+          {
+            "text": "美국무장관, “트럼프, 김정은 만날 의향 있지만 간절히 원하진 않아”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/03/POA3FJJ5KBBNBP7VHURG32MGPY/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "LH, 내년 64.8조 투자 … 택지 확보에 29.8조",
+        "body": "매일경제 부동산에서 'LH, 내년 64.8조 투자 … 택지 확보에 29.8조' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "LH, 내년 64.8조 투자 … 택지 확보에 29.8조",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12224237"
+          },
+          {
+            "text": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12224238"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
+        "body": "매일경제에서 '美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Rev' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "美 데이터센터 건설 유예 땐 中이 웃는다?…뉴욕대 석학이 집은 수혜지는 ‘이곳’ [MK Biz Review]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12224475"
+          },
+          {
+            "text": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261202174400061"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 34,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 32.1
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 249,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/OVCWIWWTMFFH7FIYX66CK23CNU.jpg?auth=749fb0eb42c7cd44e6197138eb50bf0c8b5c81ce450b4b6ded03fca4ed2113e9&smart=true&width=1448&height=1086",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/k6xDu0E5_aw/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "정치",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "엔터프라이즈 IT",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "현혹",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/csBdXFyENq4/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "티저",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/csBdXFyENq4/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "이유",
+      "r": 163,
+      "url": "",
+      "img": "https://thumb.pann.com/tc_240x152/https://fimg6.pann.com/new/download.jsp?FileID=69710544",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "유시민",
+      "r": 163,
+      "url": "",
+      "img": "https://image.bobaedream.co.kr/mobile/iphone/common/headTitle.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "파울루 벤투",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyxPUc7VYejizJGcfz4eoqiN2FK-G5USzzrKqOXuxLJEYcdxD0ziQFcDjowWc",
+      "src": "Google Trends"
+    },
+    {
+      "k": "차기",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202181152002_02_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
