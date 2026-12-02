@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-02",
+  "issue": {
+    "no": 29,
+    "label": "No.29 (12.02)",
+    "date": "2026-12-02"
+  },
+  "generated_at": "2026-12-02T10:08:13+09:00",
+  "brief": {
+    "no": "No.29",
+    "date": "2026-12-02",
+    "label": "12.02",
+    "weekday": "수",
+    "title": "[經濟小史] 1934년의 케네디 2026년의 김용범 · 대전시, 청년공간서 AI구독·논문 검색·외국어 강의 서비스 · 남산·용산공원·한강 잇는다…IPARK현대산업개발의 용산 개발 ",
+    "lead": "IT·AI에서는 '대전시, 청년공간서 AI구독·논문 검색·외국어 …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '남산·용산공원·한강 잇는다…IPARK현대산업…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "[經濟小史] 1934년의 케네디 2026년의 김용범",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261201050900546",
+        "img": "https://img.yna.co.kr/photo/etc/gt/2025/04/26/PGT20250426098801009_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "대전시, 청년공간서 AI구독·논문 검색·외국어 강의 서비스",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261202061800063",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202061800063_01_i_P2.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "남산·용산공원·한강 잇는다…IPARK현대산업개발의 용산 개발 청사진",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12223689",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.45e9e9ac2a864a8e8ecddd8efdba5a50_R.png"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "해체 앞둔 ‘58년 부잣집’ 깜짝공개 … 2주간 수천 명 몰려 확인한 것은",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/realestate/12223178",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.fd22ff01a12248ab9995ea29df510775_R.jpg"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "대구 청년친화 중견기업 취업하면 250만원 지원",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202057600053",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202057600053_01_i_P2.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "[經濟小史] 1934년의 케네디 2026년의 김용범",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. [經濟小史] 1934년의 케네디 2026년의 김용범 이어서 '대구 청년친화 중견기업 취업하면 250만원 지원', 'GS건설, 11단계 하자 예방 체계 가동…선제적 품질관리 강화'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "[經濟小史] 1934년의 케네디 2026년의 김용범",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261201050900546"
+          },
+          {
+            "text": "대구 청년친화 중견기업 취업하면 250만원 지원",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202057600053"
+          },
+          {
+            "text": "GS건설, 11단계 하자 예방 체계 가동…선제적 품질관리 강화",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202062100003"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "대전시, 청년공간서 AI구독·논문 검색·외국어 강의 서비스",
+        "body": "연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 대전시, 청년공간서 AI구독·논문 검색·외국어 강의 서비스 이어서 '당진에도 자율주행 셔틀버스 달린다…화∼토요일 하루 6회', '네이버·광주은행, 광주·전남 소상공인 대출이자 지원'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "대전시, 청년공간서 AI구독·논문 검색·외국어 강의 서비스",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261202061800063"
+          },
+          {
+            "text": "당진에도 자율주행 셔틀버스 달린다…화∼토요일 하루 6회",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261202058500063"
+          },
+          {
+            "text": "네이버·광주은행, 광주·전남 소상공인 대출이자 지원",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261202055000017"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "남산·용산공원·한강 잇는다…IPARK현대산업개발의 용산 개발 청사진",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 남산·용산공원·한강 잇는다…IPARK현대산업개발의 용산 개발 청사진 이어서 '“서울은 청약 흥행, 경기는 미달되거나 쏠림”…11월 분양시장 ‘온도차’', '전월세 공급 확대 “빨리 빨리”…공공이 기존주택 사들여 무주택자에 임대'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "남산·용산공원·한강 잇는다…IPARK현대산업개발의 용산 개발 청사진",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12223689"
+          },
+          {
+            "text": "“서울은 청약 흥행, 경기는 미달되거나 쏠림”…11월 분양시장 ‘온도차’",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12223621"
+          },
+          {
+            "text": "전월세 공급 확대 “빨리 빨리”…공공이 기존주택 사들여 무주택자에 임대",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/economy/12223596"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "해체 앞둔 ‘58년 부잣집’ 깜짝공개 … 2주간 수천 명 몰려 확인한 것은",
+        "body": "매일경제·연합뉴스 경제·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. 해체 앞둔 ‘58년 부잣집’ 깜짝공개 … 2주간 수천 명 몰려 확인한 것은 이어서 '[게시판] 데이터처·인구전략위, '인구정책 지표 개발' 업무협약', '서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "해체 앞둔 ‘58년 부잣집’ 깜짝공개 … 2주간 수천 명 몰려 확인한 것은",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12223178"
+          },
+          {
+            "text": "[게시판] 데이터처·인구전략위, '인구정책 지표 개발' 업무협약",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261202055800002"
+          },
+          {
+            "text": "서서울미술관, 英 셰자드 다우드 개인전…첫 뉴미디어 국제전",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261201162800004"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "[12/2, 매경부동산 추천매물] 강동구 메디컬 적합 투자용 빌딩 85억 등",
+        "body": "매일경제 부동산에서 '[12/2, 매경부동산 추천매물] 강동구 메디컬 적합 투자용 빌딩 85억 등' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "[12/2, 매경부동산 추천매물] 강동구 메디컬 적합 투자용 빌딩 85억 등",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12223550"
+          },
+          {
+            "text": "“기다렸다! 반포 5007가구 로또 청약” … 당첨 확률 높일 4가지 전략",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12222699"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "'산업부터 일상까지 AI 전환'…경북도, 미래 도정 방향 논의",
+        "body": "연합뉴스 산업에서 ''산업부터 일상까지 AI 전환'…경북도, 미래 도정 방향 논의' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "'산업부터 일상까지 AI 전환'…경북도, 미래 도정 방향 논의",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261202057700053"
+          },
+          {
+            "text": "[AI리더의 서가] 이상한 AI 속이는 AI 위험한 AI",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=217877"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 34.5
+  },
+  "ranks": [
+    {
+      "k": "퇴직",
+      "r": 520,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHDvOGYJpUyWg9XMSGE88vphxbwQAFZvxvYi0xDz2eYomYGSC1YdLibFIR5SA",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 264,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202061800063_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "김유정",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe1dAQ2QGOH6m0ppgGuW42IMrCulyLq1Z3zF5ZI5tVks3AzOTPka_xOqxgEw8",
+      "src": "Google Trends"
+    },
+    {
+      "k": "사회",
+      "r": 177,
+      "url": "",
+      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/Q7-465x522.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "엔터프라이즈 IT",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "개발",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2020/11/06/43/PCM20201106000143990_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "빨리",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/217975_222392_1816.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "버핏",
+      "r": 163,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.574c8c0234b34685b2d7b24a3a1a5803_R.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "별세",
+      "r": 163,
+      "url": "",
+      "img": "https://social.news.hada.io/topic/38216/p4996d9af17569b93b2e915069e61931",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "지원",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202057600053_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
