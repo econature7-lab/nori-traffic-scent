@@ -1,58 +1,58 @@
 {
   "date": "2026-12-03",
   "issue": {
-    "no": 33,
-    "label": "No.33 (12.03)",
+    "no": 34,
+    "label": "No.34 (12.03)",
     "date": "2026-12-03"
   },
-  "generated_at": "2026-12-03T10:08:05+09:00",
+  "generated_at": "2026-12-03T21:34:15+09:00",
   "brief": {
-    "no": "No.33",
+    "no": "No.34",
     "date": "2026-12-03",
     "label": "12.03",
     "weekday": "목",
-    "title": "주식으로 많이 벌었던 OK·한국투자저축銀, 3분기는 순익 급감 · 루닛, MS 마켓플레이스서 의료AI 판매…북미 시장 공략 · “갈 곳도 없고 갈 수도 없어요”…서울 전세거래 절반은 재계약",
-    "lead": "IT·AI에서는 '루닛, MS 마켓플레이스서 의료AI 판매…북미 …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“갈 곳도 없고 갈 수도 없어요”…서울 전세…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝' · ‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해  · 구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+    "lead": "IT·AI에서는 '‘아마존 창업자’ 설립 기업까지… 신세계그룹, …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '구미 지역주택조합 자금 120억 빼돌린 조합…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "주식으로 많이 벌었던 OK·한국투자저축銀, 3분기는 순익 급감",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/MY4DSYLCMIZWCMDCMM4TCNTCMY/",
-        "img": "https://image.chosun.com/thumb_meta.png"
+        "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261203193600002",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111380001300_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "루닛, MS 마켓플레이스서 의료AI 판매…북미 시장 공략",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12224824",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261203.616a8c7ad1e343b288e389d9fcf2bd5e_R.jpg"
+        "title": "‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/market_trend/2026/12/03/MIYWKYTFMZTDQZDBHE3DKZTBMI/",
+        "img": "https://www.chosun.com/resizer/v2/GUZDGM3GMVTDAODBGA4DQZTBGE.jpg?auth=b9d33faf91120f2eda5ad7029713a4c162ac795d37862cc85ca973e69a8cc6c8&smart=true&width=1440&height=961"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“갈 곳도 없고 갈 수도 없어요”…서울 전세거래 절반은 재계약",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12224829",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261203.1ed30ea5cb42469ea371317572bbebb5_R.jpg"
+        "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261203189900053",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203189900053_01_i_P2.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[단독] 재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
+        "title": "남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야”",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12224828",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261202.cbebc4d3198e4448b782bdb030ffab72_R.jpg"
+        "url": "https://www.mk.co.kr/news/society/12225610",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261203.75c49c3f81cd4b9086aea77c9c0e51c8_R.png"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "현대그린푸드, 간편식 생산라인 증설…상온·냉동 제품군 확대",
+        "title": "한국잡월드 이사장에 박효진 전 전교조 사무처장",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261203036000030",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203036000030_01_i_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261203185100530",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203185100530_02_i_P2.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "주식으로 많이 벌었던 OK·한국투자저축銀, 3분기는 순익 급감",
-        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 주식으로 많이 벌었던 OK·한국투자저축銀, 3분기는 순익 급감 이어서 '현대그린푸드, 간편식 생산라인 증설…상온·냉동 제품군 확대', '‘매출 1위’ 키트루다보다 암 진행 늦춘 중국 이중항체 신약…한국엔 삼중'도 함께 다뤄졌습니다.",
+        "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝' 이어서 '한국잡월드 이사장에 박효진 전 전교조 사무처장', '與특위, '2037년 65세 정년' 법안 발의…입법 절차 본격화'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "주식으로 많이 벌었던 OK·한국투자저축銀, 3분기는 순익 급감",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/MY4DSYLCMIZWCMDCMM4TCNTCMY/"
-          },
-          {
-            "text": "현대그린푸드, 간편식 생산라인 증설…상온·냉동 제품군 확대",
+            "text": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261203036000030"
+            "url": "https://www.yna.co.kr/view/AKR20261203193600002"
           },
           {
-            "text": "‘매출 1위’ 키트루다보다 암 진행 늦춘 중국 이중항체 신약…한국엔 삼중항체 있다",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/science/2026/12/03/MEZWIZBUMRSDOOJRGNRWGNLFHA/"
+            "text": "한국잡월드 이사장에 박효진 전 전교조 사무처장",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261203185100530"
+          },
+          {
+            "text": "與특위, '2037년 65세 정년' 법안 발의…입법 절차 본격화",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261203176200001"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "루닛, MS 마켓플레이스서 의료AI 판매…북미 시장 공략",
-        "body": "매일경제·조선일보·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. 루닛, MS 마켓플레이스서 의료AI 판매…북미 시장 공략 이어서 '‘얼굴 결제’ 경쟁 네이버페이·토스, 키오스크로 전장 확대', '노동부 내년 예산 39조1천억원…자격시험 AI 부정 방지에 213억'도 함께 다뤄졌습니다.",
+        "title": "‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자",
+        "body": "조선일보·연합뉴스 경제·연합뉴스 사회 등이 전한 IT·AI 흐름입니다. ‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자 이어서 '신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자', ''AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "루닛, MS 마켓플레이스서 의료AI 판매…북미 시장 공략",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12224824"
-          },
-          {
-            "text": "‘얼굴 결제’ 경쟁 네이버페이·토스, 키오스크로 전장 확대",
+            "text": "‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자",
             "source": "조선일보",
-            "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/GA2WGMBSGI4GEYZQMIYDENRWGA/"
+            "url": "https://www.chosun.com/economy/market_trend/2026/12/03/MIYWKYTFMZTDQZDBHE3DKZTBMI/"
           },
           {
-            "text": "노동부 내년 예산 39조1천억원…자격시험 AI 부정 방지에 213억",
+            "text": "신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261203047000530"
+            "url": "https://www.yna.co.kr/view/AKR20261203188800030"
+          },
+          {
+            "text": "'AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261203051351004"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "“갈 곳도 없고 갈 수도 없어요”…서울 전세거래 절반은 재계약",
-        "body": "매일경제·조선일보·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “갈 곳도 없고 갈 수도 없어요”…서울 전세거래 절반은 재계약 이어서 '대명건설, 전 호실 전용 84㎡ ‘에르노 플레이스 위례’ 4일 분양', '“미래 경쟁력 강화 위한 인재 확보”…쌍용건설, 2027년 신입사원 채용'도 함께 다뤄졌습니다.",
+        "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+        "body": "연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소 이어서 '1년10개월만에…서울 집값 떨어졌다', '서울아파트값 하락 전환에 홍지선 \"제 속도 찾는 중\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "“갈 곳도 없고 갈 수도 없어요”…서울 전세거래 절반은 재계약",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12224829"
+            "text": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261203189900053"
           },
           {
-            "text": "대명건설, 전 호실 전용 84㎡ ‘에르노 플레이스 위례’ 4일 분양",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/realty/apartment_sales/2026/12/03/MNTDOZRQGZSTGZJQHBTDGMBQMQ/"
-          },
-          {
-            "text": "“미래 경쟁력 강화 위한 인재 확보”…쌍용건설, 2027년 신입사원 채용",
+            "text": "1년10개월만에…서울 집값 떨어졌다",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12224737"
+            "url": "https://www.mk.co.kr/news/realestate/12225496"
+          },
+          {
+            "text": "서울아파트값 하락 전환에 홍지선 \"제 속도 찾는 중\"",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12225403"
           }
         ]
       },
@@ -137,23 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "[단독] 재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
-        "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. [단독] 재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다 이어서 '[MK시그널] CNB 파이낸셜 매도신호 포착, 수익률 36.3% 달성', '김민석, 조희대 사법부 겨냥 “계엄 때 즉각 발언했어야”'도 함께 다뤄졌습니다.",
+        "title": "남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야”",
+        "body": "매일경제·연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야” 이어서 ''계엄 2년' 옹호 집회 잇달아…시민들 \"역사 거꾸로 가나\"(종합)', '故 신해철 '마왕' 귀환인 줄..'장발' 지드래곤(GD) 비하인드컷 美쳤'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[단독] 재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
+            "text": "남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야”",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12224828"
+            "url": "https://www.mk.co.kr/news/society/12225610"
           },
           {
-            "text": "[MK시그널] CNB 파이낸셜 매도신호 포착, 수익률 36.3% 달성",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12224827"
+            "text": "'계엄 2년' 옹호 집회 잇달아…시민들 \"역사 거꾸로 가나\"(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261203135851004"
           },
           {
-            "text": "김민석, 조희대 사법부 겨냥 “계엄 때 즉각 발언했어야”",
+            "text": "故 신해철 '마왕' 귀환인 줄..'장발' 지드래곤(GD) 비하인드컷 美쳤다!",
             "source": "조선일보",
-            "url": "https://www.chosun.com/politics/politics_general/2026/12/03/HMIJ5UHIGFBMXFUV7CMMCKBZBI/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GU2GKZJWGFSWCZRZHEZTMNDCGU/"
           }
         ]
       },
@@ -161,18 +161,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "신영에셋 “오피스부터 데이터센터까지…내년 상업용 부동산 투자 차별화”",
-        "body": "매일경제에서 '신영에셋 “오피스부터 데이터센터까지…내년 상업용 부동산 투자 차별화”' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "전셋값도 꺾인 성동구 … 3년7개월 만에 낙폭 최대",
+        "body": "매일경제 부동산에서 '전셋값도 꺾인 성동구 … 3년7개월 만에 낙폭 최대' 글이 올라왔습니다. GeekNews에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "신영에셋 “오피스부터 데이터센터까지…내년 상업용 부동산 투자 차별화”",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12224815"
+            "text": "전셋값도 꺾인 성동구 … 3년7개월 만에 낙폭 최대",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12225374"
           },
           {
-            "text": "송파구 동아한가람1 59.98㎡ 14억원 거래…최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12224733"
+            "text": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
+            "source": "GeekNews",
+            "url": "https://news.hada.io/topic?id=38304&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
           }
         ]
       },
@@ -180,18 +180,18 @@
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "오픈AI, 챗GPT '닷츠' 무신사·컬리 등 8개사 연결…플러스로 확대",
-        "body": "전자신문에서 '오픈AI, 챗GPT '닷츠' 무신사·컬리 등 8개사 연결…플러스로 확대' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+        "body": "AI타임스에서 '사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "오픈AI, 챗GPT '닷츠' 무신사·컬리 등 8개사 연결…플러스로 확대",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261203000036"
+            "text": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218071"
           },
           {
-            "text": "[AI리더의 서가] 무엇이 AX 성과를 만드는가",
+            "text": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=217879"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218077"
           }
         ]
       }
@@ -204,56 +204,21 @@
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 25.8
+    "elapsed_sec": 28.4
   },
   "ranks": [
     {
-      "k": "삼성그룹",
-      "r": 320,
+      "k": "비트코인",
+      "r": 360,
       "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK0RBaQEvBaJNw01cMXd7aJkvF_LN42rwM3N_6fEmTi9GTu-E7dt8VehYMYYw",
-      "src": "Google Trends"
-    },
-    {
-      "k": "구룡마을",
-      "r": 320,
-      "url": "",
-      "img": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW0mTUVy_VZx2xYTkP5MWJFDGf0vNX-taq8QIgicx_uJmheOpSHQlSPYdzeJU",
       "src": "Google Trends"
     },
     {
       "k": "AI",
-      "r": 206,
+      "r": 292,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261203.616a8c7ad1e343b288e389d9fcf2bd5e_R.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "최근",
-      "r": 192,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "3년",
-      "r": 192,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "MAI부동산",
-      "r": 192,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "예고편",
-      "r": 177,
-      "url": "",
-      "img": "https://i.ytimg.com/vi/k6xDu0E5_aw/hqdefault.jpg",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218074_222507_293.jpeg",
       "src": "트렌드픽 수집"
     },
     {
@@ -264,17 +229,52 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "뉴스 모음",
+      "k": "스타트업 가이드",
       "r": 177,
       "url": "",
       "img": "",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "뉴스&트렌드",
-      "r": 177,
+      "k": "투자",
+      "r": 163,
       "url": "",
-      "img": "",
+      "img": "https://www.chosun.com/resizer/v2/GUZDGM3GMVTDAODBGA4DQZTBGE.jpg?auth=b9d33faf91120f2eda5ad7029713a4c162ac795d37862cc85ca973e69a8cc6c8&smart=true&width=1440&height=961",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/k6xDu0E5_aw/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "멸망전",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/z83qYDfH1AQ/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "KOSA",
+      "r": 163,
+      "url": "",
+      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/kosa-6-696x522.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "빅테크",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111380001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "전교조",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203185100530_02_i_P2.jpg",
       "src": "트렌드픽 수집"
     }
   ]
