@@ -40,7 +40,7 @@ KEEP_KEYS = [
     "ranks", "brief", "thumbs", "collect_log", "notes",
 ]
 
-AD_HOSTS = ("pagead2.googlesyndication.com", "t1.daumcdn.net")
+AD_HOSTS = ("pagead2.googlesyndication.com", "t1.daumcdn.net", "ads-partners.coupang.com")
 
 # ── 안전 필터 (collector.py 와 같은 목록 · 마지막 방어선) ───────────────────
 # 수집 단계에서 걸러지지 않은 자극적 제목·테스트성 공모전이 data.json 에 남아 있어도
