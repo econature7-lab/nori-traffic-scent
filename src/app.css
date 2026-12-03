@@ -243,6 +243,12 @@ img.is-broken{display:none !important}
 .ad-slot[data-ad="top"] .ad-box,.ad-slot[data-ad="bottom"] .ad-box{min-height:90px}
 .ad-slot[data-ad="side"] .ad-box{min-height:250px}
 .ad-slot > ins{display:block;margin:0 auto}
+/* 쿠팡 파트너스 다이나믹 배너 */
+.ad-slot .cp-ad{width:100%;max-width:680px;margin:0 auto}
+.ad-slot .cp-host{display:block;width:100%}
+.ad-slot .cp-host ins{display:block;margin:0 auto;max-width:100%;overflow:hidden}
+.ad-slot .cp-host iframe{max-width:100%}
+.ad-slot .cp-note{margin:7px 0 0;font-size:10px;line-height:1.55;color:var(--ink-4);text-align:center;word-break:keep-all}
 .pick-ad{
   grid-column:1/-1;display:flex;flex-direction:column;justify-content:center;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px;

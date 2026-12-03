@@ -24,6 +24,16 @@
       width: '320',
       height: '100'
     },
+    // 쿠팡 파트너스 다이나믹 배너 (1순위) — 상단·하단 슬롯에 노출, 심사 없이 바로 동작
+    coupang: {
+      enabled: true,
+      id: '',                     // 파트너스에서 발급된 다이나믹 배너 ID
+      template: 'carousel',
+      trackingCode: 'AF2392399',
+      width: 680,
+      height: 140,
+      notice: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
+    },
     preview: false                // true 면 광고 ID 없이도 자리 미리보기
   };
 
@@ -394,7 +404,13 @@
     var k = TRENDPICK_ADS.kakao || {};
     return !!(TRENDPICK_ADS.enabled && k.unit);
   }
-  function anyAdReady() { return adsenseReady('top') || adsenseReady('side') || kakaoReady(); }
+  function coupangReady(key) {
+    var cp = TRENDPICK_ADS.coupang || {};
+    if (!(TRENDPICK_ADS.enabled && cp.enabled && cp.id)) return false;
+    return key === 'top' || key === 'bottom';
+  }
+  function anyCoupangReady() { return coupangReady('top') || coupangReady('bottom'); }
+  function anyAdReady() { return adsenseReady('top') || adsenseReady('side') || kakaoReady() || anyCoupangReady(); }
 
   function loadAdScripts() {
     if (adScriptLoaded) return;
@@ -413,6 +429,40 @@
       k.src = 'https://t1.daumcdn.net/kas/static/ba.min.js';
       document.head.appendChild(k);
     }
+    if (anyCoupangReady() && !document.getElementById('cpLtScript')) {
+      var cp = document.createElement('script');
+      cp.id = 'cpLtScript';
+      cp.async = true;
+      cp.src = 'https://ads-partners.coupang.com/g.js';
+      cp.onload = mountCoupangAds;
+      document.head.appendChild(cp);
+    }
+  }
+
+  // 쿠팡 파트너스 다이나믹 배너를 슬롯에 붙입니다. (같은 슬롯에 두 번 붙지 않도록 표시)
+  function mountCoupangAds() {
+    if (!window.PartnersCoupang) return;
+    var cp = TRENDPICK_ADS.coupang || {};
+    $$('.ad-slot').forEach(function (el) {
+      var key = el.getAttribute('data-ad');
+      if (!coupangReady(key)) return;
+      var host = el.querySelector('.cp-host');
+      if (!host || host.getAttribute('data-mounted') === '1') return;
+      host.setAttribute('data-mounted', '1');
+      var wide = Math.max(280, Math.min(cp.width || 680, el.clientWidth || cp.width || 680));
+      try {
+        new window.PartnersCoupang.G({
+          id: cp.id,
+          template: cp.template || 'carousel',
+          trackingCode: cp.trackingCode || 'AF2392399',
+          width: String(wide),
+          height: String(cp.height || 140),
+          container: host
+        });
+      } catch (err) {
+        el.classList.remove('on');
+      }
+    });
   }
 
   function adLabel(key) {
@@ -427,6 +477,11 @@
   }
 
   function adInner(key, size) {
+    if (coupangReady(key)) {
+      var cp = TRENDPICK_ADS.coupang;
+      return adLabel(key) + '<div class="cp-ad"><div class="cp-host"></div>' +
+        '<p class="cp-note">' + esc(cp.notice) + '</p></div>';
+    }
     if (adsenseReady(key)) {
       var c = TRENDPICK_ADS.adsense;
       return adLabel(key) +
@@ -453,6 +508,7 @@
       el.innerHTML = html;
       el.classList.toggle('on', !!html);
     });
+    if (anyCoupangReady()) mountCoupangAds();
     if (any && window.adsbygoogle) {
       $$('.ad-slot ins.adsbygoogle').forEach(function (ins) {
         if (ins.getAttribute('data-adsbygoogle-status')) return;
