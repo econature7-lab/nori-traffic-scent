@@ -466,8 +466,11 @@
   }
 
   function adLabel(key) {
-    return '<div class="ad-label">AD · ' + esc(key === 'side' ? '사이드바 300 × 250'
-      : key === 'feed' ? '피드 인라인' : '배너 728 × 90 / 320 × 100') + '</div>';
+    var name = key === 'side' ? '사이드바 300 × 250'
+      : key === 'feed' ? '피드 인라인'
+      : coupangReady(key) ? '쿠팡 파트너스'
+      : '배너 728 × 90 / 320 × 100';
+    return '<div class="ad-label">AD · ' + esc(name) + '</div>';
   }
   function adPreviewBox(key, size) {
     return adLabel(key) +
