@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-03T21:34:15+09:00",
+  "generated_at": "2026-12-04T06:34:20+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 34,
-    "label": "No.34 (12.03)",
-    "date": "2026-12-03"
+    "no": 35,
+    "label": "No.35 (12.04)",
+    "date": "2026-12-04"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,16 +20,16 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "비트코인",
-      "rise": 360,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 292,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "rise": 292,
-      "source": "트렌드픽 수집",
+      "keyword": "검사",
+      "rise": 200,
+      "source": "Google Trends",
       "url": ""
     },
     {
@@ -55,68 +55,68 @@
     },
     {
       "rank": 6,
-      "keyword": "예고편",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "멸망전",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
       "keyword": "KOSA",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 7,
+      "keyword": "삼성전기",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 8,
+      "keyword": "양민혁",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
       "rank": 9,
-      "keyword": "빅테크",
+      "keyword": "게시판",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "전교조",
+      "keyword": "비트코인",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.34",
-    "date": "2026-12-03",
-    "label": "12.03",
-    "title": "비트코인 11퍼센트 하락과 서울 아파트값 하락 전환",
-    "lead": "빅테크 성명 여파로 비트코인이 5만2천달러대로 떨어졌고 서울 집값은 1년 10개월 만에 하락 전환했습니다. AI와 부동산 시장의 주요 지표 변동을 전합니다.",
+    "no": "No.35",
+    "date": "2026-12-04",
+    "label": "12.04",
+    "title": "증시와 암호화폐 급락 속 보안 및 AI 현안 집중",
+    "lead": "증권사 순익 급감과 빅테크 성명에 따른 비트코인 하락이 겹친 가운데, IT 보안 위협과 서울 아파트값 하락 전환 등 주요 지표들이 동시에 변동을 보이고 있습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 경제와 증시 분야에서는 빅테크 성명 여파로 비트코인이 11퍼센트 이상 급락해 5만2천달러대를 기록했습니다. 동시에 서울 아파트값은 1년 10개월 만에 하락세로 돌아서며 성동구 등 주요 지역의 전셋값과 매매가격이 꺾이는 모습을 보였습니다. IT와 AI 분야에서는 신세계그룹의 차세대 AI 지분 투자와 엔비디아 서버 가격 상승 소식이 전해지며 기술 시장의 움직임이 이어졌습니다.",
-      "경제·증시 분야에서는 빅테크 성명 충격으로 5만2천달러대로 떨어진 비트코인 시세와 함께 올해 코스피를 떠받친 삼성전자와 SK하이닉스의 순매수 규모를 확인해야 합니다. IT·AI 분야에서는 신세계그룹의 미국 투자법인을 통한 프로메테우스 등 AI 회사 지분 투자 소식과 네이버 로그인 연동 등이 제한된 AI 비서 피클의 제동 상황을 살펴볼 필요가 있습니다. 부동산·정책 분야에서는 1년 10개월 만에 하락 전환된 서울 아파트값과 함께 성동구의 전셋값 낙폭 확대 흐름을 점검하는 것이 중요합니다. 사회·생활 분야에서는 남학생의 여교사 머리채 잡기 사건에 대응해 전교조가 당국의 대책 마련을 촉구하고 나선 상황을 눈여겨봐야 합니다.",
-      "오늘 실용 포인트로는 비트코인, AI, 엔터프라이즈 IT, KOSA 등이 급상승 키워드로 집계되었습니다. 유튜브에서는 코드 쿤스트와 방탄소년단 정국의 협업곡 Love is Blind와 어벤져스 둠스데이 예고편 분석 영상이 높은 조회수를 기록하며 관심을 모았습니다. 앱스토어 생산성 부문에서는 피클과 클로드 등 AI 서비스가 상위권을 차지했습니다."
+      "오늘 시장은 경제와 IT 부문에서 동시에 큰 변동성이 관측되었습니다. 증권사 3분기 순이익이 급감한 반면 빅테크의 암호화 체계 전환 성명 여파로 비트코인이 11%대 급락세를 나타냈습니다. 또한 서울 아파트값이 1년 10개월 만에 하락 전환하며 부동산 시장에도 변화가 생겼습니다.",
+      "경제·증시 분야에서는 증시 급락으로 증권사 3분기 순익이 3조 1원 줄어든 현상을 먼저 살펴봐야 합니다. IT·AI 분야에서는 AWS CISO가 AI 시스템 공격이 800% 증가했다고 밝힌 보안 위협 이슈를 주목해야 합니다. 부동산·정책 분야에서는 서울 아파트값 하락 전환에 따른 시장의 움직임을 확인하는 것이 중요합니다. 사회·생활 분야에서는 미국 암호 체계 변경 경고에 따른 보안주 급등 상황을 짚어봐야 합니다.",
+      "급상승 키워드로 AI와 검사 등이 떠오른 가운데, 유튜브에서는 어벤져스: 둠스데이 예매 전쟁 및 메인 예고편 분석 영상이 인기를 끌고 있습니다. 앱스토어 생산성 부문에서는 피클과 Claude by Anthropic 등이 상위권을 차지하며 실용 포인트를 형성하고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "비트코인은 빅테크 성명 여파로 11퍼센트대 급락하며 5만2천달러대로 떨어졌습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261203193600002",
+        "text": "증시 급락에 증권사 3분기 순익이 60% 급감하며 3.1조원 줄었습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261203185300002",
         "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "신세계그룹은 미국 투자법인을 통해 프로메테우스 등 차세대 AI 회사 지분에 투자했습니다.",
-        "url": "",
-        "source": "조선일보"
+        "text": "오픈AI와 앤트로픽 등 8개사가 암호화 체계 신속 전환 공동성명을 발표했습니다.",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+        "source": "AI타임스"
       },
       {
         "label": "부동산·정책",
-        "text": "서울 아파트값은 1년 10개월 만에 하락 전환되었고 강남발 하락세가 강북으로 번지고 있습니다.",
+        "text": "서울 아파트값이 1년 10개월 만에 하락 전환했습니다.",
         "url": "https://www.mk.co.kr/news/realestate/12225496",
         "source": "매일경제 부동산"
       }
@@ -125,83 +125,83 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
+        "title": "[게시판] 금감원, FSS 어린이 금융스쿨 8기 모집",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261203193600002"
+        "url": "https://www.yna.co.kr/view/AKR20261203157000002"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/market_trend/2026/12/03/MIYWKYTFMZTDQZDBHE3DKZTBMI/"
+        "title": "전쟁터에 투입될까?…군장 메고 포복하는 中 '로봇 병사'",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261203000334"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
+        "title": "국토부, 운임총액 안내 제대로 안한 외국항공사 15곳에 과태료",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261203189900053"
+        "url": "https://www.yna.co.kr/view/AKR20261203143500003"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야”",
+        "title": "“엘비스가 아직 살아 있다고 믿나”…여당 의원도 젠슨 황에 직격탄",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12225610"
+        "url": "https://www.mk.co.kr/news/world/12225806"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "한국잡월드 이사장에 박효진 전 전교조 사무처장",
+        "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261203185100530"
+        "url": "https://www.yna.co.kr/view/AKR20261203185300002"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-        "body": "빅테크 성명 여파로 비트코인이 11퍼센트 이상 급락해 5만2천달러대를 기록했습니다. 올해 코스피 시장에서는 삼성전자와 SK하이닉스가 역대급 규모의 순매수를 기록하며 지수를 떠받쳤습니다.",
+        "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+        "body": "증권사의 3분기 순이익이 증시 급락 여파로 크게 줄어들었습니다. 비트코인은 빅테크 성명에 따라 11%대 급락하여 5만 2천 달러대로 떨어졌습니다. 금감원은 어린이 금융스쿨 8기 모집 소식을 알렸습니다.",
         "points": [
           {
-            "text": "비트코인 시세 변동 확인",
+            "text": "증권사 3분기 순이익 감소폭 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261203185300002"
+          },
+          {
+            "text": "비트코인 가격 하락세 점검",
             "source": "연합뉴스 경제",
             "url": "https://www.yna.co.kr/view/AKR20261203193600002"
           },
           {
-            "text": "삼성전자와 SK하이닉스 순매수 규모 점검",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261203000443"
-          },
-          {
-            "text": "정년 연장 및 금융위 인사 뉴스 확인",
+            "text": "금감원 금융스쿨 모집 요강 확인",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261203176200001"
+            "url": "https://www.yna.co.kr/view/AKR20261203157000002"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자",
-        "body": "신세계그룹이 미국 투자법인을 통해 프로메테우스 등 차세대 AI 회사 지분에 투자했습니다. 한편 AI 비서 피클은 네이버 로그인 연동과 무신사 상담 등이 제한되며 제동이 걸렸습니다.",
+        "title": "오픈AI·앤트로픽 등 8개사 공동성명...암호화 체계 신속 전환해야",
+        "body": "빅테크 기업들이 암호화 체계 신속 전환을 촉구하는 공동성명을 발표했습니다. AI 시스템 공격이 800% 증가하는 등 보안 위협이 현실화하고 있습니다. 서울시설공단은 한양자와 AI 제설로봇 공동개발에 나섭니다.",
         "points": [
           {
-            "text": "신세계그룹의 AI 투자처 확인",
-            "source": "조선일보",
-            "url": ""
-          },
-          {
-            "text": "AI 비서 피클 서비스 제한 사항 점검",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261203175751017"
-          },
-          {
-            "text": "엔비디아 서버 중국 암시장 가격 확인",
+            "text": "빅테크 공동성명 내용 파악",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218077"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218082"
+          },
+          {
+            "text": "AWS CISO의 AI 보안 위협 경고 확인",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261204003600017"
+          },
+          {
+            "text": "AI 제설로봇 개발 협력 현황 점검",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261203167600004"
           }
         ]
       },
@@ -209,7 +209,7 @@
         "key": "estate",
         "label": "부동산·정책",
         "title": "1년10개월만에…서울 집값 떨어졌다",
-        "body": "서울 아파트값이 1년 10개월 만에 하락세로 전환되었습니다. 성동구를 비롯한 주요 지역의 전셋값도 꺾이며 한강 벨트 전반으로 약세 전망이 이어지고 있습니다.",
+        "body": "서울 아파트값이 1년 10개월 만에 하락 전환되며 속도를 조절하고 있습니다. 국토부는 운임총액 안내를 제대로 하지 않은 외국항공사 15곳에 과태료를 부과했습니다. 용산과 약수 등 핵심지 도공복 정보도 공개되었습니다.",
         "points": [
           {
             "text": "서울 아파트값 하락 전환 추이 확인",
@@ -217,37 +217,60 @@
             "url": "https://www.mk.co.kr/news/realestate/12225496"
           },
           {
-            "text": "성동구 전셋값 낙폭 확대 점검",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12225374"
+            "text": "외국항공사 과태료 부과 대상 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261203143500003"
           },
           {
-            "text": "건설사 신용등급 및 공사 현장 소식 확인",
+            "text": "핵심지 도공복 정보 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12225401"
+            "url": "https://www.mk.co.kr/news/realestate/12225345"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "남학생이 여교사 머리채 잡아 칠판에 ‘퍽’…전교조 “당국 나서야”",
-        "body": "학교 현장에서 발생한 교권 침해 사건과 관련해 전교조가 당국의 적극적인 대책 마련을 촉구했습니다. 계엄 관련 옹호 집회도 이어지며 시민들의 반응이 엇갈리고 있습니다.",
+        "title": "美 “암호 체계 바꿔라” 경고에 보안주 14% 급등… 다우는 8거래일 만에 하락",
+        "body": "미국의 암호 체계 변경 경고에 따라 보안주가 14% 급등하는 반응을 보였습니다. 다우지수는 8거래일 만에 하락했습니다. 여당 의원의 젠슨 황 관련 발언도 주목받았습니다.",
         "points": [
           {
-            "text": "교권 침해 관련 전교조 성명 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12225610"
+            "text": "보안주 급등 현상 파악",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/"
           },
           {
-            "text": "계엄 옹호 집회 관련 동향 파악",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261203135851004"
+            "text": "다우지수 하락 폭 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/"
           },
           {
-            "text": "사회 현안 관련 후속 보도 점검",
+            "text": "국회 관련 발언 내용 확인",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12225610"
+            "url": "https://www.mk.co.kr/news/world/12225806"
+          }
+        ]
+      },
+      {
+        "key": "apptech",
+        "label": "앱·게임",
+        "title": "앱스토어 생산성 앱 강세",
+        "body": "앱스토어에서 피클과 Claude by Anthropic 등 생산성 앱들이 상위권을 기록했습니다. 금융 및 음식 배달 카테고리에서는 하나원큐와 땡겨요가 순위에 올랐습니다.",
+        "points": [
+          {
+            "text": "생산성 앱 순위 변동 확인",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "금융 및 음식 앱 순위 점검",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "AI 에이전트 앱 활용 방안 파악",
+            "source": "앱스토어",
+            "url": ""
           }
         ]
       }
@@ -256,47 +279,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 12,
+      "count": 11,
       "items": [
         {
-          "title": "경북대 AICOSS, 산학협력 5년의 성과…\"학생·기업 협력 산업현장 해법 선도\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218074",
+          "title": "전쟁터에 투입될까?…군장 메고 포복하는 中 '로봇 병사'",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261203000334",
           "kind": "news",
-          "time": "4시간 전",
-          "hot": 81
-        },
-        {
-          "title": "‘아마존 창업자’ 설립 기업까지… 신세계그룹, 美 법인 통해 차세대 AI 지분 투자",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/market_trend/2026/12/03/MIYWKYTFMZTDQZDBHE3DKZTBMI/",
-          "kind": "news",
-          "time": "14분 전",
+          "time": "34분 전",
           "hot": 80
         },
         {
-          "title": "신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261203188800030",
+          "title": "서울시설공단, 한양대와 '똑똑한 AI 제설로봇' 공동개발 나서",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261203167600004",
           "kind": "news",
-          "time": "48분 전",
+          "time": "33분 전",
           "hot": 79
         },
         {
-          "title": "'AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)",
+          "title": "[게시판] 국립특수교육원-네이버커넥트재단, AI 특수교육 세미나",
           "source": "연합뉴스 사회",
-          "url": "https://www.yna.co.kr/view/AKR20261203051351004",
+          "url": "https://www.yna.co.kr/view/AKR20261203161000530",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "33분 전",
           "hot": 78
         },
         {
-          "title": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+          "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218071",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
           "kind": "news",
-          "time": "3시간 전",
+          "time": "43분 전",
           "hot": 77
+        },
+        {
+          "title": "AI발 보안 위협 현실화…AWS CISO \"AI 시스템 공격 800%↑\"",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261204003600017",
+          "kind": "news",
+          "time": "47분 전",
+          "hot": 76
         }
       ]
     },
@@ -305,44 +328,44 @@
       "count": 9,
       "items": [
         {
+          "title": "“로또 1등 1801명 쏟아진다?” … 한강뷰 ‘반포 대장주’ 등장 시선집중",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12225346",
+          "kind": "news",
+          "time": "1시간 전",
+          "hot": 83
+        },
+        {
+          "title": "국토부, 운임총액 안내 제대로 안한 외국항공사 15곳에 과태료",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261203143500003",
+          "kind": "news",
+          "time": "33분 전",
+          "hot": 72
+        },
+        {
+          "title": "용산·약수·이수 핵심지에도 ‘도공복’ … 들어가기 전에 반드시 확인해야 할 네가지",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12225345",
+          "kind": "news",
+          "time": "1시간 전",
+          "hot": 71
+        },
+        {
+          "title": "野김대식 \"임웅순, 잠실 장모집 공짜 거주…고덕아파트는 임대\"",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261203189300001",
+          "kind": "news",
+          "time": "1시간 전",
+          "hot": 70
+        },
+        {
           "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
           "source": "연합뉴스 경제",
           "url": "https://www.yna.co.kr/view/AKR20261203189900053",
           "kind": "news",
-          "time": "2시간 전",
-          "hot": 72
-        },
-        {
-          "title": "1년10개월만에…서울 집값 떨어졌다",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12225496",
-          "kind": "news",
-          "time": "3시간 전",
-          "hot": 71
-        },
-        {
-          "title": "서울아파트값 하락 전환에 홍지선 \"제 속도 찾는 중\"",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12225403",
-          "kind": "news",
-          "time": "4시간 전",
-          "hot": 70
-        },
-        {
-          "title": "삼성E&A, 신용등급 AA-… 국내 건설업계 최고수준",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12225401",
-          "kind": "news",
-          "time": "4시간 전",
+          "time": "11시간 전",
           "hot": 69
-        },
-        {
-          "title": "문화유산 품은 첨단빌딩·갠지스강 10㎞ 대교 … K건설의 진화",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12225399",
-          "kind": "news",
-          "time": "4시간 전",
-          "hot": 68
         }
       ]
     },
@@ -353,51 +376,60 @@
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "고반발 파크골프채·가방·공 6종 풀세트, 딱 20만원 조선몰 단독 특가",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/startup_story/2026/07/20/3IPN66QPIRDLDMYCONGB4URF7E/",
+          "kind": "news",
+          "time": "5분 전",
+          "hot": 60
+        }
+      ]
     },
     "webtoon": {
       "label": "웹툰·엔터",
       "count": 12,
       "items": [
         {
-          "title": "육아일기",
+          "title": "광마회귀",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
+          "url": "https://comic.naver.com/webtoon/list?titleId=776601",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "재벌집 막내아들",
+          "title": "나 혼자 만렙 뉴비",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=800770",
+          "url": "https://comic.naver.com/webtoon/list?titleId=773797",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "게임 속 바바리안으로 살아남기",
+          "title": "상남자",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=808482",
+          "url": "https://comic.naver.com/webtoon/list?titleId=751168",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "풍작이에요, 마왕님!",
+          "title": "나 혼자 탑에서 농사",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=837486",
+          "url": "https://comic.naver.com/webtoon/list?titleId=808389",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "전직지존",
+          "title": "아카데미에서 살아남기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=852845",
+          "url": "https://comic.naver.com/webtoon/list?titleId=820097",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         }
       ]
