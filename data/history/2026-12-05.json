@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-05",
+  "issue": {
+    "no": 38,
+    "label": "No.38 (12.05)",
+    "date": "2026-12-05"
+  },
+  "generated_at": "2026-12-05T04:00:59+09:00",
+  "brief": {
+    "no": "No.38",
+    "date": "2026-12-05",
+    "label": "12.05",
+    "weekday": "토",
+    "title": "“앤스로픽 같은 높은 몸값 기업들, 평균적으로 시장 수익률 못 · \"호남 반도체 클러스터, 정부 선투자로 기반 다져야\" · 올 재건축 최대어 '반포124' … 분양가 평당 9768만원 ",
+    "lead": "IT·AI에서는 '\"호남 반도체 클러스터, 정부 선투자로 기반 다…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '올 재건축 최대어 '반포124' … 분양가 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "“앤스로픽 같은 높은 몸값 기업들, 평균적으로 시장 수익률 못 따라갔다”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/05/MOZUMGC6T5FHJD5PK75NKTCODE/",
+        "img": "https://www.chosun.com/resizer/v2/NLJPR5HRLRG3DOPKQHHG2MIPX4.png?auth=91a86aa0010117f047b470510a04c37f89079be3aa0f49734993cfaebb2562ed&smart=true&width=1920&height=1080"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261204169400054",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204169400054_01_i_P2.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12226499",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "성해나가 넋 놓고 본 느티나무… 열 번의 생애 동안 그 자리에",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/culture-life/culture_general/2026/12/05/5JHJA2DZE5GZRK7LQUIW2QBEJU/",
+        "img": "https://www.chosun.com/resizer/v2/MHWJ6MUTRNCSVIHFHG2HY5N7HM.jpg?auth=0a07567ed4349f35488fac2359b1fc85df2ddbdcd00b0c9520443d6297ca6e39&smart=true&width=3000&height=2000"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12226665",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "“앤스로픽 같은 높은 몸값 기업들, 평균적으로 시장 수익률 못 따라갔다”",
+        "body": "조선일보·매일경제·전자신문 등이 전한 경제·증시 흐름입니다. “앤스로픽 같은 높은 몸값 기업들, 평균적으로 시장 수익률 못 따라갔다” 이어서 '비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각', '6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“앤스로픽 같은 높은 몸값 기업들, 평균적으로 시장 수익률 못 따라갔다”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/05/MOZUMGC6T5FHJD5PK75NKTCODE/"
+          },
+          {
+            "text": "비농업 일자리 예상깨고 감소 … 연준 추가 금리인상 여부 촉각",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12226665"
+          },
+          {
+            "text": "6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고문에 팔지도 못했다",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261204000340"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
+        "body": "연합뉴스 산업·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. \"호남 반도체 클러스터, 정부 선투자로 기반 다져야\" 이어서 '서울전자통신, 151억원 제3자 배정 유상증자', 'AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261204169400054"
+          },
+          {
+            "text": "서울전자통신, 151억원 제3자 배정 유상증자",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261204161200008"
+          },
+          {
+            "text": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261204120551017"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정 이어서 '평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 ', '‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226499"
+          },
+          {
+            "text": "평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 아파트",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226482"
+          },
+          {
+            "text": "‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226340"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "성해나가 넋 놓고 본 느티나무… 열 번의 생애 동안 그 자리에",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. 성해나가 넋 놓고 본 느티나무… 열 번의 생애 동안 그 자리에 이어서 '3만원 잡어회부터 자연산 붉바리까지… 초겨울 남해 맛지도', '케이블카 대신 4시간 역주행… 마터호른 속살 파고들다'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "성해나가 넋 놓고 본 느티나무… 열 번의 생애 동안 그 자리에",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/culture_general/2026/12/05/5JHJA2DZE5GZRK7LQUIW2QBEJU/"
+          },
+          {
+            "text": "3만원 잡어회부터 자연산 붉바리까지… 초겨울 남해 맛지도",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/2026/12/05/V62T5SIQHFE7DA4YC5DBKJNIOM/"
+          },
+          {
+            "text": "케이블카 대신 4시간 역주행… 마터호른 속살 파고들다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/2026/12/05/MHNGZLVD6JGOXC7T3A43R4UYZE/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "반도체벨트~강남 잇는 광역철도 신설 … 성남·용인 집값 '호재'",
+        "body": "매일경제 부동산에서 '반도체벨트~강남 잇는 광역철도 신설 … 성남·용인 집값 '호재'' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "반도체벨트~강남 잇는 광역철도 신설 … 성남·용인 집값 '호재'",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226445"
+          },
+          {
+            "text": "아파트 매입 절반이 3040...초등학교 인접 단지에 수요 몰린다",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226179"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+        "body": "AI타임스에서 '클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218102"
+          },
+          {
+            "text": "정부24·코레일+에 AI 도입…韓총리 \"공공누리집 과감하게 정비\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261204154800001"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 30.8
+  },
+  "ranks": [
+    {
+      "k": "박철규",
+      "r": 320,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROnDfwYCGNdhaiY4Ai8mXr1i7TQsOWeG-I3bEHeFK-KW5aphgQhI8ScLqOS3M",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 192,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120410220001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "스타트업 가이드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "평당",
+      "r": 163,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "게임",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/-u71D5WEkws/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "부자 아빠 가난한 아빠",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhjXz5-1UDENhGEvRUleLjm5ah5EqznmyCEs0X4tHYEjEDGc1YxIKlYol6ls",
+      "src": "Google Trends"
+    },
+    {
+      "k": "시장",
+      "r": 148,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/NLJPR5HRLRG3DOPKQHHG2MIPX4.png?auth=91a86aa0010117f047b470510a04c37f89079be3aa0f49734993cfaebb2562ed&smart=true&width=1920&height=1080",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "여부",
+      "r": 148,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "촉각",
+      "r": 148,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "동안",
+      "r": 148,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/MHWJ6MUTRNCSVIHFHG2HY5N7HM.jpg?auth=0a07567ed4349f35488fac2359b1fc85df2ddbdcd00b0c9520443d6297ca6e39&smart=true&width=3000&height=2000",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
