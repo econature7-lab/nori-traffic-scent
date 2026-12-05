@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-05T22:07:23+09:00",
+  "generated_at": "2026-12-06T03:46:13+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 41,
-    "label": "No.41 (12.05)",
-    "date": "2026-12-05"
+    "no": 42,
+    "label": "No.42 (12.06)",
+    "date": "2026-12-06"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "첼시 대 리버풀",
-      "rise": 440,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 2,
       "keyword": "최근",
       "rise": 235,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "3년",
       "rise": 235,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "MAI부동산",
       "rise": 235,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "AI",
-      "rise": 192,
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 6,
+      "rank": 5,
       "keyword": "Special Post",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 7,
+      "rank": 6,
       "keyword": "스타트업 가이드",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 8,
+      "rank": 7,
       "keyword": "8억",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 8,
+      "keyword": "1원",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 9,
-      "keyword": "게임",
+      "keyword": "쿠팡",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "원태인",
-      "rise": 163,
+      "keyword": "로또",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.41",
-    "date": "2026-12-05",
-    "label": "12.05",
-    "title": "부동산 신고가 행렬과 IT 및 KBO FA 시장의 주요 소식",
-    "lead": "서울 주요 지역에서 최근 3년 신고가 거래가 이어지는 가운데, 삼성전자의 AI 데이터센터 협상 소식과 원태인의 삼성 잔류 결단이 주목받고 있습니다.",
+    "no": "No.42",
+    "date": "2026-12-06",
+    "label": "12.06",
+    "title": "오늘 주요 경제와 부동산 흐름 및 기술 동향 브리프",
+    "lead": "오늘 수집된 데이터에 따르면 부동산 시장에서는 여러 지역에서 최근 3년 신고가 거래가 이어졌고, IT와 경제 분야에서는 AI 기술 상용화와 관련 소식이 주목받았습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 경제 및 부동산 시장에서는 서울 각 구의 아파트 거래가 최근 3년 신고가를 기록하며 눈길을 끌고 있습니다. 마포구와 영등포구, 강동구 등에서 주요 단지의 거래가 신고가를 경신했습니다. IT 및 AI 분야에서는 삼성전자가 AI 데이터센터 냉각업체 인수 막바지 협상에 나섰고, 네이버는 AI탭에도 광고를 도입하며 수익화에 박차를 가하고 있습니다. 또한 사회·생활 분야에서는 KBO FA 시장에서 원태인이 삼성을 선택하며 잔류를 결정한 소식이 전해졌습니다.",
-      "경제·증시 분야에서는 로또 1등 당첨자가 16명 나와 각각 16.8억 원씩 받게 된 소식과 세계식량가격지수가 두 달 연속 하락한 흐름을 먼저 살펴야 합니다. IT·AI 분야에서는 구글의 암호 보안 경고 후 인증서 교체 및 내년 3월 접속 경고 사안을 주목할 필요가 있습니다. 부동산·정책 분야에서는 은평구와 강동구, 영등포구 등 서울 주요 단지에서 이어지는 최근 3년 신고가 거래 내역을 확인해야 합니다. 사회·생활 분야에서는 KBO FA 시장에서 원태인이 NC의 오퍼를 거절하고 삼성에 잔류한 결단을 살펴봐야 합니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 첼시 대 리버풀, MAI부동산, AI 등이 있습니다. 앱스토어 생산성 부문에서는 피클과 Claude by Anthropic이 상위권에 올랐으며, 금융 부문에서는 실손24와 하나은행의 하나원큐가 인기를 끌고 있습니다. 또한 쇼핑 부문에서는 올리브영이 순위권에 포함되어 있어 이용자들의 관심을 모으고 있습니다."
+      "오늘 시장에서는 부동산 부문의 신고가 경신과 IT 분야의 인공지능 관련 움직임이 두드러지게 나타났습니다. 마포구와 영등포구 등 주요 지역 아파트 단지에서 최근 3년 신고가 거래가 속출한 가운데, 구글의 암호 보안 관련 조치와 삼성전자의 인공지능 데이터센터 냉각업체 인수 협상 등 기술 부문의 변화도 함께 확인되었습니다.",
+      "경제·증시 분야에서는 로또 1등 당첨 결과와 웅진씽크빅의 개인정보 유출 소식 등을 먼저 살펴봐야 합니다. IT·AI 분야에서는 구글의 인증서 교체 및 네이버 AI탭 광고 도입 등 플랫폼 수익화 전략에 주목할 필요가 있습니다. 부동산·정책 분야에서는 서울 각 구의 아파트 단지별 최근 3년 신고가 거래 가격 추이를 확인하는 것이 중요합니다. 사회·생활 분야에서는 국제 정세 및 사회적 신뢰에 관한 단상을 다룬 보도를 통해 시사점을 점검할 수 있습니다.",
+      "실용 포인트로는 최근 및 3년, MAI부동산, AI 등이 급상승 키워드로 꼽혔습니다. 앱스토어 생산성 부문에서는 피클과 Claude 등이 상위권을 차지했으며, 커뮤니티에서는 웹소설 전회차 무료 공개 정보와 네이버페이 관련 게시글 등이 관심을 모았습니다. 마감 임박 공모전 정보는 제공된 목록에 없습니다."
     ],
     "highlights": [
       {
         "label": "부동산·정책",
         "text": "마포구 마포래미안푸르지오3단지 84.89㎡가 25억원에 거래되며 최근 3년 신고가를 기록했다.",
-        "url": "https://www.mk.co.kr/news/realestate/12226906",
+        "url": "",
         "source": "매일경제 부동산"
       },
       {
         "label": "IT·AI",
-        "text": "삼성전자가 AI 데이터센터 냉각업체 인수 막바지 협상을 진행 중인 것으로 나타났다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
-        "source": "AI타임스"
+        "text": "네이버가 AI탭에도 광고를 도입하며 인공지능 수익화에 본격적으로 박차를 가하고 있다.",
+        "url": "",
+        "source": "전자신문"
       },
       {
         "label": "경제·증시",
-        "text": "로또 1등 당첨자가 16명 나오며 각각 16.8억 원씩 받게 되었다.",
-        "url": "https://www.mk.co.kr/news/society/12226945",
+        "text": "로또 1등 당첨자가 16명 나와 각각 16.8억원씩 받게 되는 결과가 보도되었다.",
+        "url": "",
         "source": "매일경제"
       }
     ],
@@ -146,9 +146,9 @@
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "'日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 '반전' 극찬 폭발",
+        "title": "선한 사람들이 모여도 정의로운 사회가 되지 않는 이유",
         "source": "조선일보",
-        "url": "https://www.chosun.com/sports/football/2026/12/05/GI2DQYTDGI4TSMRSGZSWKOBVMM/"
+        "url": "https://www.chosun.com/culture-life/book/2026/12/06/43KF3AP2D5DNHCMF4PFMCRRQUU/"
       },
       {
         "rank": 5,
@@ -163,43 +163,43 @@
         "key": "estate",
         "label": "부동산·정책",
         "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가",
-        "body": "서울 주요 지역에서 아파트 거래가 잇달아 신고가를 경신하고 있습니다. 마포구를 비롯해 은평구, 강동구, 영등포구 등에서 최근 3년 신고가 거래가 속출했습니다. 매수세와 가격 변동 흐름을 면밀히 살펴볼 필요가 있습니다.",
+        "body": "서울 주요 지역 아파트에서 최근 3년 신고가 거래가 다수 확인되었습니다. 마포구와 영등포구, 강동구 등에서 전용면적별 신고가 경신 소식이 잇따랐습니다. 세부 단지별 거래 금액 변화를 주시해야 합니다.",
         "points": [
           {
-            "text": "마포래미안푸르지오3단지 거래 가격 확인",
+            "text": "마포래미안푸르지오 거래가 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226906"
+            "url": ""
           },
           {
-            "text": "영등포구 당산반도유보라팰리스 거래가 확인",
+            "text": "영등포 및 강동구 신고가 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226908"
+            "url": ""
           },
           {
-            "text": "강동구 암사동한솔 거래 내역 확인",
+            "text": "노원 및 강북구 가격 동향 파악",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226909"
+            "url": ""
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
-        "body": "삼성전자가 AI 데이터센터 냉각업체 인수 협상 막바지에 접어들었습니다. 이와 함께 구글은 미 정부 암호 보안 경고 후 인증서 교체를 진행하며 내년 3월 접속 경고를 예고했습니다. 네이버 역시 AI탭에 광고를 도입하며 수익화에 나섰습니다.",
+        "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+        "body": "구글이 암호 보안 경고에 따라 인증서 교체 절차에 나섰으며 내년 3월부터 접속 경고가 예고되었습니다. 또한 삼성전자의 AI 데이터센터 냉각업체 인수 협상과 네이버의 AI탭 광고 도입 등 인공지능 관련 산업 전반의 변화가 가속화되고 있습니다.",
         "points": [
           {
-            "text": "삼성전자의 데이터센터 냉각업체 인수 협상 확인",
+            "text": "구글 인증서 교체 일정 확인",
+            "source": "AI타임스",
+            "url": ""
+          },
+          {
+            "text": "삼성전자 데이터센터 협상 주목",
             "source": "AI타임스",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218144"
           },
           {
-            "text": "구글 인증서 교체 및 접속 경고 내용 확인",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
-          },
-          {
-            "text": "네이버 AI탭 광고 도입 소식 확인",
+            "text": "네이버 AI탭 광고 도입 점검",
             "source": "전자신문",
             "url": "https://www.etnews.com/20261205000099"
           }
@@ -209,45 +209,22 @@
         "key": "econ",
         "label": "경제·증시",
         "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
-        "body": "로또 1등 당첨자가 16명 나와 각각 16.8억 원을 받게 되었습니다. 세계식량가격지수는 두 달 연속 하락세를 보였으며 설탕 가격이 9.7% 내렸습니다. 웅진씽크빅은 해킹으로 고객 자녀 이름 등 개인정보가 유출되는 사고가 발생했습니다.",
+        "body": "로또 추첨 결과 1등 당첨자가 16명 발생하여 각 16.8억 원을 수령하게 되었습니다. 이와 함께 세계식량가격지수의 두 달 연속 하락 및 웅진씽크빅의 개인정보 유출 사고 등 주요 경제 및 사건 소식이 전해졌습니다.",
         "points": [
           {
-            "text": "로또 1등 당첨 인원 및 수령액 확인",
+            "text": "로또 1등 당첨 금액 확인",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12226945"
+            "url": ""
           },
           {
-            "text": "세계식량가격지수 하락 추이 확인",
+            "text": "세계식량가격지수 하락세 파악",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261205035000030"
+            "url": ""
           },
           {
-            "text": "웅진씽크빅 개인정보 유출 건수 확인",
+            "text": "웅진씽크빅 정보 유출 점검",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261205049800030"
-          }
-        ]
-      },
-      {
-        "key": "social",
-        "label": "사회·생활",
-        "title": "[KBO] [단독] '푸른 피의 에이스' 원태인, 결국 삼성 잔류 결단…NC 역대급 구애 고사 뒤 '고향 팀' 의리 지켰다",
-        "body": "원태인이 NC의 오퍼를 거절하고 삼성 잔류를 결단했습니다. 또한 일본 U-17 대표팀이 대한민국을 잡고 역대 최고 성적을 확보했다는 소식이 전해졌습니다. 스포츠계의 주요 이적 및 경기 결과가 화제를 모으고 있습니다.",
-        "points": [
-          {
-            "text": "원태인 삼성 잔류 관련 보도 내용 확인",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4428292238"
-          },
-          {
-            "text": "원태인 FA 계약 관련 구체적 조건 확인",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4428298495"
-          },
-          {
-            "text": "일본 U-17 대표팀 관련 소식 확인",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/football/2026/12/05/GI2DQYTDGI4TSMRSGZSWKOBVMM/"
+            "url": ""
           }
         ]
       }
@@ -256,14 +233,14 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "title": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
           "source": "매일경제",
           "url": "https://www.mk.co.kr/news/culture/12226946",
           "kind": "news",
-          "time": "18분 전",
+          "time": "5시간 전",
           "hot": 80
         },
         {
@@ -271,7 +248,7 @@
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
           "kind": "news",
-          "time": "3시간 전",
+          "time": "9시간 전",
           "hot": 79
         },
         {
@@ -279,7 +256,7 @@
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "9시간 전",
           "hot": 77
         },
         {
@@ -287,7 +264,7 @@
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "9시간 전",
           "hot": 76
         },
         {
@@ -295,7 +272,7 @@
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 75
         }
       ]
@@ -309,7 +286,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12226904",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 72
         },
         {
@@ -317,7 +294,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12226909",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 71
         },
         {
@@ -325,7 +302,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12226908",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 70
         },
         {
@@ -333,7 +310,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12226906",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 69
         },
         {
@@ -341,7 +318,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12226905",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "10시간 전",
           "hot": 68
         }
       ]
@@ -358,46 +335,46 @@
     },
     "webtoon": {
       "label": "웹툰·엔터",
-      "count": 12,
+      "count": 13,
       "items": [
         {
-          "title": "절대군림",
+          "title": "별이삼샵",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=832677",
+          "url": "https://comic.naver.com/webtoon/list?titleId=737628",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "마도전생기",
+          "title": "육아일기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=807777",
+          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "킬러 배드로",
+          "title": "천화서고 대공자",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=816798",
+          "url": "https://comic.naver.com/webtoon/list?titleId=805193",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "대기업 탈출일지",
+          "title": "하남자의 탑 공략법",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=855719",
+          "url": "https://comic.naver.com/webtoon/list?titleId=845508",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "나태 공자, 노력 천재 되다",
+          "title": "프롤로그에서 30년이 흘렀다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=772853",
+          "url": "https://comic.naver.com/webtoon/list?titleId=852765",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         }
       ]

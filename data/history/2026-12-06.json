@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-06",
+  "issue": {
+    "no": 42,
+    "label": "No.42 (12.06)",
+    "date": "2026-12-06"
+  },
+  "generated_at": "2026-12-06T03:46:13+09:00",
+  "brief": {
+    "no": "No.42",
+    "date": "2026-12-06",
+    "label": "12.06",
+    "weekday": "일",
+    "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 · “모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하 · 은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신",
+    "lead": "IT·AI에서는 '“모처럼 연차썼는데 갑자기 비 소식이”…AI에 …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '은평구 응암푸르지오 59.58㎡ 8억 2천만…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12226945",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.a68a5b7185b14664a59e76110fa0d370_R.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/culture/12226946",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261201.e8b62ef74e264f54abe76b1797d2d063_R.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12226904",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "선한 사람들이 모여도 정의로운 사회가 되지 않는 이유",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/culture-life/book/2026/12/06/43KF3AP2D5DNHCMF4PFMCRRQUU/",
+        "img": "https://www.chosun.com/resizer/v2/2L5HTLCQJZGAXHLSUZBYOPLJLM.jpg?auth=49bf0bdad9fd205862267ace365f295e042e08e26437f417a94b43257828418e&smart=true&width=1195&height=672"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12226940",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.43f8859958b94320b5b775532b89e522_R.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+        "body": "매일경제·전자신문 등이 전한 경제·증시 흐름입니다. 로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니 이어서 '[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 ', '주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12226945"
+          },
+          {
+            "text": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12226940"
+          },
+          {
+            "text": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261205000119"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
+        "body": "매일경제·AI타임스·전자신문 등이 전한 IT·AI 흐름입니다. “모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행 이어서 '구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고', '삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% '도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/culture/12226946"
+          },
+          {
+            "text": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
+          },
+          {
+            "text": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261205000108"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산] 이어서 '강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [', '영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226904"
+          },
+          {
+            "text": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226909"
+          },
+          {
+            "text": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226908"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "선한 사람들이 모여도 정의로운 사회가 되지 않는 이유",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. 선한 사람들이 모여도 정의로운 사회가 되지 않는 이유 이어서 '북·중·러 뭉치는데 한·미는 적전분열, 김정은만 웃는다', '남정임·문희·윤정희 트로이카… 윤여정이 신인이던 시절'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "선한 사람들이 모여도 정의로운 사회가 되지 않는 이유",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/book/2026/12/06/43KF3AP2D5DNHCMF4PFMCRRQUU/"
+          },
+          {
+            "text": "북·중·러 뭉치는데 한·미는 적전분열, 김정은만 웃는다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/politics/2026/12/06/FOLSJJGLRBAGVJAZNJOJ5OCKBQ/"
+          },
+          {
+            "text": "남정임·문희·윤정희 트로이카… 윤여정이 신인이던 시절",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/premium/2026/12/06/5APMDVJB7JALPA5YOU6OUEV2EI/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226906"
+          },
+          {
+            "text": "마포구 상암월드컵파크12단지 59.73㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12226905"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+        "body": "AI타임스에서 '삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218144"
+          },
+          {
+            "text": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 27.9
+  },
+  "ranks": [
+    {
+      "k": "최근",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "AI",
+      "r": 177,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261201.e8b62ef74e264f54abe76b1797d2d063_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "Special Post",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "스타트업 가이드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "8억",
+      "r": 163,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.a68a5b7185b14664a59e76110fa0d370_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "1원",
+      "r": 163,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "쿠팡",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2025/12/coupang-bom-kim.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "로또",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.a68a5b7185b14664a59e76110fa0d370_R.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
