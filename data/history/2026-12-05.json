@@ -1,58 +1,58 @@
 {
   "date": "2026-12-05",
   "issue": {
-    "no": 40,
-    "label": "No.40 (12.05)",
+    "no": 41,
+    "label": "No.41 (12.05)",
     "date": "2026-12-05"
   },
-  "generated_at": "2026-12-05T12:39:42+09:00",
+  "generated_at": "2026-12-05T22:07:23+09:00",
   "brief": {
-    "no": "No.40",
+    "no": "No.41",
     "date": "2026-12-05",
     "label": "12.05",
     "weekday": "토",
-    "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아 · 마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현  · 서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 ",
-    "lead": "IT·AI에서는 '마켓플레이스에 국민 서비스까지…'AI 에이전트'…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '서울 집값 드디어 꺾였는데…일주일 새 급등한…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 · “모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하 · 은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신",
+    "lead": "IT·AI에서는 '“모처럼 연차썼는데 갑자기 비 소식이”…AI에 …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '은평구 응암푸르지오 59.58㎡ 8억 2천만…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261205000042",
-        "img": "https://img.etnews.com/news/article/2026/12/05/news-p.v1.20261205.5870a303d4604d7c8da6bf5875073c34_P1.png"
+        "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12226945",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.a68a5b7185b14664a59e76110fa0d370_R.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261204000248",
-        "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.6deff08658c8480aaec9b170264a54bd_P1.png"
+        "title": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/culture/12226946",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261201.e8b62ef74e264f54abe76b1797d2d063_R.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+        "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
         "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12226792",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.44de57ea8eac4e9e82c700e163682635_R.jpg"
+        "url": "https://www.mk.co.kr/news/realestate/12226904",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "'창단 첫 승격'노리는 서울E냐, '1년만에 복귀' 도전하는 대구냐...이기는 팀이 K리그1 간다! PO 외나무 승부",
+        "title": "'日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 '반전' 극찬 폭발",
         "source": "조선일보",
-        "url": "https://www.chosun.com/sports/football/2026/12/05/ME2DGYRTG5QTMZDEGFRGIOBXGY/",
-        "img": "https://www.chosun.com/resizer/v2/MQYGIY3CGYYWIMBSHEZDMZRYGY.jpg?auth=a046326b9c0bbd4986c82ee56bc9355aec825bde63063910a190a53894ea6292&smart=true&width=700&height=466"
+        "url": "https://www.chosun.com/sports/football/2026/12/05/GI2DQYTDGI4TSMRSGZSWKOBVMM/",
+        "img": "https://www.chosun.com/resizer/v2/GIZWENRRGM3WMODDMM3TEYRVGM.jpg?auth=133bde5b973ede8065e30a8d10dd5abaa3e0c30a3370a142d618dc55a793e9cd&smart=true&width=700&height=472"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+        "title": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12226831",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/05/rcv.YNA.20260122.PYH2026012216710001300_R.jpg"
+        "url": "https://www.mk.co.kr/news/society/12226940",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.43f8859958b94320b5b775532b89e522_R.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나",
-        "body": "전자신문·매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나 이어서 '“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능', '노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"'도 함께 다뤄졌습니다.",
+        "title": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
+        "body": "매일경제·전자신문 등이 전한 경제·증시 흐름입니다. 로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니 이어서 '[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 ', '주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261205000042"
-          },
-          {
-            "text": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+            "text": "로또 1등 당첨자 16명 16.8억씩 받는다…전국 명당 판매처 보니",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12226831"
+            "url": "https://www.mk.co.kr/news/society/12226945"
           },
           {
-            "text": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261205028900530"
+            "text": "[속보] ‘16.8억 대박’ 로또 1등 16명 나와…89명 당첨 2등은 5038만원씩",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12226940"
+          },
+          {
+            "text": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261205000119"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화",
-        "body": "전자신문·AI타임스·매일경제 등이 전한 IT·AI 흐름입니다. 마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화 이어서 '알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B'', '“절대 못 찾아, 머리카락에 카메라 숨겨”…고교 AI 부정 인증글에 경찰'도 함께 다뤄졌습니다.",
+        "title": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
+        "body": "매일경제·AI타임스·전자신문 등이 전한 IT·AI 흐름입니다. “모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행 이어서 '구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고', '삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% '도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261204000248"
-          },
-          {
-            "text": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218127"
-          },
-          {
-            "text": "“절대 못 찾아, 머리카락에 카메라 숨겨”…고교 AI 부정 인증글에 경찰 조사",
+            "text": "“모처럼 연차썼는데 갑자기 비 소식이”…AI에 추천받고 검색하고, 내가 만드는 여행",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12226808"
+            "url": "https://www.mk.co.kr/news/culture/12226946"
+          },
+          {
+            "text": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218143"
+          },
+          {
+            "text": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261205000108"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
-        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일? 이어서 '올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정', '평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 '도 함께 다뤄졌습니다.",
+        "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산] 이어서 '강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [', '영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+            "text": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226792"
+            "url": "https://www.mk.co.kr/news/realestate/12226904"
           },
           {
-            "text": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+            "text": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226499"
+            "url": "https://www.mk.co.kr/news/realestate/12226909"
           },
           {
-            "text": "평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 아파트",
+            "text": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226482"
+            "url": "https://www.mk.co.kr/news/realestate/12226908"
           }
         ]
       },
@@ -137,23 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "'창단 첫 승격'노리는 서울E냐, '1년만에 복귀' 도전하는 대구냐...이기는 팀이 K리그1 간다! PO 외나무 승부",
-        "body": "조선일보 등이 전한 사회·생활 흐름입니다. '창단 첫 승격'노리는 서울E냐, '1년만에 복귀' 도전하는 대구냐...이기는 팀이 K리그1 간다! PO 외나무 승부 이어서 ''승점 1점이 가른 운명' 비겨도 승격하는 서울E, 무조건 이겨야 하는 ', '[오피셜] 대충격! '좀비담배' 방출생 전격 영입! → 이유가 레전드 \"'도 함께 다뤄졌습니다.",
+        "title": "'日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 '반전' 극찬 폭발",
+        "body": "조선일보·매일경제 등이 전한 사회·생활 흐름입니다. '日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 '반전' 극찬 폭발 이어서 '낭만이 사라진 시대, 삼성밖에 모르는 바보가 있었다…더 많은 돈보다 푸른', '[속보] 기상청 “울릉읍 인근 시간당 100㎜ 폭우…안전 확보해야”'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "'창단 첫 승격'노리는 서울E냐, '1년만에 복귀' 도전하는 대구냐...이기는 팀이 K리그1 간다! PO 외",
+            "text": "'日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 ",
             "source": "조선일보",
-            "url": "https://www.chosun.com/sports/football/2026/12/05/ME2DGYRTG5QTMZDEGFRGIOBXGY/"
+            "url": "https://www.chosun.com/sports/football/2026/12/05/GI2DQYTDGI4TSMRSGZSWKOBVMM/"
           },
           {
-            "text": "'승점 1점이 가른 운명' 비겨도 승격하는 서울E, 무조건 이겨야 하는 대구...90분에 걸린 K리그1행 티",
+            "text": "낭만이 사라진 시대, 삼성밖에 모르는 바보가 있었다…더 많은 돈보다 푸른 유니폼을 택한 원태인",
             "source": "조선일보",
-            "url": "https://www.chosun.com/sports/football/2026/12/05/G5STKMRRGFSWGOJTHBSTAYJSGA/"
+            "url": "https://www.chosun.com/sports/baseball/2026/12/05/GZQTGOBZMM2GCYJXGU2WENJTGE/"
           },
           {
-            "text": "[오피셜] 대충격! '좀비담배' 방출생 전격 영입! → 이유가 레전드 \"아까운 선수다\"",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/world-baseball/2026/12/05/GA4DINJUGUZDCMLEMM3DSMJTGU/"
+            "text": "[속보] 기상청 “울릉읍 인근 시간당 100㎜ 폭우…안전 확보해야”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12226948"
           }
         ]
       },
@@ -161,18 +161,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또",
-        "body": "매일경제 부동산에서 '‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또",
+            "text": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226340"
+            "url": "https://www.mk.co.kr/news/realestate/12226906"
           },
           {
-            "text": "아파트 매입 절반이 3040...초등학교 인접 단지에 수요 몰린다",
+            "text": "마포구 상암월드컵파크12단지 59.73㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12226179"
+            "url": "https://www.mk.co.kr/news/realestate/12226905"
           }
         ]
       },
@@ -180,18 +180,18 @@
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
-        "body": "AI타임스에서 '오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+        "body": "AI타임스에서 '삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+            "text": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218131"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218144"
           },
           {
-            "text": "\"머리카락에 카메라 숨겨\"…고교내신 AI부정 인증글에 경찰 조사",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261205027000063"
+            "text": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218142"
           }
         ]
       }
@@ -200,32 +200,53 @@
     "past": []
   },
   "stats": {
-    "sources": 34,
+    "sources": 33,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 24.2
+    "elapsed_sec": 27.2
   },
   "ranks": [
     {
-      "k": "오경미",
-      "r": 200,
+      "k": "첼시 대 리버풀",
+      "r": 440,
       "url": "",
-      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJYv2XYvbIfpi3C8QmbyvJ2LPO9dToW46G8CLghddS_49EVbN-oi8AWf-SDqg",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK5OliXk6DGTAy2BTO6BU4Sb4miW9u3pBzDcBMZ0dFkqQ1tVzie9FeqlJH-_k",
       "src": "Google Trends"
     },
     {
-      "k": "로봇",
-      "r": 200,
+      "k": "최근",
+      "r": 235,
       "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZRFjxA3Lnx3zbpYV9BvYvTY55aMFDttiEtTeUCZiyrdUm3kszWa9TdDvGTHM",
-      "src": "Google Trends"
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
     },
     {
       "k": "AI",
+      "r": 192,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261201.e8b62ef74e264f54abe76b1797d2d063_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "Special Post",
       "r": 177,
       "url": "",
-      "img": "https://img.etnews.com/news/article/2026/12/04/news-p.v1.20261204.6deff08658c8480aaec9b170264a54bd_P1.png",
+      "img": "",
       "src": "트렌드픽 수집"
     },
     {
@@ -236,17 +257,10 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "한국",
+      "k": "8억",
       "r": 163,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/05/rcv.YNA.20260122.PYH2026012216710001300_R.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "조사",
-      "r": 163,
-      "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.c823433e049247e391c142ecbc9e76f6_R.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261205.a68a5b7185b14664a59e76110fa0d370_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
@@ -257,25 +271,11 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "평당",
+      "k": "원태인",
       "r": 163,
       "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "img": "https://www.chosun.com/resizer/v2/MRSWGMRYGNRWENLBMU2WKYJXME.jpg?auth=c5da08b3283ad0653432779644236626924057409b2c124aad19ae3f28e75000&smart=true&width=530&height=734",
       "src": "트렌드픽 수집"
-    },
-    {
-      "k": "쿠팡",
-      "r": 163,
-      "url": "",
-      "img": "https://cdn.byline.network/wp-content/uploads/2025/12/coupang-bom-kim.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "이찬원",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlgTXKtRemrnKTn-RijvkwoZhRKXpaIS5-I72-VkeSviOvbCGnrw6VF1DLxI",
-      "src": "Google Trends"
     }
   ]
 }
