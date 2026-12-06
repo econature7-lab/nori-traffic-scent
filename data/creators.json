@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-06T12:16:10+09:00",
+  "generated_at": "2026-12-07T03:43:27+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 43,
-    "label": "No.43 (12.06)",
-    "date": "2026-12-06"
+    "no": 44,
+    "label": "No.44 (12.07)",
+    "date": "2026-12-07"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,229 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "rise": 249,
-      "source": "트렌드픽 수집",
+      "keyword": "토트넘 대 아스널",
+      "rise": 840,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "육아휴직",
-      "rise": 200,
+      "keyword": "아틀레틱 대 레알 마드리드",
+      "rise": 440,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "성과급",
-      "rise": 200,
-      "source": "Google Trends",
+      "keyword": "15원",
+      "rise": 206,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "kf-21 보라매",
+      "keyword": "이다해",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "위한",
+      "keyword": "AI",
       "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "최근",
+      "keyword": "1원",
       "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "3년",
-      "rise": 192,
+      "keyword": "콘텐츠·게임",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "MAI부동산",
-      "rise": 192,
+      "keyword": "AGF",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "게임",
+      "keyword": "Special Post",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "Special Post",
+      "keyword": "스타트업 가이드",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.43",
-    "date": "2026-12-06",
-    "label": "12.06",
-    "title": "AI 도입 확대와 강남권 이주 수요가 이끄는 오늘의 흐름",
-    "lead": "오늘 트렌드픽은 AI 활용에 따른 고용 시장 변화와 강남권을 중심으로 한 부동산 신고가 및 이주 예고 소식이 주요하게 다뤄지고 있습니다.",
+    "no": "No.44",
+    "date": "2026-12-07",
+    "label": "12.07",
+    "title": "미 금리 인하 요구와 AI 인프라 확장이 이끄는 오늘의 트렌드",
+    "lead": "트럼프의 연준 금리 대폭 인하 요구와 세계 뷰티용품 특허 1위 달성 등 경제와 IT 분야의 주요 소식이 교차하고 있습니다. GS건설의 9조 정비사업 수주와 함께 실용적인 앱 순위와 키워드를 정리했습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘의 경제와 산업계는 인공지능(AI) 기술 도입에 따른 업무 효율화와 채용 시장의 변화가 주요 화두로 떠올랐습니다. AI를 활용하는 기업 중 절반에 가까운 곳에서 청년 및 신입 채용이 줄어들 것이라는 전망을 내놓았으며, 대기업의 절반 역시 신입 채용 축소를 예상했습니다. 이와 함께 부동산 시장에서는 내년 개포와 은마 아파트의 대규모 이주가 예고되면서 강남 전세시장이 긴장하고 있으며, 서울 주요 지역 단지에서는 최근 3년 신고가 거래가 이어지는 등 다방면에서 변화가 감지되고 있습니다.",
-      "경제·증시 분야에서는 세계 주요국 뷰티용품 특허등록에서 한국이 26.8%로 1위를 차지했다는 소식이 전해져 눈길을 끕니다. IT·AI 분야에서는 AI를 활용하는 기업의 96%가 업무 시간이 줄었다고 답한 반면 신입 채용은 축소될 것이라는 전망이 대립하는 양상을 가장 먼저 살펴봐야 합니다. 부동산·정책 분야에서는 내년 개포와 은마 등 6000가구의 이주가 예고된 강남 전세시장의 움직임과 서울 주요 아파트의 신고가 경신 흐름을 점검해야 합니다. 사회·생활 분야에서는 혁신당이 임시회에서 법원행정처 폐지를 위한 법원조직법 개정을 요구한 사안과 하노이에서 열린 한·베 우정 행사를 주목할 필요가 있습니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 AI, 육아휴직, 성과급, kf-21 보라매가 있습니다. 유튜브 인기 순위에서는 코드쿤스트의 'Love is Blind'와 빅뱅의 '기립' 퍼포먼스 영상이 주목받고 있습니다. 앱스토어 생산성 부문에서는 피클과 클로드, 구글 제미니가 상위권을 형성하고 있어 관련 AI 서비스에 대한 높은 관심을 보여줍니다."
+      "오늘 트렌드픽의 핵심 흐름은 경제·증시와 IT·AI, 그리고 부동산·정책 분야의 대형 이슈들이 동시에 움직였다는 점입니다. 트럼프 미국 대통령 당선인의 연준 금리 대폭 인하 요구와 함께 세계 주요국 뷰티용품 특허등록에서 한국이 26.8%로 1위를 차지한 소식이 주목받았습니다. 또한 IT·AI 부문에서는 알리바바가 수학 추측을 반박한 AI를 공개했고, GS건설은 여의도와 사가정 등에서 대규모 정비사업을 수주하며 시장의 이목을 집중시켰습니다.",
+      "경제·증시 분야에서는 버핏이 투자한 식품 제국의 100년 넘은 브랜드 매각 소식과 신대방역 일대 복합 역세권 지구단위계획 열람공고를 먼저 살펴봐야 합니다. IT·AI 분야에서는 엔플로우의 휴머노이드 로봇용 배터리 소재 공장 건립 가속화와 카카오맵의 서울 초정밀 버스 도입 계획이 핵심 포인트입니다. 부동산·정책 분야에서는 여의도 삼익과 은하 시공권을 포함한 GS건설의 9조 정비사업 수주와 반포124 로또 청약 경쟁이 주목 대상입니다. 사회·생활 분야에서는 조선일보 연재 칼럼과 현정부 관련 시사 분석 내용이 비중 있게 다뤄졌습니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 떠오른 토트넘 대 아스널, 아틀레틱 대 레알 마드리드, 15원, 이다해, AI, 1원 등이 있습니다. 앱스토어 생산성 부문에서는 피클과 Claude by Anthropic, Google Gemini가 상위권을 형성하고 있습니다. 또한 커뮤니티의 네이버페이 적립 관련 인기글과 영화 추천 글 등을 통해 다양한 생활 정보를 함께 확인할 수 있습니다."
     ],
     "highlights": [
       {
+        "label": "경제·증시",
+        "text": "트럼프가 미 금리가 너무 높다며 연준의 대폭 인하가 필요하다고 주장했습니다.",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/07/VQHIKPRD7VBYZIVTI7OPFIL2SY/",
+        "source": "연합뉴스 경제"
+      },
+      {
         "label": "IT·AI",
-        "text": "AI 활용 기업 44%가 청년과 신입 채용이 줄어들 것이라고 전망했습니다.",
-        "url": "",
-        "source": "매일경제"
+        "text": "알리바바가 20년 된 수학 추측을 반박한 AI를 공개하며 미중 AI 연구 경쟁이 가열되고 있습니다.",
+        "url": "https://www.mk.co.kr/news/business/12227336",
+        "source": "AI타임스"
       },
       {
         "label": "부동산·정책",
-        "text": "내년 개포와 은마 등 6000가구 이주가 예고되면서 강남 전세시장이 긴장하고 있습니다.",
-        "url": "",
-        "source": "매일경제"
-      },
-      {
-        "label": "경제·증시",
-        "text": "세계 주요국 뷰티용품 특허등록에서 한국이 26.8%의 점유율로 1위를 기록했습니다.",
-        "url": "",
-        "source": "연합뉴스 경제"
+        "text": "GS건설이 여의도 삼익과 은하 시공권을 포함해 9조 규모의 정비사업을 수주했습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12227243",
+        "source": "매일경제 부동산"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261204131900063"
+        "title": "버핏이 투자한 ‘식품 제국’의 굴욕… 100년 넘은 브랜드도 팔았다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/07/VQHIKPRD7VBYZIVTI7OPFIL2SY/"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12227024"
+        "title": "소프트웨어 약체 한국… AI시대엔 반사이익 챙긴다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/economy_general/2026/12/07/JFDR3JBWSREW7JOB6B76VY5GC4/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "내년 개포·은마 6000가구 이주 예고… 강남 전세시장 긴장",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12227050"
+        "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261206032451001"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "혁신당 \"임시회서 법원행정처 폐지 위한 법원조직법 개정하자\"",
-        "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20261206024900001"
+        "title": "[146화] 연판장 마지막 서명자… ‘좌장군 유비’",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/culture-life/book/2026/12/07/P44YGIPXBRC25MKL4GSAKDNFLU/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "중기부, 코엑스서 'K-벤처 인베스트먼트 커넥트'…투자전략 공유",
+        "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261204170900030"
+        "url": "https://www.yna.co.kr/view/AKR20261207001500071"
       }
     ],
     "sections": [
       {
-        "key": "ai",
-        "label": "IT·AI",
-        "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
-        "body": "인공지능을 활용하는 기업 중 절반에 가까운 곳에서 청년과 신입 채용이 줄어들 것이라고 전망했습니다. AI를 쓰는 기업의 대다수는 업무 시간이 줄었다고 응답했으나, 대기업의 절반은 신입 채용 축소를 예상했습니다. KT 등 주요 기업은 임원을 줄이고 AI 중심의 조직 재편을 추진하고 있습니다.",
+        "key": "econ",
+        "label": "경제·증시",
+        "title": "버핏이 투자한 ‘식품 제국’의 굴욕… 100년 넘은 브랜드도 팔았다",
+        "body": "워런 버핏이 투자한 식품 제국 관련 브랜드 매각 소식이 전해졌습니다. 신대방역 일대가 복합 역세권으로 조성되는 지구단위계획 열람공고도 함께 진행 중입니다.",
         "points": [
           {
-            "text": "신입 채용 축소 전망 비율 확인",
+            "text": "100년 넘은 브랜드 매각 배경",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/07/VQHIKPRD7VBYZIVTI7OPFIL2SY/"
+          },
+          {
+            "text": "신대방역 복세권 계획 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261206029200004"
+          },
+          {
+            "text": "함안군 말레이시아 단감 수출",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261206028400052"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "IT·AI",
+        "title": "소프트웨어 약체 한국… AI시대엔 반사이익 챙긴다",
+        "body": "엔플로우가 휴머노이드 로봇용 배터리 소재 시장 진출을 위해 생산공장 건립을 가속화하고 있습니다. 알리바바는 20년 된 수학 추측을 반박한 AI를 공개하며 미중 AI 연구 경쟁에 불을 지폈습니다.",
+        "points": [
+          {
+            "text": "휴머노이드 배터리 공장 건립",
             "source": "매일경제",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/business/12227336"
           },
           {
-            "text": "기업의 업무 시간 단축 응답률 확인",
-            "source": "전자신문",
-            "url": ""
-          },
-          {
-            "text": "통신사 등 주요 기업 조직 개편 방향 점검",
+            "text": "알리바바 수학 추측 반박 AI",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218151"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
+          },
+          {
+            "text": "카카오맵 초정밀 버스 도입",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261204000275"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "내년 개포·은마 6000가구 이주 예고… 강남 전세시장 긴장",
-        "body": "내년에 개포와 은마 아파트 등 6000가구 규모의 대규모 이주가 예고되면서 강남 전세시장이 긴장하고 있습니다. 마포구와 은평구 등 서울 주요 단지에서는 최근 3년 신고가 거래가 속출하고 있습니다. 자양동 양꼬치거리 노포 주변 빌라값도 상승세를 보이는 등 지역별 움직임이 엇갈리고 있습니다.",
+        "title": "여의도 삼익·은하 시공권 등 GS건설, 9조 정비사업 수주",
+        "body": "GS건설이 여의도 삼익과 은하 시공권을 비롯해 사가정 등에서 대규모 정비사업을 수주했습니다. 반포124 로또 청약과 28일 분양을 앞둔 반포 대장주 아파트에 대한 관심도 매우 높습니다.",
         "points": [
           {
-            "text": "강남권 이주 물량과 전세시장 영향 파악",
-            "source": "매일경제",
-            "url": ""
-          },
-          {
-            "text": "서울 주요 아파트 최근 3년 신고가 사례 확인",
+            "text": "GS건설 9조 정비사업 수주",
             "source": "매일경제 부동산",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/realestate/12227243"
           },
           {
-            "text": "상업 지역 인근 주거시설 가격 변동 확인",
+            "text": "신길10 공사 지연 비용 발생",
             "source": "매일경제 부동산",
-            "url": ""
-          }
-        ]
-      },
-      {
-        "key": "econ",
-        "label": "경제·증시",
-        "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
-        "body": "세계 주요국 뷰티용품 특허등록에서 한국이 26.8%의 점유율로 1위를 차지했습니다. 정부와 유관기관은 중소기업의 인공지능 전환과 수출 지원을 위한 공모 및 협의회를 개최하고 있습니다. 한편 대부중개사이트에서의 등록증 위조와 개인정보 불법거래가 적발되어 주의가 요구됩니다.",
-        "points": [
-          {
-            "text": "뷰티용품 특허등록 국가별 점유율 확인",
-            "source": "연합뉴스 경제",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/realestate/12227306"
           },
           {
-            "text": "중소기업 지원 공모 및 수출바우처 사업 점검",
-            "source": "연합뉴스 산업",
-            "url": ""
-          },
-          {
-            "text": "대부중개사이트 불법거래 적발 내용 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261205047200002"
+            "text": "반포 대장주 28일 분양 등판",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12227209"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "혁신당 \"임시회서 법원행정처 폐지 위한 법원조직법 개정하자\"",
-        "body": "혁신당은 임시회에서 법원행정처 폐지를 위한 법원조직법 개정을 요구했습니다. 하노이 시내에서는 아리랑과 트로트가 울려 퍼지며 한·베 우정 행사가 진행되었습니다. 정치권의 입법 주장과 민간 교류 행사가 나란히 소식으로 전해졌습니다.",
+        "title": "[146화] 연판장 마지막 서명자… ‘좌장군 유비’",
+        "body": "조선일보 연재 칼럼과 민주당 및 정부 관련 시사 비평 기사가 게재되었습니다. 사회 각계의 현안과 정치적 상황을 진단하는 내용들이 주요 독자들의 눈길을 끌고 있습니다.",
         "points": [
           {
-            "text": "법원조직법 개정 요구 내용 파악",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261206024900001"
+            "text": "연판장 마지막 서명자 칼럼",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/book/2026/12/07/P44YGIPXBRC25MKL4GSAKDNFLU/"
           },
           {
-            "text": "하노이 한·베 우정 행사 소식 확인",
+            "text": "정부 민주당 관련 시사 비평",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/politics/politics_general/2026/12/07/UFK2UPKPRJE7HNUJZDTMRPRO5I/"
+          },
+          {
+            "text": "사회 현안 관련 보도 확인",
             "source": "연합뉴스 사회",
-            "url": ""
+            "url": "https://www.yna.co.kr/view/AKR20261206043400063"
           }
         ]
       }
@@ -251,93 +256,93 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 9,
+      "count": 8,
       "items": [
         {
-          "title": "AI 활용 기업 44% “청년·신입 채용 줄어들 것”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12227024",
+          "title": "소프트웨어 약체 한국… AI시대엔 반사이익 챙긴다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/07/JFDR3JBWSREW7JOB6B76VY5GC4/",
           "kind": "news",
-          "time": "15분 전",
+          "time": "43분 전",
           "hot": 80
         },
         {
-          "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261206023100003",
+          "title": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 준비… 생산공장 건립 가속화",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12227336",
           "kind": "news",
-          "time": "15분 전",
+          "time": "6시간 전",
           "hot": 79
         },
         {
-          "title": "[AIx소프트웨이브 2026] 이태국 이원정보기술 대표 “데이터·모델 주권”…'아르쿠스 AI' 첫 공개",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261206000051",
+          "title": "고교 'AI부정' 인증 게시글에 학교 \"허위\"…경찰은 \"수사 계속\"",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261206043400063",
           "kind": "news",
-          "time": "15분 전",
+          "time": "9시간 전",
           "hot": 78
         },
         {
-          "title": "AI 쓰는 기업 96% “업무시간 줄었다”…대기업 절반 “신입 채용 축소”",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261206000031",
+          "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
           "kind": "news",
-          "time": "15분 전",
+          "time": "10시간 전",
           "hot": 77
         },
         {
-          "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\" 추진",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218151",
+          "title": "전국 9666가구 청약 … 용인 반도체산단 대단지 눈길",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12227244",
           "kind": "news",
-          "time": "16분 전",
+          "time": "10시간 전",
           "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 9,
+      "count": 11,
       "items": [
         {
-          "title": "내년 개포·은마 6000가구 이주 예고… 강남 전세시장 긴장",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12227050",
+          "title": "전국 9666가구 청약 … 용인 반도체산단 대단지 눈길",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12227244",
           "kind": "news",
-          "time": "33분 전",
+          "time": "10시간 전",
+          "hot": 76
+        },
+        {
+          "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261206032451001",
+          "kind": "news",
+          "time": "9시간 전",
           "hot": 72
         },
         {
-          "title": "서울시 '서울그린바이오허브' 입주기업 12곳 모집",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261205025200004",
+          "title": "여의도 삼익·은하 시공권 등 GS건설, 9조 정비사업 수주",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12227243",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "9시간 전",
           "hot": 71
         },
         {
-          "title": "“자양동 양꼬치거리에 무슨 일?”…노포 주변 빌라값 두배 ‘껑충’",
+          "title": "[단독] 유물 한점 안나온 신길10 … 공사 반년 밀리고 55억 비용 떠안아",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12226939",
+          "url": "https://www.mk.co.kr/news/realestate/12227306",
           "kind": "news",
-          "time": "15시간 전",
+          "time": "10시간 전",
           "hot": 70
         },
         {
-          "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "title": "\"1만4000가구 공급 차질\"… 한양도성 세계유산 추진에 주민 '발칵'",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12226904",
+          "url": "https://www.mk.co.kr/news/realestate/12227305",
           "kind": "news",
-          "time": "18시간 전",
+          "time": "10시간 전",
           "hot": 69
-        },
-        {
-          "title": "마포구 상암월드컵파크12단지 59.73㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12226905",
-          "kind": "news",
-          "time": "18시간 전",
-          "hot": 68
         }
       ]
     },
@@ -356,43 +361,43 @@
       "count": 12,
       "items": [
         {
-          "title": "별이삼샵",
+          "title": "환생천마",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=737628",
+          "url": "https://comic.naver.com/webtoon/list?titleId=822657",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "육아일기",
+          "title": "절대검감",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
+          "url": "https://comic.naver.com/webtoon/list?titleId=796075",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "천화서고 대공자",
+          "title": "귀촌리",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=805193",
+          "url": "https://comic.naver.com/webtoon/list?titleId=822573",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "하남자의 탑 공략법",
+          "title": "계속 써도 돈이 쌓임",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=845508",
+          "url": "https://comic.naver.com/webtoon/list?titleId=851687",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "프롤로그에서 30년이 흘렀다",
+          "title": "파브르 in 사천당가",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=852765",
+          "url": "https://comic.naver.com/webtoon/list?titleId=833702",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         }
       ]
