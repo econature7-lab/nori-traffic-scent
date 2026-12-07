@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-07T10:07:37+09:00",
+  "generated_at": "2026-12-07T12:31:12+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 45,
-    "label": "No.45 (12.07)",
+    "no": 46,
+    "label": "No.46 (12.07)",
     "date": "2026-12-07"
   },
   "schedule": {
@@ -20,234 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "rise": 321,
-      "source": "트렌드픽 수집",
+      "keyword": "야구",
+      "rise": 320,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "국민연금공단",
+      "keyword": "AI",
+      "rise": 278,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 3,
+      "keyword": "게임",
+      "rise": 240,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 4,
+      "keyword": "정의선",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
       "keyword": "서울",
-      "rise": 177,
+      "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 4,
+      "rank": 6,
       "keyword": "컨텍스트 레터.",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 5,
+      "rank": 7,
       "keyword": "엔터프라이즈 IT",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 6,
-      "keyword": "연구",
+      "rank": 8,
+      "keyword": "지원",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 7,
-      "keyword": "반려견",
-      "rise": 160,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "영화",
-      "rise": 160,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
       "rank": 9,
-      "keyword": "미국",
-      "rise": 148,
+      "keyword": "창업",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "에너지",
-      "rise": 148,
-      "source": "트렌드픽 수집",
+      "keyword": "이주은",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.45",
+    "no": "No.46",
     "date": "2026-12-07",
     "label": "12.07",
-    "title": "미 NSA AI 암호 연구 제동 속 오픈AI 성수동 팝업 개관",
-    "lead": "미국의 AI 암호 해독 연구 규제 추진과 오픈AI의 성수동 팝업 오픈이 주목받는 가운데, 부동산 시장에서는 서울 아파트 지역별 온도 차와 청약 경쟁이 이어지고 있습니다.",
+    "title": "금융위 면책 확대와 IT 보안 비상",
+    "lead": "금융위원회는 신산업·정책펀드 투융자 면책 대상을 442조원으로 확대했습니다. 한편 LG CNS는 계열사 클라우드에서 사이버 침해 의심이 발생해 시스템을 즉시 차단하고 비상 대응에 나섰습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집된 소식에 따르면 미국 국가안보국(NSA)의 AI 암호학 연구 제한 검토로 인해 구글과 오픈아이 등 주요 기업들이 관련 암호 연구를 일시 중단했습니다. 이와 동시에 오픈아이는 성수동에 챗GPT 팝업인 닷생본부를 열고 AI 에이전트 쇼핑 체험을 극대화하기로 했습니다. 경제 및 부동산 분야에서는 일자리 감소에 따른 미국 금리 인상 폭 주목과 함께 강남3구의 하락세 속에서 금관구와 서남권이 꿋꿋한 흐름을 보이는 등 지역별 온도 차가 뚜렷하게 나타나고 있습니다.",
-      "경제·증시 분야에서는 증권가가 일자리 감소를 보인 미국의 내년 금리 인상 폭에 주목하는 가운데 셈프라 에너지 매수신호가 발생했습니다. IT·AI 분야에서는 미 NSA의 암호 해독 연구 규제 추진으로 AI 기업들이 관련 연구를 중단한 상황을 먼저 살펴봐야 합니다. 부동산·정책 분야에서는 전셋값 부담으로 서울을 떠나는 현상과 함께 로또 청약으로 불리는 반포 124 청약의 59㎡ 경쟁이 치열하다는 점을 확인해야 합니다. 사회·생활 분야에서는 한 달 사이에 서울 오피스에 2조 3천억 원의 뭉칫돈이 몰린 점이 눈에 띕니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 AI, 국민연금공단, 서울, 컨텍스트 레터, 엔터프라이즈 IT, 연구, 반려견, 영화 등이 있습니다. 앱스토어 생산성 부문에서는 피클과 클로드, 구글 제미니가 상위권을 차지하고 있으며, 유튜브에서는 어벤져스 둠스데이 관련 영상과 코드쿤스트의 곡이 주목받고 있습니다. 실생활과 관련된 커뮤니티의 다양한 일상 사연과 운세 정보도 함께 확인할 수 있습니다."
+      "오늘 경제 및 IT 분야에서는 제도 변화와 보안 이슈가 동시에 주목받고 있습니다. 금융위원회가 신산업과 정책펀드 투융자 면책 대상을 442조원으로 확대하면서 관련 지원에 탄력이 붙을 것으로 보입니다. 이와 함께 LG CNS는 계열사 클라우드에서 사이버 침해 의심 정황이 발견되어 시스템을 즉시 차단하고 비상 대응에 나섰으며, 래블업은 중동 최대 ICT 전시회에서 소버린 AI 인프라 기술을 시연했습니다.",
+      "경제·증시 분야에서는 자본시장대위원위 비판에 따라 유진증권이 다올 인수조건 재검토를 시사했고, 증권사 사칭 리딩방이 50·60대 노후자금을 노려 주의가 요구됩니다. IT·AI 분야에서는 이스트소프트가 설치형 AI 에이전트 알비서 베타 버전을 출시했으며, 크래프톤이 뉴립스 2026에서 9편의 논문이 선정되었습니다. 부동산·정책 분야에서는 11월 서울 아파트 상승거래 비중이 5개월 연속 감소하며 절반 아래를 기록했고, 사회·생활 분야에서는 전북교육청이 정시 지원 전략 집중 상담을 안내했습니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 야구, AI, 게임, 정의선, 서울 등이 꼽힙니다. 앱스토어 생산성 부문에서는 피클과 Claude by Anthropic이 상위권을 차지했으며, 맥도날드와 트립닷컴 등이 뒤를 이었습니다. 또한 전북교육청의 정시 지원 집중 상담 일정을 확인해 실질적인 대입 전략을 세우는 것이 유용합니다."
     ],
     "highlights": [
       {
+        "label": "경제·증시",
+        "text": "금융위는 신산업·정책펀드 투융자 면책 대상을 442조원으로 확대한다고 밝혔습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261207068000002",
+        "source": "연합뉴스 경제"
+      },
+      {
         "label": "IT·AI",
-        "text": "미 NSA, AI 암호 해독 연구 규제 추진으로 AI 기업들이 암호 연구를 중단했습니다.",
-        "url": "https://www.mk.co.kr/news/it/12227510",
-        "source": "조선일보"
+        "text": "LG CNS는 계열사 클라우드에서 사이버 침해 의심이 제기되어 시스템을 즉시 차단했습니다.",
+        "url": "https://www.mk.co.kr/news/it/12227688",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "당첨되면 시세차익 30억 안팎으로 예상되는 반포 124 청약 59㎡ 경쟁이 치열합니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12227359",
+        "text": "11월 서울 아파트 상승거래 비중이 절반 아래로 떨어지며 5개월 연속 감소했습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12227574",
         "source": "매일경제 부동산"
-      },
-      {
-        "label": "경제·증시",
-        "text": "일자리 줄어든 미국 속에서 증권가가 내년 美 금리 인상 폭에 주목하고 있습니다.",
-        "url": "https://www.mk.co.kr/news/economy/12227509",
-        "source": "매일경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12227509"
+        "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261207068300008"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+        "title": "LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단”",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12227510"
+        "url": "https://www.mk.co.kr/news/it/12227688"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/culture/12227504"
+        "title": "아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261207044300530"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "“청년 창업 밀어줍니다” 신한금융 ‘2026 신한 퓨처스랩 데모데이’",
+        "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12227511"
+        "url": "https://www.mk.co.kr/news/business/12227687"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[MK시그널] 에너지 인프라 기업 셈프라 에너지, 매수신호 발생",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12227506"
+        "title": "\"내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261204079400030"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-        "body": "미국의 일자리 감소로 인해 증권가가 내년 미국의 금리 인상 폭에 주목하고 있습니다. 셈프라 에너지에 매수신호가 발생했으며 광주·전남 농협중앙회가 전남광주본부로 통합되었습니다. 원주시는 청년이 머물고 싶은 산업단지 조성 아이디어를 발굴하고 도시재생사업에서 대상을 수상했습니다.",
+        "title": "금융위, 신산업·정책펀드 투융자 면책 확대…대상 442조원",
+        "body": "금융위원회가 신산업과 정책펀드의 투융자 면책 대상을 442조원 규모로 확대했습니다. 자본시장대위원위 비판에 따라 유진증권은 다올 인수조건 재검토를 시사했습니다. 또한 증권사 사칭 리딩방이 50·60대 노후자금을 노려 각별한 주의가 필요합니다.",
         "points": [
           {
-            "text": "미국 금리 인상 폭 전망 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12227509"
-          },
-          {
-            "text": "셈프라 에너지 매수신호 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12227506"
-          },
-          {
-            "text": "원주 학성동 도시재생 대상 수상 내역 확인",
+            "text": "면책 확대 대상 규모 확인하기",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261207047600062"
+            "url": "https://www.yna.co.kr/view/AKR20261207068000002"
+          },
+          {
+            "text": "유진증권의 인수조건 재검토 사항 점검",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261207068300008"
+          },
+          {
+            "text": "증권사 사칭 리딩방 피해 유의하기",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261207079800002"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
-        "body": "오픈아이가 성수동에 챗GPT 팝업인 닷생본부를 열어 AI 에이전트 쇼핑 체험을 선보입니다. 미 NSA의 AI 암호학 연구 제한 검토로 구글과 오픈아이 등이 관련 연구를 일시 중단했습니다. 카카오는 수학과 코딩을 통합한 AI 모델로 뉴립스 학회에서 논문이 채택되었습니다.",
+        "title": "LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단”",
+        "body": "LG CNS는 계열사 클라우드에서 사이버 침해 의심 정황이 발생해 시스템을 즉시 차단하고 비상 대응에 들어갔습니다. 래블업은 중동 최대 ICT 전시회 GITEX 2026에서 소버린 AI 인프라 기술을 시연했습니다. 이스트소프트는 설치형 AI 에이전트 알비서 베타를 출시하며 서비스 범위를 넓혔습니다.",
         "points": [
           {
-            "text": "성수동 챗GPT 팝업 운영 일정 확인",
+            "text": "LG CNS 비상 대응 조치 확인",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12227510"
+            "url": "https://www.mk.co.kr/news/it/12227688"
           },
           {
-            "text": "미 NSA AI 암호 연구 규제 내용 파악",
+            "text": "래블업의 소버린 AI 기술 시연 내용 살펴보기",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218177"
           },
           {
-            "text": "카카오 AI 모델 뉴립스 채택 소식 확인",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261207042700017"
+            "text": "이스트소프트 알비서 베타 기능 파악",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218175"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "당첨되면 시세차익 30억 안팎…로또 반포 124 청약, 59㎡ 경쟁 치열",
-        "body": "로또 청약으로 불리는 반포 124 청약의 59㎡ 경쟁이 치열하게 전개되고 있습니다. 전셋값을 견디지 못해 서울을 떠나는 현상과 함께 강남3구는 꺾였으나 금관구와 서남권은 꿋꿋한 지역별 온도 차가 나타났습니다. GS건설은 여의도 삼익과 은하 시공권을 포함해 9조 규모의 정비사업을 수주했습니다.",
+        "title": "11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소",
+        "body": "11월 서울 아파트 상승거래 비중이 절반 아래로 내려앉으며 5개월 연속 감소세를 나타냈습니다. 대통령이 집을 매각하고 무주택자의 생애최초 매수 비중이 역대 최대를 기록했습니다. 아파트 경비 휴게실 설치 기준이 완화되는 등 지방규제 개선 사례도 선정되었습니다.",
         "points": [
           {
-            "text": "반포 124 청약 경쟁률 확인",
+            "text": "서울 아파트 거래 동향 파악하기",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227359"
+            "url": "https://www.mk.co.kr/news/realestate/12227574"
           },
           {
-            "text": "서울 아파트 지역별 시세 온도 차 파악",
+            "text": "생애최초 매수 비중 추이 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227479"
+            "url": "https://www.mk.co.kr/news/realestate/12227540"
           },
           {
-            "text": "GS건설 정비사업 수주 현황 확인",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227243"
+            "text": "경비 휴게실 설치 기준 완화 내용 보기",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261207044300530"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "“큰손들 뭉칫돈 몰렸다”…서울 오피스 한 달 새 2.3조 거래",
-        "body": "서울 오피스 시장에 한 달 새 2조 3천억 원 규모의 뭉칫돈이 몰리며 거래되었습니다. 신한금융은 청년 창업을 지원하기 위한 2026 신한 퓨처스랩 데모데이를 개최했습니다. 커뮤니티와 특화 채널에서는 본가 생활비나 자취 월세 등 일상적인 주거 비용에 대한 논의가 이어졌습니다.",
+        "title": "전북교육청 \"정시 지원 전략 짜세요\"…23∼30일 집중 상담",
+        "body": "전북교육청은 수험생들을 위해 정시 지원 전략 집중 상담을 오는 23일부터 30일까지 운영합니다. 한화오션은 칠레 해군에 맞춤형 호위함과 잠수함을 제안하며 해외 시장 교두보를 마련했습니다. 농림축산식품 과학기술대상에서는 서건호 교수 등 27명이 수상의 영예를 안았습니다.",
         "points": [
           {
-            "text": "서울 오피스 거래 규모 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12227507"
+            "text": "정시 집중 상담 일정 및 신청 방법 확인",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261207085200055"
           },
           {
-            "text": "신한 퓨처스랩 데모데이 지원 내용 파악",
+            "text": "한화오션의 칠레 해군 제안 내용 보기",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12227511"
+            "url": "https://www.mk.co.kr/news/business/12227687"
           },
           {
-            "text": "자취 및 주거 관련 커뮤니티 반응 확인",
-            "source": "네이트판",
-            "url": "https://pann.nate.com/talk/375756206"
+            "text": "농림축산식품 과학기술대상 수상자 파악",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261207064800030"
           }
         ]
       }
@@ -256,47 +256,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 8,
       "items": [
         {
-          "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12227510",
-          "kind": "news",
-          "time": "방금 전",
-          "hot": 80
-        },
-        {
-          "title": "미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단",
+          "title": "래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218165",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218177",
           "kind": "news",
-          "time": "8분 전",
+          "time": "18분 전",
           "hot": 79
         },
         {
-          "title": "美 NSA, AI 암호 해독 연구 규제 추진…AI 기업들 암호 연구 중단",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/07/B3YRIXG42VEVDPCMUVPJZUY6DM/",
+          "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218175",
           "kind": "news",
-          "time": "11분 전",
+          "time": "19분 전",
           "hot": 78
         },
         {
-          "title": "신한금융 '퓨처스랩 데모데이'…청년·AI 창업 지원 확대",
+          "title": "[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수",
           "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261207046200002",
+          "url": "https://www.yna.co.kr/view/AKR20261207031700002",
           "kind": "news",
-          "time": "16분 전",
+          "time": "30분 전",
           "hot": 75
         },
         {
-          "title": "카카오, 수학·코딩 통합 AI 모델로 AI학회 뉴립스서 논문 채택",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261207042700017",
+          "title": "주병기 공정위원장, OECD 경쟁위 참석…에이전틱 AI 논의",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261207044400002",
           "kind": "news",
-          "time": "16분 전",
+          "time": "30분 전",
           "hot": 74
+        },
+        {
+          "title": "크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218170",
+          "kind": "news",
+          "time": "32분 전",
+          "hot": 73
         }
       ]
     },
@@ -305,51 +305,59 @@
       "count": 10,
       "items": [
         {
-          "title": "“재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/culture/12227504",
+          "title": "아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261207044300530",
           "kind": "news",
-          "time": "2분 전",
+          "time": "30분 전",
           "hot": 72
         },
         {
-          "title": "[머니톡스] 영끌 부동산불패 시대 종말…돈이 일하게 하는 자산가들",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261207041100546",
+          "title": "서초구 신축을 7년 전 가격에… 롯데건설 ‘서초 롯데캐슬 아트팰리스’ 분양",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12227634",
           "kind": "news",
-          "time": "13분 전",
+          "time": "56분 전",
           "hot": 71
         },
         {
-          "title": "“전셋값 못버텨 서울 떠납니다”…경기권 핵심 벨트 ‘풍선효과’ 경고등",
+          "title": "11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12227496",
+          "url": "https://www.mk.co.kr/news/realestate/12227574",
           "kind": "news",
-          "time": "13분 전",
+          "time": "1시간 전",
           "hot": 70
         },
         {
-          "title": "강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷",
+          "title": "제주 탑동에 2515억 도시재생 거점…창업·K콘텐츠 복합공간 조성",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12227479",
+          "url": "https://www.mk.co.kr/news/realestate/12227571",
           "kind": "news",
-          "time": "34분 전",
+          "time": "1시간 전",
           "hot": 69
         },
         {
-          "title": "[12/7, 매경부동산 추천매물] 강남대로 더블역세권 메디컬빌딩 95억 등",
+          "title": "“청약통장·거주지역 관계 없어”…‘청라 아크원 푸르지오’ 오피스텔 7일 청약",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12227369",
+          "url": "https://www.mk.co.kr/news/realestate/12227547",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "1시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "title": "[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261207031700002",
+          "kind": "news",
+          "time": "30분 전",
+          "hot": 75
+        },
         {
           "title": "저는 50대초반...두아이의 엄마구 결혼한지 18년됫어요. 태어나서 남자는 남편밖에 몰랐구요..근...",
           "source": "네이트판",
@@ -362,17 +370,8 @@
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 1,
-      "items": [
-        {
-          "title": "[게시판] NH농협은행, 해외송금 고객에 경품 추첨 '윈터페스타'",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261207045000002",
-          "kind": "news",
-          "time": "19분 전",
-          "hot": 81
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "webtoon": {
       "label": "웹툰·엔터",

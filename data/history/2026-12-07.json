@@ -1,62 +1,62 @@
 {
   "date": "2026-12-07",
   "issue": {
-    "no": 45,
-    "label": "No.45 (12.07)",
+    "no": 46,
+    "label": "No.46 (12.07)",
     "date": "2026-12-07"
   },
-  "generated_at": "2026-12-07T10:07:37+09:00",
+  "generated_at": "2026-12-07T12:31:12+09:00",
   "brief": {
-    "no": "No.45",
+    "no": "No.46",
     "date": "2026-12-07",
     "label": "12.07",
     "weekday": "월",
-    "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리  · 오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI · “재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기",
-    "lead": "IT·AI에서는 '오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“재산이 얼마냐”…학생 질문에 ‘105억 전…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 8개 이슈를 골랐습니다.",
+    "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사 · LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 · 아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+    "lead": "IT·AI에서는 'LG CNS “계열사 클라우드서 사이버 침해 의…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '아파트 경비 휴게실 설치 기준 완화…지방규제…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12227509",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/07/rcv.YNA.20261120.PRU20261120007301009_R.jpg"
+        "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261207068300008",
+        "img": "https://img.yna.co.kr/photo/cms/2026/12/01/43/PCM20261201000043990_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+        "title": "LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단”",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12227510",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.111c684e12ba41f99a183ededf3cebc3_R.jpg"
+        "url": "https://www.mk.co.kr/news/it/12227688",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.e085ac36dda14dd5987c7f418eb534e3_R.png"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/culture/12227504",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.0e195ab2fd7b4a769f7631d362afbcc7_R.jpg"
+        "title": "아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261207044300530",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207044300530_01_i_P2.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "“청년 창업 밀어줍니다” 신한금융 ‘2026 신한 퓨처스랩 데모데이’",
+        "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12227511",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.cac142f8c03e4bc18fa53beca51c699d_R.png"
+        "url": "https://www.mk.co.kr/news/business/12227687",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.420070c8d3d945b7b9d344c2deffa0e9_R.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[MK시그널] 에너지 인프라 기업 셈프라 에너지, 매수신호 발생",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12227506",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.ce65a56ce2fb442094c8c2da31479ba6_R.png"
+        "title": "\"내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261204079400030",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204079400030_01_i_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 8,
+      "topics": 7,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목 이어서 '[MK시그널] 에너지 인프라 기업 셈프라 에너지, 매수신호 발생', '원주시, 청년이 머물고 싶은 산업단지 조성 아이디어 발굴'도 함께 다뤄졌습니다.",
+        "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사 이어서 '\"내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야\"', '프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12227509"
-          },
-          {
-            "text": "[MK시그널] 에너지 인프라 기업 셈프라 에너지, 매수신호 발생",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12227506"
-          },
-          {
-            "text": "원주시, 청년이 머물고 싶은 산업단지 조성 아이디어 발굴",
+            "text": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261207047900062"
+            "url": "https://www.yna.co.kr/view/AKR20261207068300008"
+          },
+          {
+            "text": "\"내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261204079400030"
+          },
+          {
+            "text": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261207033500530"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
-        "body": "매일경제·AI타임스·조선일보 등이 전한 IT·AI 흐름입니다. 오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화 이어서 '미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단', '美 NSA, AI 암호 해독 연구 규제 추진…AI 기업들 암호 연구 중단'도 함께 다뤄졌습니다.",
+        "title": "LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단”",
+        "body": "매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단” 이어서 '래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI ', '이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+            "text": "LG CNS “계열사 클라우드서 사이버 침해 의심…시스템 즉시 차단”",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12227510"
+            "url": "https://www.mk.co.kr/news/it/12227688"
           },
           {
-            "text": "미 NSA, AI 암호학 연구 제한 검토…구글·오픈AI 등 일시 중단",
+            "text": "래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218177"
           },
           {
-            "text": "美 NSA, AI 암호 해독 연구 규제 추진…AI 기업들 암호 연구 중단",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/tech_it/2026/12/07/B3YRIXG42VEVDPCMUVPJZUY6DM/"
+            "text": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218175"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "“재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변",
-        "body": "매일경제·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변 이어서 '[머니톡스] 영끌 부동산불패 시대 종말…돈이 일하게 하는 자산가들', '“전셋값 못버텨 서울 떠납니다”…경기권 핵심 벨트 ‘풍선효과’ 경고등'도 함께 다뤄졌습니다.",
+        "title": "아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+        "body": "연합뉴스 사회·매일경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정 이어서 '서초구 신축을 7년 전 가격에… 롯데건설 ‘서초 롯데캐슬 아트팰리스’ 분', '11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "“재산이 얼마냐”…학생 질문에 ‘105억 전세금 분쟁’ 이승기의 답변",
+            "text": "아파트 경비 휴게실 설치 기준 완화…지방규제 개선 사례 선정",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261207044300530"
+          },
+          {
+            "text": "서초구 신축을 7년 전 가격에… 롯데건설 ‘서초 롯데캐슬 아트팰리스’ 분양",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/culture/12227504"
+            "url": "https://www.mk.co.kr/news/realestate/12227634"
           },
           {
-            "text": "[머니톡스] 영끌 부동산불패 시대 종말…돈이 일하게 하는 자산가들",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261207041100546"
-          },
-          {
-            "text": "“전셋값 못버텨 서울 떠납니다”…경기권 핵심 벨트 ‘풍선효과’ 경고등",
+            "text": "11월 서울 아파트 상승거래 비중 절반 아래로...5개월 연속 감소",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227496"
+            "url": "https://www.mk.co.kr/news/realestate/12227574"
           }
         ]
       },
@@ -137,23 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "“청년 창업 밀어줍니다” 신한금융 ‘2026 신한 퓨처스랩 데모데이’",
-        "body": "매일경제 등이 전한 사회·생활 흐름입니다. “청년 창업 밀어줍니다” 신한금융 ‘2026 신한 퓨처스랩 데모데이’ 이어서 '“큰손들 뭉칫돈 몰렸다”…서울 오피스 한 달 새 2.3조 거래', '“부끄러움 모르는 게 더 부끄럽다”…교수들이 꼽은 올해의 사자성어는'도 함께 다뤄졌습니다.",
+        "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
+        "body": "매일경제·연합뉴스 사회 등이 전한 사회·생활 흐름입니다. 한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련 이어서 '전북교육청 \"정시 지원 전략 짜세요\"…23∼30일 집중 상담', '중구청, 서울시의회 앞 '코로나 백신 합동분향소' 강제철거'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "“청년 창업 밀어줍니다” 신한금융 ‘2026 신한 퓨처스랩 데모데이’",
+            "text": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12227511"
+            "url": "https://www.mk.co.kr/news/business/12227687"
           },
           {
-            "text": "“큰손들 뭉칫돈 몰렸다”…서울 오피스 한 달 새 2.3조 거래",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12227507"
+            "text": "전북교육청 \"정시 지원 전략 짜세요\"…23∼30일 집중 상담",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261207085200055"
           },
           {
-            "text": "“부끄러움 모르는 게 더 부끄럽다”…교수들이 꼽은 올해의 사자성어는",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12227505"
+            "text": "중구청, 서울시의회 앞 '코로나 백신 합동분향소' 강제철거",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261207085300004"
           }
         ]
       },
@@ -161,9 +161,14 @@
         "key": "mom",
         "label": "맘카페·육아",
         "emoji": "🌿",
-        "title": "저는 50대초반...두아이의 엄마구 결혼한지 18년됫어요. 태어나서 남자는 남편밖에 몰랐구요..근...",
-        "body": "네이트판에서 '저는 50대초반...두아이의 엄마구 결혼한지 18년됫어요. 태어나서 남자는 남편밖에 몰랐구요..근..' 글이 올라왔습니다.",
+        "title": "[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수",
+        "body": "연합뉴스 경제에서 '[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수' 글이 올라왔습니다. 네이트판에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
+          {
+            "text": "[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261207031700002"
+          },
           {
             "text": "저는 50대초반...두아이의 엄마구 결혼한지 18년됫어요. 태어나서 남자는 남편밖에 몰랐구요..근...",
             "source": "네이트판",
@@ -175,18 +180,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷",
-        "body": "매일경제 부동산에서 '강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "“청약통장·거주지역 관계 없어”…‘청라 아크원 푸르지오’ 오피스텔 7일 청약",
+        "body": "매일경제 부동산에서 '“청약통장·거주지역 관계 없어”…‘청라 아크원 푸르지오’ 오피스텔 7일 청약' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷",
+            "text": "“청약통장·거주지역 관계 없어”…‘청라 아크원 푸르지오’ 오피스텔 7일 청약",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227479"
+            "url": "https://www.mk.co.kr/news/realestate/12227547"
           },
           {
-            "text": "[12/7, 매경부동산 추천매물] 강남대로 더블역세권 메디컬빌딩 95억 등",
+            "text": "대통령은 집 팔고, 무주택자는 집 사고…서울 매수 ‘생애최초’ 비중 역대 최대",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12227369"
+            "url": "https://www.mk.co.kr/news/realestate/12227540"
           }
         ]
       }
@@ -195,32 +200,46 @@
     "past": []
   },
   "stats": {
-    "sources": 32,
+    "sources": 33,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 23.9
+    "elapsed_sec": 24.5
   },
   "ranks": [
     {
-      "k": "AI",
-      "r": 321,
+      "k": "야구",
+      "r": 320,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.111c684e12ba41f99a183ededf3cebc3_R.jpg",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ12u-zqtrdQ5vuEHxrbInG8TXs2BDpKUAX-juQdqGKRYuBTfNj_hPuyc3rLUY",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 278,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218177_222646_723.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "국민연금공단",
+      "k": "게임",
+      "r": 240,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRujo50VsyTSQiDyoELKI8k6Zff_IzYD_ceFetz8EAfTxXfvl1sjTjV_sKXEL0",
+      "src": "Google Trends"
+    },
+    {
+      "k": "정의선",
       "r": 200,
       "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw6me1q61McHkGwp21glun1vCDroyGvX2mYdI4Fev6YebOcdsIrvVY6OlfnRU",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtDu58VLH8nWftF7-3tHfoYp3qgIMR5aiCQbX1yOrh4_tuAl_DeBS-Ytmq5b4",
       "src": "Google Trends"
     },
     {
       "k": "서울",
-      "r": 177,
+      "r": 192,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.788daa3901184a22ab0da50061509a30_R.png",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261127.28fb3130c8984d2c91c2644578d6a04b_R.png",
       "src": "트렌드픽 수집"
     },
     {
@@ -238,39 +257,25 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "연구",
+      "k": "지원",
       "r": 163,
       "url": "",
-      "img": "https://cdn.aitimes.com/news/photo/202612/218165_222633_5544.png",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207033500530_01_i_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "반려견",
+      "k": "창업",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2023/03/20/53/PCM20230320000253990_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "이주은",
       "r": 160,
       "url": "",
-      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX3gfM3OuLKIBS5tIh1fj46TtzBpUezEGIW53yENr3_zvY9_vsf761RdJco7U",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeMNFa7MTnN-dHHeGoK354OiP-O2FYqMC4PQCdQL5pxufKDDRU1knXFg9jmpM",
       "src": "Google Trends"
-    },
-    {
-      "k": "영화",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUCQ-94KavvmJu2s1yDdIAY6Jx5myDp_P8oL53FOlUdtdza_4voXc3nPI3OdE",
-      "src": "Google Trends"
-    },
-    {
-      "k": "미국",
-      "r": 148,
-      "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/rcv.YNA.20261120.PRU20261120007301009_R.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "에너지",
-      "r": 148,
-      "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.ce65a56ce2fb442094c8c2da31479ba6_R.png",
-      "src": "트렌드픽 수집"
     }
   ]
 }
