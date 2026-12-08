@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-08T16:43:58+09:00",
+  "generated_at": "2026-12-08T22:07:20+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 49,
-    "label": "No.49 (12.08)",
+    "no": 50,
+    "label": "No.50 (12.08)",
     "date": "2026-12-08"
   },
   "schedule": {
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "주가",
-      "rise": 920,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 192,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "정년",
-      "rise": 520,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 3,
-      "keyword": "AI",
-      "rise": 292,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 4,
-      "keyword": "개인택시",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "판결",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "엔터프라이즈 IT",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "분석",
+      "keyword": "아직",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 3,
+      "keyword": "게임",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 4,
+      "keyword": "카카오",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 5,
+      "keyword": "경북창조경제혁신센터",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "KISA",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
+      "keyword": "비상",
+      "rise": 148,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 8,
-      "keyword": "다른",
+      "keyword": "최대",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "감소",
+      "keyword": "부담",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "미국",
+      "keyword": "AI비서",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.49",
+    "no": "No.50",
     "date": "2026-12-08",
     "label": "12.08",
-    "title": "국고채 금리 하락과 메타 AI 에이전트 출시 소식으로 본 오늘의 트렌드",
-    "lead": "오늘 트렌드픽은 국고채 금리 하락과 주주환원 기대감에 따른 경제 소식부터 메타의 AI 에이전트 출시와 방산 전시회 변화 등 IT·AI 부문의 주요 흐름을 살펴봅니다. 아울러 서울 매매가 통계 엇갈림과 커뮤니티의 다양한 이슈를 정리했습니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+    "lead": "2026-12-08 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘 경제·증시와 IT·AI 분야에서는 뚜렷한 움직임이 나타났습니다. 국고채 금리가 일제히 하락하고 원/달러 환율은 미국 FOMC 경계감 속에 상승한 가운데, 자본시장대전환위 활동 개시로 주주환원 기대감이 커지며 지주사가 강세를 보였습니다. 한편 IT·AI 부문에서는 메타가 유럽서 AI 에이전트 뮤즈를 출시하며 개인 AI 시장 경쟁에 불을 지폈고, 방산 전시회가 우주와 드론, AI를 전면에 내세우며 달라진 모습을 보였습니다.",
-      "경제·증시 분야에서는 국고채 3년물이 연 3.682%로 하락하고 원/달러 환율이 1,320.2원을 기록한 원인과 지주사 중심의 주주환원 기대감을 먼저 확인해야 합니다. IT·AI 분야에서는 메타의 AI 에이전트 뮤즈 출시와 미국 기업의 지능형 로봇 도입 전망, 그리고 KT와 엔비디아의 AI 기반 6G 공동 연구를 살펴볼 필요가 있습니다. 부동산·정책 분야에서는 서울 매매가 통계의 엇갈린 흐름과 서초 신축 아파트 분양가 역전 현상, 그리고 내년 3월부터 바뀌는 지적도·토지대장 통합 발급 제도를 점검해야 합니다. 사회·생활 분야에서는 국세청의 세무냥이 세무사 합격 취소 결정과 산화물계 고체전해질 사업화 협력 소식을 챙겨보는 것이 좋습니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 주가, 정년, AI, 개인택시, 판결, 엔터프라이즈 IT, 분석 등이 있습니다. 앱스토어 순위에서는 생산성 분야의 피클과 Claude by Anthropic, Google Gemini 등이 상위권을 형성하며 AI 서비스에 대한 높은 관심을 증명하고 있습니다. 또한 커뮤니티와 유튜브에서는 다양한 일상 공감 글과 함께 코드쿤스트의 음원, 영화 예고편 클립 분석 등이 인기를 끌고 있습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘초면인데 말씀 많이 들었습니다…업무공유 AI비서 동맹 생긴다’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘압구정 18억 뚝 남산타운 19억 신고가…94주 상승 멈춘 서울…’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘주가누르기 방지법 국회통과…지주사들, 일제히…’ 소식이 가장 눈에 띄고, ‘카드사마저 뚫렸다…금융권 전방위 해킹에…’도 함께 올라왔습니다. IT·AI는 ‘초면인데 말씀 많이 들었습니다…업무공유 AI비…’ 보도와 ‘AI비서 닷츠로 일할땐 음성으로…고민만…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘압구정 18억 뚝 남산타운 19억 신고가…94…’ 소식이 중심이고, ‘미래 디벨로퍼 키워 좋은도시 만들죠’도 같이 볼 만합니다. 사회·생활에서는 ‘[현장리뷰]박지훈→박정웅→문유현 펄펄 안양 정…’를 비롯해 ‘명품 필요無 김종국, 스님에 출가 제안…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘아직’, ‘게임’, ‘카카오’, ‘경북창조경제혁신센터’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Deep White’ — 조회 32,943회로 가장 앞섰습니다. ‘와.. 이건 진짜 소름 돋았습니다... ≪…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "국고채 금리가 일제히 하락하고 3년물은 연 3.682%를 기록했으며 원/달러 환율은 1,320.2원으로 올랐다.",
-        "url": "https://www.yna.co.kr/view/AKR20261208153100008",
-        "source": "연합뉴스 경제"
+        "text": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+        "url": "https://www.mk.co.kr/news/stock/12229304",
+        "source": "매일경제"
       },
       {
         "label": "IT·AI",
-        "text": "메타가 유럽 시장에서 AI 에이전트 뮤즈를 출시하며 개인 AI 시장 경쟁이 본격화되고 있다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218231",
-        "source": "AI타임스"
+        "text": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
+        "url": "https://www.mk.co.kr/news/it/12229305",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "서초 신축 아파트 분양가가 마포보다 싸게 나오는 등 분양가상한제를 둘러싼 시장 변화가 이어지고 있다.",
-        "url": "https://www.mk.co.kr/news/realestate/12228982",
+        "text": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+        "url": "https://www.mk.co.kr/news/realestate/12229228",
         "source": "매일경제 부동산"
       }
     ],
@@ -125,129 +125,147 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "국고채 금리 일제히 하락…3년물 연 3.682%",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261208153100008"
+        "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12229304"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218231"
+        "title": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12229305"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“우리도 호텔처럼” vs “관리비 너무 부담”…팽팽히 맞서던 입주민들, 규제에 ‘술렁’",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12228982"
+        "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12229228"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12228987"
+        "title": "[현장리뷰]'박지훈→박정웅→문유현 펄펄' 안양 정관장 가드진 폭발, 현대모비스 86-70 잡고 '2연승→공동 1위 등극'",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/basketball/2026/12/08/GY3DQZRYMY4GGYJVGNQWMYRWMQ/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "\"한국에서 완전히 다른 투수 됐어\"...'92억 잭팟' NC 역수출 신화의 진심, 직장폐쇄에도 ML 데뷔 간절했다",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/world-baseball/2026/12/08/MM3TOYTEGJRGIMJVMNSDIZRXGA/"
+        "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261208185400002"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "국고채 금리 일제히 하락…3년물 연 3.682%",
-        "body": "국고채 금리가 일제히 하락세를 보이며 3년물은 연 3.682%를 기록했습니다. 원/달러 환율은 미국 FOMC 경계감 속에 5.8원 오른 1,320.2원으로 마감했습니다. 또한 자본시장대전환위 활동 개시로 주주환원 기대감이 커지면서 지주사가 강세를 보였습니다.",
+        "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+        "body": "경제·증시에서는 ‘주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘카드사마저 뚫렸다…금융권 전방위 해킹에 비상’, ‘대동, 비상 경영 돌입…임원 보수 최대 50% 삭감·희망퇴직 시행’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "국고채 금리 하락 폭과 3년물 금리 수준 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208153100008"
+            "text": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12229304"
           },
           {
-            "text": "원/달러 환율 변동과 미국 FOMC 영향 점검",
+            "text": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208144400002"
+            "url": "https://www.yna.co.kr/view/AKR20261208185400002"
           },
           {
-            "text": "지주사 강세로 이어진 자본시장대전환위 활동 파악",
+            "text": "대동, 비상 경영 돌입…임원 보수 최대 50% 삭감·희망퇴직 시행",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208058151008"
+            "url": "https://www.yna.co.kr/view/AKR20261208185800030"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화",
-        "body": "메타가 유럽에서 AI 에이전트 뮤즈를 출시하며 개인 AI 시장 경쟁에 본격적으로 뛰어들었습니다. 방산 전시회에서는 우주, 드론, AI가 전면에 배치되며 기존과 달라진 모습을 보였습니다. 아울러 KT와 엔비디아가 AI 기반 6G 공동 연구에 나서며 피지컬 AI 네트워크 선점에 착수했습니다.",
+        "title": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
+        "body": "IT·AI에서는 ‘초면인데 말씀 많이 들었습니다…업무공유 AI비서 동맹 생긴다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘AI비서 닷츠로 일할땐 음성으로…고민만 말해도 답변품질 달라’, ‘한은총재 반도체 호황에도 K자형 경제 뚜렷…긴축 유지’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "메타의 유럽 AI 에이전트 뮤즈 출시 내용 확인",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218231"
+            "text": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12229305"
           },
           {
-            "text": "우주·드론·AI 중심으로 변화한 방산 전시회 트렌드 파악",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/industry-company/2026/12/08/RRSMQQONEZDSZPQTWALGW5WN7I/"
+            "text": "AI비서 닷츠로 일할땐 음성으로…\"고민만 말해도 답변품질 달라\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261208186900017"
           },
           {
-            "text": "KT와 엔비디아의 AI 기반 6G 공동 연구 협력 점검",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218230"
+            "text": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261208186300002"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "“우리도 호텔처럼” vs “관리비 너무 부담”…팽팽히 맞서던 입주민들, 규제에 ‘술렁’",
-        "body": "아파트 관리 방식을 두고 입주민들의 의견이 엇갈리는 가운데 규제 소식에 시장이 술렁이고 있습니다. 서울 매매가 통계가 서로 엇갈린 양상을 보이는 한편, 분양가상한제로 인해 서초 신축 아파트가 마포보다 싸게 나오는 현상도 나타났습니다. 내년 3월부터는 지적도와 토지대장이 한 장으로 통합 발급됩니다.",
+        "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+        "body": "부동산·정책에서는 ‘압구정 18억 뚝 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘미래 디벨로퍼 키워 좋은도시 만들죠’, ‘사람을 먼저 생각하는 디벨로퍼 육성 문주장학재단 제1회 미래디벨로퍼상…’도 함께 올라왔습니다. 매일경제 부동산 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "아파트 관리 방식 관련 규제와 입주민 반응 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12228982"
+            "text": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12229228"
           },
           {
-            "text": "서울 아파트 매매가 통계의 엇갈린 원인 분석",
+            "text": "\"미래 디벨로퍼 키워 좋은도시 만들죠\"",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12228884"
+            "url": "https://www.mk.co.kr/news/realestate/12229218"
           },
           {
-            "text": "내년 3월부터 변경되는 지적도·토지대장 통합 발급 제도 확인",
+            "text": "“사람을 먼저 생각하는 디벨로퍼 육성” 문주장학재단 제1회 미래디벨로퍼상 시상식",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12228615"
+            "url": "https://www.mk.co.kr/news/realestate/12229193"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
-        "body": "국세청이 세무사 시험에 합격했던 세무냥이에 대해 합격 취소를 결정했으며 추가 합격자는 없다고 밝혔습니다. 조광페인트와 ASET은 산화물계 고체전해질 사업화를 위해 맞손을 잡았습니다. 유한재단은 북한이탈주민 가정에 장학금 5억원을 지원하며 나눔을 실천했습니다.",
+        "title": "[현장리뷰]'박지훈→박정웅→문유현 펄펄' 안양 정관장 가드진 폭발, 현대모비스 86-70 잡고 '2연승→공동 1위 등극'",
+        "body": "사회·생활에서는 ‘[현장리뷰]박지훈→박정웅→문유현 펄펄 안양 정관장 가드진 폭발, 현대모비스 86-70 잡고…’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘명품 필요無 김종국, 스님에 출가 제안 받았다..아직 신혼인데 당황 (…’, ‘10년 기다린 시그널에 진심..김혜수, 본방사수 인증 열혈 홍보’도 함께 올라왔습니다. 조선일보 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "국세청의 세무냥이 세무사 합격 취소 결정 내용 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12228987"
+            "text": "[현장리뷰]'박지훈→박정웅→문유현 펄펄' 안양 정관장 가드진 폭발, 현대모비스 86-70 잡…",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/basketball/2026/12/08/GY3DQZRYMY4GGYJVGNQWMYRWMQ/"
           },
           {
-            "text": "조광페인트와 ASET의 고체전해질 사업화 협력 파악",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12228984"
+            "text": "“명품 필요無” 김종국, 스님에 ‘출가’ 제안 받았다..“아직 신혼인데” 당황 (‘옥문아’)",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GQ4DAYZYGE4DMYRTMJSWKNDDGU/"
           },
           {
-            "text": "유한재단의 북한이탈주민 가정 장학금 지원 소식 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208147400017"
+            "text": "10년 기다린 '시그널'에 진심..김혜수, 본방사수 인증 '열혈 홍보'",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GU2DENLCHBRTQOJWMI3TSNRWGA/"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "title": "(19금내용있음) 반응 핫한 한준호 육아출산책.txt",
+        "body": "더쿠에서 ‘(19금내용있음) 반응 핫한 한준호 육아출산책.txt’ 글이 올라왔습니다. 보배드림에서도 비슷한 주제의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "(19금내용있음) 반응 핫한 한준호 육아출산책.txt",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4431718211"
+          },
+          {
+            "text": "한준호 자녀교육 육아 책도 냈다던데",
+            "source": "보배드림",
+            "url": "https://www.bobaedream.co.kr/view?code=best&No=1053497&vdate="
           }
         ]
       }
@@ -256,46 +274,46 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 10,
       "items": [
         {
-          "title": "메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218231",
+          "title": "초면인데 “말씀 많이 들었습니다”…업무공유 ‘AI비서 동맹’ 생긴다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/it/12229305",
           "kind": "news",
-          "time": "2분 전",
+          "time": "28분 전",
           "hot": 80
         },
         {
-          "title": "자주포 어디 갔어? 달라진 방산 전시회... 우주·드론·AI 전면에",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/industry-company/2026/12/08/RRSMQQONEZDSZPQTWALGW5WN7I/",
+          "title": "AI비서 닷츠로 일할땐 음성으로…\"고민만 말해도 답변품질 달라\"",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261208186900017",
           "kind": "news",
-          "time": "1분 전",
+          "time": "1시간 전",
           "hot": 79
         },
         {
-          "title": "상의·대구시, AI·반도체 인재 양성 협력…SK도 산학 프로젝트(종합2보)",
+          "title": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
           "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261208117251003",
+          "url": "https://www.yna.co.kr/view/AKR20261208186300002",
           "kind": "news",
-          "time": "13분 전",
+          "time": "1시간 전",
           "hot": 78
         },
         {
-          "title": "미국 기업 74% \"5년 내 지능형 로봇 도입\"…현재 도입은 4% 그쳐",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218224",
+          "title": "신현송 ‘AI 거품론’에 “실체 있는 발전…2008년 금융위기 때와는 다르다”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/08/4JXR6EGQJRBBXGQNBE6MDB3RLI/",
           "kind": "news",
-          "time": "14분 전",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+          "title": "대학 안가고 기술 배웠더니…“25세에 시급 5만원, 월급 900만원” AI시대 진짜 승자됐다",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261208000458",
           "kind": "news",
-          "time": "15분 전",
+          "time": "4시간 전",
           "hot": 76
         }
       ]
@@ -305,65 +323,73 @@
       "count": 8,
       "items": [
         {
-          "title": "“우리도 호텔처럼” vs “관리비 너무 부담”…팽팽히 맞서던 입주민들, 규제에 ‘술렁’",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12228982",
+          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12229228",
           "kind": "news",
-          "time": "4분 전",
+          "time": "2시간 전",
           "hot": 72
         },
         {
-          "title": "강원소방·전기안전공사, 단독주택 합동점검…신청하면 방문",
-          "source": "연합뉴스 사회",
-          "url": "https://www.yna.co.kr/view/AKR20261208148700062",
+          "title": "\"미래 디벨로퍼 키워 좋은도시 만들죠\"",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12229218",
           "kind": "news",
-          "time": "12분 전",
+          "time": "3시간 전",
           "hot": 71
         },
         {
-          "title": "실직·질병으로 임대료 밀린 가구 돕는다…LH·3개 은행, 4.5억 원 전달",
+          "title": "“사람을 먼저 생각하는 디벨로퍼 육성” 문주장학재단 제1회 미래디벨로퍼상 시상식",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12228902",
+          "url": "https://www.mk.co.kr/news/realestate/12229193",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "3시간 전",
           "hot": 70
         },
         {
-          "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12228884",
+          "title": "서울 주요지역 약세·금리 상승에 아파트 분양전망 하락",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261208174000003",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "3시간 전",
           "hot": 69
         },
         {
-          "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
+          "title": "'재초환 폐지' 청원 5만명 동의",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12228799",
+          "url": "https://www.mk.co.kr/news/realestate/12229116",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "4시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        {
+          "title": "(19금내용있음) 반응 핫한 한준호 육아출산책.txt",
+          "source": "더쿠",
+          "url": "https://theqoo.net/hot/4431718211",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        },
+        {
+          "title": "한준호 자녀교육 육아 책도 냈다던데",
+          "source": "보배드림",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1053497&vdate=",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        }
+      ]
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 1,
-      "items": [
-        {
-          "title": "철원군, 라이브커머스로 '오대쌀 뽕잎식혜세트' 특가 판매",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261208152600062",
-          "kind": "news",
-          "time": "3분 전",
-          "hot": 62
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "webtoon": {
       "label": "웹툰·엔터",
