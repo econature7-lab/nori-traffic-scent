@@ -1,62 +1,62 @@
 {
   "date": "2026-12-09",
   "issue": {
-    "no": 52,
-    "label": "No.52 (12.09)",
+    "no": 53,
+    "label": "No.53 (12.09)",
     "date": "2026-12-09"
   },
-  "generated_at": "2026-12-09T10:08:37+09:00",
+  "generated_at": "2026-12-09T15:47:05+09:00",
   "brief": {
-    "no": "No.52",
+    "no": "No.53",
     "date": "2026-12-09",
     "label": "12.09",
     "weekday": "수",
-    "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여 · '혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개 · 구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신",
-    "lead": "IT·AI에서는 ''혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '구로구 구로두산 84.9㎡ 9억 700만원 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "title": "iM뱅크, 200억원 주주배정 유상증자 결정 · 엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 · [충북소식] LH, 제천서부 공공임대주택 42가구 모집",
+    "lead": "IT·AI에서는 '엔비디아 칩 밀수 추가 기소...메가스피드 중국…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '[충북소식] LH, 제천서부 공공임대주택 4…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
+        "title": "iM뱅크, 200억원 주주배정 유상증자 결정",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261209052800057",
-        "img": "https://img.yna.co.kr/photo/cms/2024/11/12/41/PCM20241112000041990_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261209135800008",
+        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261209051100063",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209051100063_01_i_P2.jpg"
+        "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+        "img": "https://cdn.aitimes.com/news/photo/202612/218245_222749_4837.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12229585",
-        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
+        "title": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261209128000064",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209128000064_01_i_P2.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
+        "title": "韓 차세대 원전도 특허분쟁 우려…독자 설계코드 확보 나선다",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12229647",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.6d056ce1604540b9850aed61fc88ffa7_R.png"
+        "url": "https://www.mk.co.kr/news/it/12229961",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.e99ade4e163e44e58fa49c696d583517_R.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[經濟小史] 암호 전쟁",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261208110400546",
-        "img": "https://img.yna.co.kr/photo/etc/epa/2012/01/11/PEP20120111001901034_P2.jpg"
+        "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12229953",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.39dbb5df46534b5f8e6666500f4b19d5_R.jpg"
       }
     ],
     "metrics": {
-      "topics": 7,
+      "topics": 6,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
-        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 울주군, 수출우수기업 5곳 선정…해외시장 개척 기여 이어서 '[經濟小史] 암호 전쟁', 'KDI·브루킹스 \"세계경제 분절 위험 커져…다자기구 개혁 필요\"'도 함께 다뤄졌습니다.",
+        "title": "iM뱅크, 200억원 주주배정 유상증자 결정",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. iM뱅크, 200억원 주주배정 유상증자 결정 이어서 '한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”', '김기문 “기업인 옥죄는 과도한 경제형벌 개선 서둘러야”'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
+            "text": "iM뱅크, 200억원 주주배정 유상증자 결정",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209052800057"
+            "url": "https://www.yna.co.kr/view/AKR20261209135800008"
           },
           {
-            "text": "[經濟小史] 암호 전쟁",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208110400546"
+            "text": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12229953"
           },
           {
-            "text": "KDI·브루킹스 \"세계경제 분절 위험 커져…다자기구 개혁 필요\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209045700002"
+            "text": "김기문 “기업인 옥죄는 과도한 경제형벌 개선 서둘러야”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12229952"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
-        "body": "연합뉴스 산업·연합뉴스 경제·매일경제 등이 전한 IT·AI 흐름입니다. '혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발 이어서 '씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"', '오픈AI 한국 대표에 정기현 전 LG전자 부사장...기업 사업 대표는 따'도 함께 다뤄졌습니다.",
+        "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+        "body": "AI타임스·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹 이어서 '미 국가안보국 \"외국 정보기관, 미국 주요 AI 기업 노려\"', '남원시 '피지컬AI 통합물류 국가실증센터' 구축 추진'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
+            "text": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218245"
+          },
+          {
+            "text": "미 국가안보국 \"외국 정보기관, 미국 주요 AI 기업 노려\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218261"
+          },
+          {
+            "text": "남원시 '피지컬AI 통합물류 국가실증센터' 구축 추진",
             "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261209051100063"
-          },
-          {
-            "text": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209052500002"
-          },
-          {
-            "text": "오픈AI 한국 대표에 정기현 전 LG전자 부사장...기업 사업 대표는 따로 둔다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12229609"
+            "url": "https://www.yna.co.kr/view/AKR20261209134700055"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
-        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산] 이어서 '구로구 구로두산 전용 51.84㎡ 8억 3천만원 거래… 최근 3년 신고가', '강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 '도 함께 다뤄졌습니다.",
+        "title": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
+        "body": "연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. [충북소식] LH, 제천서부 공공임대주택 42가구 모집 이어서 '[단독] 오세훈표 장기전세, 10년 만기도 나온다', '“서울엔 5억 아래 전세 없는 건가요?”…전체 신규 전세도 33% 감소'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229585"
+            "text": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261209128000064"
           },
           {
-            "text": "구로구 구로두산 전용 51.84㎡ 8억 3천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "text": "[단독] 오세훈표 장기전세, 10년 만기도 나온다",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229584"
+            "url": "https://www.mk.co.kr/news/realestate/12229933"
           },
           {
-            "text": "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "text": "“서울엔 5억 아래 전세 없는 건가요?”…전체 신규 전세도 33% 감소",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229587"
+            "url": "https://www.mk.co.kr/news/economy/12229929"
           }
         ]
       },
@@ -137,37 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
-        "body": "매일경제·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. [MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성 이어서 '트럼프 “미국에 지어라” 압박 속 … 이재용·최태원, 결국 광주로 간다', '농심, UAE 두바이·아부다비 4곳서 '신라면 분식' 운영'도 함께 다뤄졌습니다.",
+        "title": "韓 차세대 원전도 특허분쟁 우려…독자 설계코드 확보 나선다",
+        "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. 韓 차세대 원전도 특허분쟁 우려…독자 설계코드 확보 나선다 이어서 '“발걸음 보니 눈물 난다”…‘야윈 얼굴에 떨리는 손’ 신구, 건강 우려 ', '[초·저/책 속 한 장면]보석 케이크'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
+            "text": "韓 차세대 원전도 특허분쟁 우려…독자 설계코드 확보 나선다",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12229647"
+            "url": "https://www.mk.co.kr/news/it/12229961"
           },
           {
-            "text": "트럼프 “미국에 지어라” 압박 속 … 이재용·최태원, 결국 광주로 간다",
+            "text": "“발걸음 보니 눈물 난다”…‘야윈 얼굴에 떨리는 손’ 신구, 건강 우려 확산",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12229646"
+            "url": "https://www.mk.co.kr/news/culture/12229959"
           },
           {
-            "text": "농심, UAE 두바이·아부다비 4곳서 '신라면 분식' 운영",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261209047100030"
-          }
-        ]
-      },
-      {
-        "key": "mom",
-        "label": "맘카페·육아",
-        "emoji": "🌿",
-        "title": "강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]",
-        "body": "매일경제 부동산에서 '강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229582"
+            "text": "[초·저/책 속 한 장면]보석 케이크",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/kid/kid_cartoon-quiz/kid_puzzle-game/2026/12/09/D6VEXZA7TVFZ5FZSV2FMDVQBLA/"
           }
         ]
       },
@@ -175,18 +161,37 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]",
-        "body": "매일경제 부동산에서 '구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
+        "body": "매일경제 부동산에서 '서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "text": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229586"
+            "url": "https://www.mk.co.kr/news/realestate/12229815"
           },
           {
-            "text": "구로구 개봉동 삼환아파트 59.4㎡ 8억 3800만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "text": "지난달 전국 아파트 분양가 ㎡당 877만원…두달만에 최고치 경신",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229583"
+            "url": "https://www.mk.co.kr/news/realestate/12229813"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+        "body": "AI타임스에서 '미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218249"
+          },
+          {
+            "text": "서부발전, AI 경영시스템 국제표준 인증 획득",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261209131800063"
           }
         ]
       }
@@ -199,50 +204,36 @@
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 26.8
+    "elapsed_sec": 23.1
   },
   "ranks": [
     {
-      "k": "MAI부동산",
-      "r": 235,
+      "k": "상속",
+      "r": 520,
       "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC6JLQJ2iWEdJR_3cXKACp-upqqgLgK6ihCwUUsn0UAT3ncmhjTap80e8rqUw",
+      "src": "Google Trends"
     },
     {
       "k": "AI",
       "r": 220,
       "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209051100063_01_i_P2.jpg",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218261_222778_2927.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "최근",
-      "r": 220,
+      "k": "김광규",
+      "r": 200,
       "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHhctPGjleeI9HXwNclh0tmhEkwUU_eu4EMQeCv2ToUnu83awwpvDnZvwOhB4",
+      "src": "Google Trends"
     },
     {
-      "k": "3년",
-      "r": 220,
+      "k": "삼성sds",
+      "r": 200,
       "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "거래",
-      "r": 192,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "구로구",
-      "r": 177,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbi2GSdyrF_xol_OLRgd9Wrj0TQQ_UG4j-aELPaM6VXO3mDEVcednVJ7bLXjs",
+      "src": "Google Trends"
     },
     {
       "k": "뉴스 모음",
@@ -266,10 +257,24 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "MK시그널",
+      "k": "코스닥",
       "r": 163,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.2af904af4cdb470f8ec3a9de07692cd6_R.png",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/Tu6vheGR9e4/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "SLL",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/VKgM3TR0bds/hqdefault.jpg",
       "src": "트렌드픽 수집"
     }
   ]
