@@ -34,7 +34,9 @@
       height: 140,
       notice: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
     },
-    preview: false                // true 면 광고 ID 없이도 자리 미리보기
+    preview: false,               // true 면 광고 ID 없이도 자리 미리보기
+    // 쿠팡 배너를 못 불러왔을 때(광고차단·차단 응답) 빈 자리 대신 보여줄 안내
+    fallback: { label: '무료 웹앱 4종 보기', href: 'https://econature7-lab.github.io/nori-apps/' }
   };
 
   /* ------------------------------------------------------------------
@@ -412,6 +414,28 @@
   function anyCoupangReady() { return coupangReady('top') || coupangReady('bottom'); }
   function anyAdReady() { return adsenseReady('top') || adsenseReady('side') || kakaoReady() || anyCoupangReady(); }
 
+  /* g.js 는 광고차단·에러 페이지 응답에서도 onload 가 뜹니다.
+     "로드됨"이 아니라 "PartnersCoupang.G 가 실제로 생겼는지"로 성공을 판정합니다. */
+  function loadCoupangScript() {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.id = 'cpLtScript';
+      s.async = true;
+      s.src = 'https://ads-partners.coupang.com/g.js';
+      s.onload = function () {
+        if (window.PartnersCoupang && window.PartnersCoupang.G) resolve();
+        else reject(new Error('PartnersCoupang missing'));
+      };
+      s.onerror = function () { reject(new Error('coupang g.js error')); };
+      document.head.appendChild(s);
+    });
+  }
+  function loadCoupangOnce() {
+    return loadCoupangScript().catch(function () {
+      return new Promise(function (r) { setTimeout(r, 900); }).then(loadCoupangScript);
+    });
+  }
+
   function loadAdScripts() {
     if (adScriptLoaded) return;
     adScriptLoaded = true;
@@ -429,19 +453,46 @@
       k.src = 'https://t1.daumcdn.net/kas/static/ba.min.js';
       document.head.appendChild(k);
     }
-    if (anyCoupangReady() && !document.getElementById('cpLtScript')) {
-      var cp = document.createElement('script');
-      cp.id = 'cpLtScript';
-      cp.async = true;
-      cp.src = 'https://ads-partners.coupang.com/g.js';
-      cp.onload = mountCoupangAds;
-      document.head.appendChild(cp);
+    if (anyCoupangReady()) {
+      if (window.PartnersCoupang && window.PartnersCoupang.G) mountCoupangAds();
+      else loadCoupangOnce().then(mountCoupangAds, coupangFallbackAds);
     }
   }
 
   // 쿠팡 파트너스 다이나믹 배너를 슬롯에 붙입니다. (같은 슬롯에 두 번 붙지 않도록 표시)
+  // 쿠팡 위젯은 iframe 이 자기 크기를 알려오면 ins 를 inline 으로 켭니다.
+  // 8초 안에 그 신호가 없으면(차단·미게재) 빈 자리를 남기지 않고 안내 카드로 바꿉니다.
+  function watchCoupang(el, host) {
+    var t0 = Date.now();
+    function tick() {
+      var ins = host.querySelector('ins');
+      var ifr = host.querySelector('iframe');
+      var sized = !!(ifr && (parseInt(ifr.getAttribute('width'), 10) > 0 || ifr.clientWidth > 0));
+      var shown = !!(ins && ins.style && ins.style.display && ins.style.display !== 'none');
+      if (sized || shown) { el.setAttribute('data-state', 'live'); return; }
+      if (Date.now() - t0 > 8000) { coupangFallback(el); return; }
+      setTimeout(tick, 250);
+    }
+    tick();
+  }
+
+  function coupangFallback(el) {
+    var fb = TRENDPICK_ADS.fallback || {};
+    el.innerHTML = '<div class="cp-fallback"><span>🍀 이 앱 말고 다른 무료 앱도 있어요</span>' +
+      (fb.href && fb.label ? ' <a class="cp-fallback-link" href="' + esc(fb.href) + '">' + esc(fb.label) + ' →</a>' : '') +
+      '</div>';
+    el.setAttribute('data-state', 'fallback');
+    el.classList.add('on');
+  }
+  function coupangFallbackAds() {
+    $$('.ad-slot').forEach(function (el) {
+      if (coupangReady(el.getAttribute('data-ad'))) coupangFallback(el);
+    });
+  }
+
   function mountCoupangAds() {
-    if (!window.PartnersCoupang) return;
+    // 스크립트가 아직 도착하지 않았을 땐 아무것도 하지 않습니다(로드가 끝나면 다시 불립니다).
+    if (!window.PartnersCoupang || !window.PartnersCoupang.G) return;
     var cp = TRENDPICK_ADS.coupang || {};
     $$('.ad-slot').forEach(function (el) {
       var key = el.getAttribute('data-ad');
@@ -449,19 +500,30 @@
       var host = el.querySelector('.cp-host');
       if (!host || host.getAttribute('data-mounted') === '1') return;
       host.setAttribute('data-mounted', '1');
-      var wide = Math.max(280, Math.min(cp.width || 680, el.clientWidth || cp.width || 680));
+      el.setAttribute('data-state', 'loading');
+      var base = parseInt(cp.width, 10) || 680;
+      var wide = Math.max(280, Math.min(base, el.clientWidth || base));
       try {
         new window.PartnersCoupang.G({
           id: cp.id,
           template: cp.template || 'carousel',
           trackingCode: cp.trackingCode || 'AF2392399',
           width: String(wide),
-          height: String(cp.height || 140),
-          container: host
+          height: String(parseInt(cp.height, 10) || 140),
+          container: host,
+          onLoaded: function (hasAd) {
+            if (hasAd === false) {
+              console.info('[ads] 쿠팡 재고 없음(hasAd=false)');
+              coupangFallback(el);
+            }
+          }
         });
       } catch (err) {
-        el.classList.remove('on');
+        console.warn('[ads] 쿠팡 배너 생성 실패', err);
+        coupangFallback(el);
+        return;
       }
+      watchCoupang(el, host);
     });
   }
 
