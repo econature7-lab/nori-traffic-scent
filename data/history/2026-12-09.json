@@ -1,62 +1,62 @@
 {
   "date": "2026-12-09",
   "issue": {
-    "no": 51,
-    "label": "No.51 (12.09)",
+    "no": 52,
+    "label": "No.52 (12.09)",
     "date": "2026-12-09"
   },
-  "generated_at": "2026-12-09T06:56:24+09:00",
+  "generated_at": "2026-12-09T10:08:37+09:00",
   "brief": {
-    "no": "No.51",
+    "no": "No.52",
     "date": "2026-12-09",
     "label": "12.09",
     "weekday": "수",
-    "title": "인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소 · 앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 · 압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘",
-    "lead": "IT·AI에서는 '앤트로픽, AI 활용 암호 해독 연구 금지…보안…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '압구정 18억 ‘뚝’ 남산타운 19억 신고가…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여 · '혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개 · 구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신",
+    "lead": "IT·AI에서는 ''혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '구로구 구로두산 84.9㎡ 9억 700만원 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소",
+        "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261208175100002",
-        "img": "https://img.yna.co.kr/photo/cms/2023/08/18/22/PCM20230818000022990_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261209052800057",
+        "img": "https://img.yna.co.kr/photo/cms/2024/11/12/41/PCM20241112000041990_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12229471",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.03b9c3fee6d74a2589958ecdbaee0761_R.png"
+        "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261209051100063",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209051100063_01_i_P2.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+        "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
         "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12229228",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261112.2ae93b2b58aa4386bbd6eca233d5a0ca_R.jpg"
+        "url": "https://www.mk.co.kr/news/realestate/12229585",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "팔순 잔치에 조폭 1000명 몰렸던 조창조 사망…경찰, 빈소 경비 강화",
+        "title": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12229493",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.091b7731b9fc44b3a3b13fcede203e99_R.png"
+        "url": "https://www.mk.co.kr/news/stock/12229647",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.6d056ce1604540b9850aed61fc88ffa7_R.png"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12228974",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.d25d6eda39cd428095fe31abe06ebe43_R.png"
+        "title": "[經濟小史] 암호 전쟁",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261208110400546",
+        "img": "https://img.yna.co.kr/photo/etc/epa/2012/01/11/PEP20120111001901034_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 6,
+      "topics": 7,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소",
-        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소 이어서 '“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피', '그 귀한 고정금리인데 인기 최악…보금자리론 외면받는 진짜 이유'도 함께 다뤄졌습니다.",
+        "title": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 울주군, 수출우수기업 5곳 선정…해외시장 개척 기여 이어서 '[經濟小史] 암호 전쟁', 'KDI·브루킹스 \"세계경제 분절 위험 커져…다자기구 개혁 필요\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "인터넷은행 1인당 생산성, 5대 은행의 1.5배…격차는 축소",
+            "text": "울주군, 수출우수기업 5곳 선정…해외시장 개척 기여",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261208175100002"
+            "url": "https://www.yna.co.kr/view/AKR20261209052800057"
           },
           {
-            "text": "“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12228974"
+            "text": "[經濟小史] 암호 전쟁",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261208110400546"
           },
           {
-            "text": "그 귀한 고정금리인데 인기 최악…보금자리론 외면받는 진짜 이유",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12229440"
+            "text": "KDI·브루킹스 \"세계경제 분절 위험 커져…다자기구 개혁 필요\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261209045700002"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
-        "body": "매일경제·연합뉴스 산업·AI타임스 등이 전한 IT·AI 흐름입니다. 앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어 이어서 'NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험하다', '메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반'도 함께 다뤄졌습니다.",
+        "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
+        "body": "연합뉴스 산업·연합뉴스 경제·매일경제 등이 전한 IT·AI 흐름입니다. '혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발 이어서 '씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"', '오픈AI 한국 대표에 정기현 전 LG전자 부사장...기업 사업 대표는 따'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "앤트로픽, AI 활용 암호 해독 연구 금지…보안 전문가도 예외 없어",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12229471"
-          },
-          {
-            "text": "NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험하다",
+            "text": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
             "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261208155600017"
+            "url": "https://www.yna.co.kr/view/AKR20261209051100063"
           },
           {
-            "text": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218236"
+            "text": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261209052500002"
+          },
+          {
+            "text": "오픈AI 한국 대표에 정기현 전 LG전자 부사장...기업 사업 대표는 따로 둔다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12229609"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
-        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑] 이어서 '\"미래 디벨로퍼 키워 좋은도시 만들죠\"', '“사람을 먼저 생각하는 디벨로퍼 육성” 문주장학재단 제1회 미래디벨로퍼상'도 함께 다뤄졌습니다.",
+        "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산] 이어서 '구로구 구로두산 전용 51.84㎡ 8억 3천만원 거래… 최근 3년 신고가', '강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 '도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+            "text": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229228"
+            "url": "https://www.mk.co.kr/news/realestate/12229585"
           },
           {
-            "text": "\"미래 디벨로퍼 키워 좋은도시 만들죠\"",
+            "text": "구로구 구로두산 전용 51.84㎡ 8억 3천만원 거래… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229218"
+            "url": "https://www.mk.co.kr/news/realestate/12229584"
           },
           {
-            "text": "“사람을 먼저 생각하는 디벨로퍼 육성” 문주장학재단 제1회 미래디벨로퍼상 시상식",
+            "text": "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229193"
+            "url": "https://www.mk.co.kr/news/realestate/12229587"
           }
         ]
       },
@@ -137,23 +137,37 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "팔순 잔치에 조폭 1000명 몰렸던 조창조 사망…경찰, 빈소 경비 강화",
-        "body": "매일경제·연합뉴스 사회 등이 전한 사회·생활 흐름입니다. 팔순 잔치에 조폭 1000명 몰렸던 조창조 사망…경찰, 빈소 경비 강화 이어서 '부산·울산·경남 흐리고 가끔 비…낮 최고 8∼12도', '제주, 대체로 흐리고 가끔 비…지역별 낮 최고 15∼18도'도 함께 다뤄졌습니다.",
+        "title": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
+        "body": "매일경제·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. [MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성 이어서 '트럼프 “미국에 지어라” 압박 속 … 이재용·최태원, 결국 광주로 간다', '농심, UAE 두바이·아부다비 4곳서 '신라면 분식' 운영'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "팔순 잔치에 조폭 1000명 몰렸던 조창조 사망…경찰, 빈소 경비 강화",
+            "text": "[MK시그널] 그린 카운티 뱅코프 매도신호 포착, 수익률 41.4% 달성",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12229493"
+            "url": "https://www.mk.co.kr/news/stock/12229647"
           },
           {
-            "text": "부산·울산·경남 흐리고 가끔 비…낮 최고 8∼12도",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261209010400051"
+            "text": "트럼프 “미국에 지어라” 압박 속 … 이재용·최태원, 결국 광주로 간다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12229646"
           },
           {
-            "text": "제주, 대체로 흐리고 가끔 비…지역별 낮 최고 15∼18도",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261209011100056"
+            "text": "농심, UAE 두바이·아부다비 4곳서 '신라면 분식' 운영",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261209047100030"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12229582"
           }
         ]
       },
@@ -161,37 +175,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "금리 인상 부담 커지자 … 아파트 분양 전망 악화",
-        "body": "매일경제 부동산에서 '금리 인상 부담 커지자 … 아파트 분양 전망 악화' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "금리 인상 부담 커지자 … 아파트 분양 전망 악화",
+            "text": "구로구 한신 44.78㎡ 6억 1400만원 거래… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229114"
+            "url": "https://www.mk.co.kr/news/realestate/12229586"
           },
           {
-            "text": "뜨겁던 강남아파트 경매 … 몸값 낮춰도 싸늘",
+            "text": "구로구 개봉동 삼환아파트 59.4㎡ 8억 3800만원 거래… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229113"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "emoji": "🤖",
-        "title": "동남아 데이터센터 30% ‘중국흔적’…美월가에서 돈까지 대줬다",
-        "body": "매일경제에서 '동남아 데이터센터 30% ‘중국흔적’…美월가에서 돈까지 대줬다' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "동남아 데이터센터 30% ‘중국흔적’…美월가에서 돈까지 대줬다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12229435"
-          },
-          {
-            "text": "'AI비서 무대'라던 여행 예약, 현실은 '차단'…여행사 대응 착수",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261208100400030"
+            "url": "https://www.mk.co.kr/news/realestate/12229583"
           }
         ]
       }
@@ -204,28 +199,49 @@
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 36.3
+    "elapsed_sec": 26.8
   },
   "ranks": [
     {
-      "k": "한준호",
-      "r": 320,
+      "k": "MAI부동산",
+      "r": 235,
       "url": "",
-      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoNQzdk14eQpyFgX8Uhs5OzJdo-jlQ1vxAOYtAZ0bd8PVHato_z-Zi7WgEp8c",
-      "src": "Google Trends"
-    },
-    {
-      "k": "1원",
-      "r": 206,
-      "url": "",
-      "img": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
       "k": "AI",
+      "r": 220,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209051100063_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "최근",
+      "r": 220,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 220,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "거래",
+      "r": 192,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "구로구",
       "r": 177,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.03b9c3fee6d74a2589958ecdbaee0761_R.png",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
@@ -250,31 +266,10 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "예고편",
+      "k": "MK시그널",
       "r": 163,
       "url": "",
-      "img": "https://i.ytimg.com/vi/Tu6vheGR9e4/hqdefault.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "SLL",
-      "r": 163,
-      "url": "",
-      "img": "https://i.ytimg.com/vi/VKgM3TR0bds/hqdefault.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "EP",
-      "r": 163,
-      "url": "",
-      "img": "https://i.ytimg.com/vi/VKgM3TR0bds/hqdefault.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "게임",
-      "r": 163,
-      "url": "",
-      "img": "https://i.ytimg.com/vi/3taTw8pegck/hqdefault.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/09/news-p.v1.20261209.2af904af4cdb470f8ec3a9de07692cd6_R.png",
       "src": "트렌드픽 수집"
     }
   ]
