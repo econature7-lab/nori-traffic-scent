@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-09T15:47:05+09:00",
+  "generated_at": "2026-12-09T22:08:17+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 53,
-    "label": "No.53 (12.09)",
+    "no": 54,
+    "label": "No.54 (12.09)",
     "date": "2026-12-09"
   },
   "schedule": {
@@ -20,280 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "상속",
-      "rise": 520,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 2,
       "keyword": "AI",
-      "rise": 220,
+      "rise": 307,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 2,
+      "keyword": "진에어",
+      "rise": 200,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
       "rank": 3,
-      "keyword": "김광규",
+      "keyword": "래미안 원베일리",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "삼성sds",
+      "keyword": "코레일 파업",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "뉴스 모음",
+      "keyword": "매출",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "뉴스&트렌드",
+      "keyword": "예고편",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
+      "keyword": "SLL",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "코스닥",
+      "keyword": "EP",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "예고편",
-      "rise": 163,
-      "source": "트렌드픽 수집",
+      "keyword": "금양",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "SLL",
-      "rise": 163,
+      "keyword": "이건",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.53",
+    "no": "No.54",
     "date": "2026-12-09",
     "label": "12.09",
-    "title": "증시 하락과 원전 협력 및 AI 보안 대책이 교차하는 하루",
-    "lead": "코스피와 코스닥이 동반 하락 마감한 가운데, 체코 스코다JS의 두산에너빌 방문과 미 AI 태스크포스의 보안 대책 논의 등이 주요 뉴스로 부각되었습니다. 부동산 시장에서는 장기전세 10년 만기 도입과 전세 물량 감소 소식이 함께 전해졌습니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "title": "나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억",
+    "lead": "2026-12-09 기준 기사 30건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘 국내 증시는 코스피와 코스닥이 모두 하락 마감한 가운데, 전기전자 및 비금속 업종 등이 하락을 주도했습니다. 이와 동시에 산업계 전반에서는 원전 기자재 협력과 AI 관련 보안 및 인프라 구축 움직임이 활발하게 이어졌습니다. 체코 스코다JS 경영진이 두산에너빌리티를 방문해 원전 기자재 협력을 강화했고, 미 AI 태스크포스는 금융 및 전력 기업 CEO를 소집해 보안 대책을 논의했습니다. 부동산 부문에서는 오세훈표 장기전세 10년 만기 도입과 함께 5억 아래 전세 감소 및 전국 아파트 분양가 상승 소식이 전해지며 시장의 이목을 끌었습니다.",
-      "경제·증시 분야에서는 iM뱅크의 200억원 주주배정 유상증자 결정과 원/달러 환율 변동 상황을 먼저 살펴봐야 합니다. IT·AI 분야에서는 엔비디아 칩 밀수 추가 기소와 미 국가안보국의 AI 기업 경고 메시지를 주의 깊게 확인해야 합니다. 부동산·정책 분야에서는 LH의 제천서부 공공임대주택 42가구 모집 공고와 서울시의 상가 규제 완화 주택 공급 계획을 점검할 필요가 있습니다. 사회·생활 분야에서는 차세대 원전 독자 설계코드 확보를 위한 특허분쟁 우려 대응과 신구의 건강 우려 관련 보도를 주목해야 합니다.",
-      "실용 포인트로 급상승 키워드에는 상속, AI, 김광규, 삼성sds, 뉴스 모음, 코스닥 등이 올랐습니다. 유튜브 인기 영상으로는 어벤져스 둠스데이 예고편 클립 분석과 톰 감독님의 SLL 영상이 높은 조회수를 기록했습니다. 앱스토어 생산성 부문에서는 피클과 Claude by Anthropic이 상위권을 차지했습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐에 귀해진 기술자들’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘李대통령, 알박기·화염병 언급하며 감안해서 정비사업 기간 정해야’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 30건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘나물 팔아 月매출 50억 서재호, 대학생 때…’ 소식이 가장 눈에 띄고, ‘이건 얼마인가요? 유재석. 연 매출 1…’도 함께 올라왔습니다. IT·AI는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐…’ 보도와 ‘AI 대화 죽어도 못깝니다…범인 속은…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘李대통령, 알박기·화염병 언급하며 감안해서 정…’ 소식이 중심이고, ‘李대통령 재개발 시기 통제 필요…공공관…’도 같이 볼 만합니다. 사회·생활에서는 ‘동해남부먼바다에 10일 0시 풍랑주의보’를 비롯해 ‘한동훈·김형연, 11일 KBS에서 대법…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘진에어’, ‘래미안 원베일리’, ‘코레일 파업’, ‘매출’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Pastel’ — 조회 150,363회로 가장 앞섰습니다. ‘와.. 이건 진짜 소름 돋았습니다... ≪…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "코스피와 코스닥이 동반 하락 마감한 가운데 전기전자와 비금속 업종이 하락을 주도했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261209135800008",
-        "source": "매일경제"
+        "text": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
+        "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/",
+        "source": "조선일보"
       },
       {
         "label": "IT·AI",
-        "text": "미 국가안보국이 외국 정보기관이 미국 주요 AI 기업을 노리고 있다고 경고했습니다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218249",
-        "source": "AI타임스"
+        "text": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+        "url": "https://www.mk.co.kr/news/world/12230363",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "오세훈표 장기전세 10년 만기 도입 추진과 함께 전국 아파트 분양가 상승세가 이어졌습니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12229933",
-        "source": "매일경제 부동산"
+        "text": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+        "url": "https://www.mk.co.kr/news/politics/12230374",
+        "source": "매일경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "iM뱅크, 200억원 주주배정 유상증자 결정",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261209135800008"
+        "title": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218245"
+        "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12230363"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261209128000064"
+        "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/politics/12230374"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "韓 차세대 원전도 특허분쟁 우려…독자 설계코드 확보 나선다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12229961"
+        "title": "동해남부먼바다에 10일 0시 풍랑주의보",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261209184100527"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12229953"
+        "title": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/GZTDOMRUMRQWGNLDME3GKMRQHA/"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "코스피 하락 마감, 5,260.88P (-1.27%↓) KRX SK하이닉스 TR 지수, 코스피 전기·전자 등 하락 주도",
-        "body": "코스피와 코스닥이 각각 하락 마감하며 지수 약세를 보였습니다. iM뱅크는 200억원 규모의 주주배정 유상증자를 결정했습니다. 원/달러 환율은 15시 30분 기준가 기준 0.3원 내린 1,319.9원을 기록했습니다.",
+        "title": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
+        "body": "경제·증시에서는 ‘나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘이건 얼마인가요? 유재석. 연 매출 1억 고물상 대표에 살림 상담’, ‘SK하이닉스 자사주 방파제 곧 사라진다…개미들, 누가 주가 받치나’도 함께 올라왔습니다. 조선일보, 전자신문 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "iM뱅크 유상증자 규모와 일정 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209135800008"
+            "text": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/"
           },
           {
-            "text": "코스피 및 코스닥 마감 지수와 하락 주도 업종 점검",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12229951"
+            "text": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/GZTDOMRUMRQWGNLDME3GKMRQHA/"
           },
           {
-            "text": "원/달러 환율과 외국환시세 변동 추이 파악",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209134400002"
+            "text": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261209000527"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
-        "body": "미 국가안보국은 외국 정보기관이 미국 주요 AI 기업을 노리고 있다고 밝혔습니다. 이에 미 AI 태스크포스는 금융 및 전력 기업 CEO를 소집해 보안 대책을 논의했습니다. 남원시는 피지컬AI 통합물류 국가실증센터 구축을 추진합니다.",
+        "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+        "body": "IT·AI에서는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐에 귀해진 기술자들’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘AI 대화 죽어도 못깝니다…범인 속은 몰라도 GPT는 다 안다는데’, ‘박효대 에스넷 회장 GPU·AI 인프라 수주 1600억원 돌파...AI…’도 함께 올라왔습니다. 매일경제, 전자신문 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "미 AI 태스크포스의 보안 대책 논의 내용 확인",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218249"
+            "text": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12230363"
           },
           {
-            "text": "엔비디아 칩 밀수 관련 추가 기소 배경 파악",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218245"
+            "text": "“AI 대화 죽어도 못깝니다”…범인 속은 몰라도 GPT는 다 안다는데",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12230332"
           },
           {
-            "text": "남원시 피지컬AI 통합물류 국가실증센터 추진 상황 점검",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261209134700055"
+            "text": "박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업…",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261209000522"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "“서울엔 5억 아래 전세 없는 건가요?”…전체 신규 전세도 33% 감소",
-        "body": "오세훈표 장기전세에 10년 만기 도입이 추진되며, 서울시 상가 규제 완화를 통해 온수와 시흥사거리역 등에 2247가구가 공급됩니다. 전국 아파트 분양가는 ㎡당 877만원으로 두 달 만에 최고치를 경신했습니다.",
+        "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+        "body": "부동산·정책에서는 ‘李대통령, 알박기·화염병 언급하며 감안해서 정비사업 기간 정해야’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘李대통령 재개발 시기 통제 필요…공공관리 반쯤 강제 연구’, ‘[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제, 매일경제 부동산 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "오세훈표 장기전세 10년 만기 도입 내용 확인",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229933"
+            "text": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12230374"
           },
           {
-            "text": "서울시 상가 규제 완화 주택 공급 지역 파악",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229815"
+            "text": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261209180100001"
           },
           {
-            "text": "전국 아파트 분양가 최고치 경신 추이 점검",
+            "text": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12229813"
+            "url": "https://www.mk.co.kr/news/economy/12230264"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "“발걸음 보니 눈물 난다”…‘야윈 얼굴에 떨리는 손’ 신구, 건강 우려 확산",
-        "body": "한국 차세대 원전 특허분쟁 우려에 대응해 독자 설계코드 확보가 추진됩니다. 원로 배우 신구의 건강을 우려하는 대중의 반응과 관련 보도가 확산되고 있습니다. 원전 산업 분야의 기술 자립 움직임이 눈길을 끕니다.",
+        "title": "동해남부먼바다에 10일 0시 풍랑주의보",
+        "body": "사회·생활에서는 ‘동해남부먼바다에 10일 0시 풍랑주의보’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘한동훈·김형연, 11일 KBS에서 대법원장 탄핵 공개 토론’, ‘제주 남부 앞바다에 10일 0시 풍랑주의보’도 함께 올라왔습니다. 연합뉴스 사회, 조선일보 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "차세대 원전 독자 설계코드 확보 계획 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12229961"
+            "text": "동해남부먼바다에 10일 0시 풍랑주의보",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261209184100527"
           },
           {
-            "text": "배우 신구 건강 관련 보도 내용 파악",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/culture/12229959"
+            "text": "한동훈·김형연, 11일 KBS에서 ‘대법원장 탄핵’ 공개 토론",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/economy_general/2026/12/09/HBSDKMJSG43DAMZXHFTDGOBVGY/"
           },
           {
-            "text": "원전 관련 특허분쟁 대응 방향 점검",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12229961"
-          }
-        ]
-      },
-      {
-        "key": "apptech",
-        "label": "앱·게임",
-        "title": "앱스토어 생산성 부문 피클 및 Claude 상위권 기록",
-        "body": "앱스토어 생산성 카테고리에서는 피클과 Claude by Anthropic이 상위권을 차지했습니다. 음식 및 음료 분야에서는 맥도날드가, 금융 분야에서는 하나은행과 실손24가 순위권에 올랐습니다. Google Gemini도 생산성 상위권에 포함되었습니다.",
-        "points": [
-          {
-            "text": "앱스토어 생산성 앱 순위 확인",
-            "source": "앱스토어 순위",
-            "url": ""
-          },
-          {
-            "text": "금융 및 음식 음료 앱 순위 점검",
-            "source": "앱스토어 순위",
-            "url": ""
-          },
-          {
-            "text": "주요 AI 및 생산성 앱 이용 현황 파악",
-            "source": "앱스토어 순위",
-            "url": ""
-          }
-        ]
-      },
-      {
-        "key": "comm",
-        "label": "커뮤니티",
-        "title": "다양한 커뮤니티 및 유튜브 인기 콘텐츠 집중",
-        "body": "온라인 커뮤니티에서는 아일릿 원희 관련 소식과 뉴진스 관련 엔딩 예상 글이 주목받았습니다. 유튜브에서는 어벤져스 둠스데이 예고편 클립 분석 영상이 높은 조회수를 기록했습니다. 한화이글스 플레이어 굿즈 디자인 반응도 화제입니다.",
-        "points": [
-          {
-            "text": "커뮤니티 주요 인기 이슈 및 반응 확인",
-            "source": "네이트판",
-            "url": "https://pann.nate.com/talk/375760262"
-          },
-          {
-            "text": "유튜브 영화 예고편 분석 영상 조회수 파악",
-            "source": "무비띵크",
-            "url": "https://www.youtube.com/watch?v=Tu6vheGR9e4"
-          },
-          {
-            "text": "스포츠 굿즈 관련 커뮤니티 반응 점검",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4432265187"
+            "text": "제주 남부 앞바다에 10일 0시 풍랑주의보",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261209184000527"
           }
         ]
       }
@@ -302,46 +256,46 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 13,
       "items": [
         {
-          "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+          "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12230363",
           "kind": "news",
-          "time": "방금 전",
+          "time": "35분 전",
           "hot": 80
         },
         {
-          "title": "미 국가안보국 \"외국 정보기관, 미국 주요 AI 기업 노려\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218261",
+          "title": "“AI 대화 죽어도 못깝니다”…범인 속은 몰라도 GPT는 다 안다는데",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12230332",
           "kind": "news",
-          "time": "6분 전",
+          "time": "1시간 전",
           "hot": 79
         },
         {
-          "title": "남원시 '피지컬AI 통합물류 국가실증센터' 구축 추진",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261209134700055",
+          "title": "박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업 확장”",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261209000522",
           "kind": "news",
-          "time": "7분 전",
+          "time": "1시간 전",
           "hot": 78
         },
         {
-          "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218249",
+          "title": "최용철 소방청장, 판교 데이터센터 배터리 안전관리 실태 점검",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261209176300530",
           "kind": "news",
-          "time": "11분 전",
+          "time": "2시간 전",
           "hot": 77
         },
         {
-          "title": "서부발전, AI 경영시스템 국제표준 인증 획득",
+          "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
           "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261209131800063",
+          "url": "https://www.yna.co.kr/view/AKR20261209170200017",
           "kind": "news",
-          "time": "17분 전",
+          "time": "3시간 전",
           "hot": 76
         }
       ]
@@ -351,51 +305,60 @@
       "count": 8,
       "items": [
         {
-          "title": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261209128000064",
+          "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12230374",
           "kind": "news",
-          "time": "24분 전",
+          "time": "23분 전",
           "hot": 72
         },
         {
-          "title": "[단독] 오세훈표 장기전세, 10년 만기도 나온다",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12229933",
+          "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261209180100001",
           "kind": "news",
-          "time": "29분 전",
+          "time": "1시간 전",
           "hot": 71
         },
         {
-          "title": "“서울엔 5억 아래 전세 없는 건가요?”…전체 신규 전세도 33% 감소",
+          "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/economy/12229929",
+          "url": "https://www.mk.co.kr/news/economy/12230264",
           "kind": "news",
-          "time": "34분 전",
+          "time": "3시간 전",
           "hot": 70
         },
         {
-          "title": "한미글로벌 임원인사, 이양우·전영운 부사장 승진",
+          "title": "公기관 떠난 수도권 땅에 공공주택 짓는다",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12229925",
+          "url": "https://www.mk.co.kr/news/realestate/12230213",
           "kind": "news",
-          "time": "37분 전",
+          "time": "4시간 전",
           "hot": 69
         },
         {
-          "title": "GTX-B 평내호평역 인근 5000가구 개발 본격화 된다",
+          "title": "쿠시먼앤드웨이크필드, 수서 로즈데일빌딩 2700억원 매각 자문 완료",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12229913",
+          "url": "https://www.mk.co.kr/news/realestate/12230124",
           "kind": "news",
-          "time": "56분 전",
+          "time": "4시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "'CEO♥' 김지영, 남편 없이 생후 4개월 딸 독박육아..\"이렇게 살아야 하나\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/MQYGKMBWGIYDIZBTGEYTSOLEMQ/",
+          "kind": "news",
+          "time": "20분 전",
+          "hot": 57
+        }
+      ]
     },
     "apptech": {
       "label": "앱테크·핫딜",
