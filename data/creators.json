@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-09T22:08:17+09:00",
+  "generated_at": "2026-12-10T09:53:42+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 54,
-    "label": "No.54 (12.09)",
-    "date": "2026-12-09"
+    "no": 55,
+    "label": "No.55 (12.10)",
+    "date": "2026-12-10"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "rise": 307,
-      "source": "트렌드픽 수집",
+      "keyword": "5호선",
+      "rise": 200,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "진에어",
+      "keyword": "온누리상품권",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "래미안 원베일리",
+      "keyword": "에릭 센",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "코레일 파업",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "매출",
-      "rise": 177,
+      "keyword": "AI",
+      "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 6,
+      "rank": 5,
       "keyword": "예고편",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 6,
+      "keyword": "최근",
+      "rise": 177,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 7,
-      "keyword": "SLL",
-      "rise": 163,
+      "keyword": "3년",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "EP",
-      "rise": 163,
+      "keyword": "MAI부동산",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "금양",
-      "rise": 160,
-      "source": "Google Trends",
+      "keyword": "원주시",
+      "rise": 177,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "이건",
-      "rise": 148,
+      "keyword": "뉴스 모음",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.54",
-    "date": "2026-12-09",
-    "label": "12.09",
-    "title": "나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억",
-    "lead": "2026-12-09 기준 기사 30건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "no": "No.55",
+    "date": "2026-12-10",
+    "label": "12.10",
+    "title": "투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가",
+    "lead": "2026-12-10 기준 기사 32건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
     "engine": "rule-based",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐에 귀해진 기술자들’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘李대통령, 알박기·화염병 언급하며 감안해서 정비사업 기간 정해야’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 30건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘나물 팔아 月매출 50억 서재호, 대학생 때…’ 소식이 가장 눈에 띄고, ‘이건 얼마인가요? 유재석. 연 매출 1…’도 함께 올라왔습니다. IT·AI는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐…’ 보도와 ‘AI 대화 죽어도 못깝니다…범인 속은…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘李대통령, 알박기·화염병 언급하며 감안해서 정…’ 소식이 중심이고, ‘李대통령 재개발 시기 통제 필요…공공관…’도 같이 볼 만합니다. 사회·생활에서는 ‘동해남부먼바다에 10일 0시 풍랑주의보’를 비롯해 ‘한동훈·김형연, 11일 KBS에서 대법…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘진에어’, ‘래미안 원베일리’, ‘코레일 파업’, ‘매출’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Pastel’ — 조회 150,363회로 가장 앞섰습니다. ‘와.. 이건 진짜 소름 돋았습니다... ≪…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘[사람들] 권영 군산시 주무관, AI 챔피언 블랙 획득…전북 최초’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층 주택구매력 역대…’ 소식이 세 번째 축으로 잡혔습니다. 출처 24곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매…’ 소식이 가장 눈에 띄고, ‘에이티넘인베스트먼트, 국내 VC 역대…’도 함께 올라왔습니다. IT·AI는 ‘[사람들] 권영 군산시 주무관, AI 챔피언…’ 보도와 ‘코스피, 미 반도체 훈풍·FOMC 불확…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층…’ 소식이 중심이고, ‘강동구 천호8구역, 43층 주상복합으로…’도 같이 볼 만합니다. 사회·생활에서는 ‘[MK 골든크로스 돌파종목 : 동우팜투테이블(…’를 비롯해 ‘원주시, 혁신도시 공공기관과 함께 진로…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘5호선’, ‘온누리상품권’, ‘에릭 센’, ‘AI’, ‘예고편’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Pastel’ — 조회 174,459회로 가장 앞섰습니다. ‘와.. 스파이더맨 어셈블ㄷㄷㄷ ≪스파이더맨…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
-        "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/",
-        "source": "조선일보"
+        "text": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "url": "https://www.yna.co.kr/view/AKR20261210048200030",
+        "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-        "url": "https://www.mk.co.kr/news/world/12230363",
-        "source": "매일경제"
+        "text": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+        "url": "https://www.yna.co.kr/view/AKR20261210059300055",
+        "source": "연합뉴스 산업"
       },
       {
         "label": "부동산·정책",
-        "text": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
-        "url": "https://www.mk.co.kr/news/politics/12230374",
+        "text": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
+        "url": "https://www.mk.co.kr/news/economy/12230734",
         "source": "매일경제"
       }
     ],
@@ -125,129 +125,142 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/"
+        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261210048200030"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12230363"
+        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261210059300055"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/politics/12230374"
+        "url": "https://www.mk.co.kr/news/economy/12230734"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "동해남부먼바다에 10일 0시 풍랑주의보",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261209184100527"
+        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12230735"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/GZTDOMRUMRQWGNLDME3GKMRQHA/"
+        "title": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12230733"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
-        "body": "경제·증시에서는 ‘나물 팔아 月매출 50억 서재호, 대학생 때 이미 年 매출 8억’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘이건 얼마인가요? 유재석. 연 매출 1억 고물상 대표에 살림 상담’, ‘SK하이닉스 자사주 방파제 곧 사라진다…개미들, 누가 주가 받치나’도 함께 올라왔습니다. 조선일보, 전자신문 등이 전한 소식입니다.",
+        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "body": "경제·증시에서는 ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성’, ‘무보-카타르개발은행 협약…방산·에너지 수주 지원 강화’도 함께 올라왔습니다. 연합뉴스 경제, 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "'나물 팔아 月매출 50억' 서재호, 대학생 때 이미 年 매출 8억",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/2026/12/09/7BFX2JIVEJCBFHKYYA6PVBUQBY/"
+            "text": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210048200030"
           },
           {
-            "text": "\"이건 얼마인가요?\" 유재석. '연 매출 1억 고물상' 대표에 살림 상담",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/GZTDOMRUMRQWGNLDME3GKMRQHA/"
+            "text": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12230733"
           },
           {
-            "text": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261209000527"
+            "text": "무보-카타르개발은행 협약…방산·에너지 수주 지원 강화",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210055700003"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-        "body": "IT·AI에서는 ‘반도체 다음은 이 직업이?…AI 데이터센터 붐에 귀해진 기술자들’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘AI 대화 죽어도 못깝니다…범인 속은 몰라도 GPT는 다 안다는데’, ‘박효대 에스넷 회장 GPU·AI 인프라 수주 1600억원 돌파...AI…’도 함께 올라왔습니다. 매일경제, 전자신문 등이 전한 소식입니다.",
+        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+        "body": "IT·AI에서는 ‘[사람들] 권영 군산시 주무관, AI 챔피언 블랙 획득…전북 최초’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장’, ‘[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑’도 함께 올라왔습니다. 연합뉴스 산업, 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12230363"
+            "text": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210059300055"
           },
           {
-            "text": "“AI 대화 죽어도 못깝니다”…범인 속은 몰라도 GPT는 다 안다는데",
+            "text": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12230332"
+            "url": "https://www.mk.co.kr/news/stock/12230721"
           },
           {
-            "text": "박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업…",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261209000522"
+            "text": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210054500008"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
-        "body": "부동산·정책에서는 ‘李대통령, 알박기·화염병 언급하며 감안해서 정비사업 기간 정해야’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘李대통령 재개발 시기 통제 필요…공공관리 반쯤 강제 연구’, ‘[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제, 매일경제 부동산 등이 전한 소식입니다.",
+        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
+        "body": "부동산·정책에서는 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층 주택구매력 역대 최저’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급’, ‘전세사기 방지 영등포구, 중개사무소 1천여곳 자율점검 지시’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+            "text": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/politics/12230374"
+            "url": "https://www.mk.co.kr/news/economy/12230734"
           },
           {
-            "text": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+            "text": "강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261209180100001"
+            "url": "https://www.yna.co.kr/view/AKR20261210060000004"
           },
           {
-            "text": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/economy/12230264"
+            "text": "'전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210055600004"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "동해남부먼바다에 10일 0시 풍랑주의보",
-        "body": "사회·생활에서는 ‘동해남부먼바다에 10일 0시 풍랑주의보’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘한동훈·김형연, 11일 KBS에서 대법원장 탄핵 공개 토론’, ‘제주 남부 앞바다에 10일 0시 풍랑주의보’도 함께 올라왔습니다. 연합뉴스 사회, 조선일보 등이 전한 소식입니다.",
+        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+        "body": "사회·생활에서는 ‘[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘원주시, 혁신도시 공공기관과 함께 진로 박람회 연다’, ‘CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "동해남부먼바다에 10일 0시 풍랑주의보",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261209184100527"
+            "text": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12230735"
           },
           {
-            "text": "한동훈·김형연, 11일 KBS에서 ‘대법원장 탄핵’ 공개 토론",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/economy_general/2026/12/09/HBSDKMJSG43DAMZXHFTDGOBVGY/"
+            "text": "원주시, 혁신도시 공공기관과 함께 진로 박람회 연다",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210061700062"
           },
           {
-            "text": "제주 남부 앞바다에 10일 0시 풍랑주의보",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261209184000527"
+            "text": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210050900030"
+          }
+        ]
+      },
+      {
+        "key": "webtoon",
+        "label": "웹툰·엔터",
+        "title": "웹소설 가격 인상으로 난리난 웹소설 독자들....",
+        "body": "더쿠에서 ‘웹소설 가격 인상으로 난리난 웹소설 독자들....’ 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "웹소설 가격 인상으로 난리난 웹소설 독자들....",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4433019561"
           }
         ]
       }
@@ -256,47 +269,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 13,
+      "count": 9,
       "items": [
         {
-          "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12230363",
+          "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261210059300055",
           "kind": "news",
-          "time": "35분 전",
+          "time": "3분 전",
           "hot": 80
         },
         {
-          "title": "“AI 대화 죽어도 못깝니다”…범인 속은 몰라도 GPT는 다 안다는데",
+          "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12230332",
+          "url": "https://www.mk.co.kr/news/stock/12230721",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "16분 전",
           "hot": 79
         },
         {
-          "title": "박효대 에스넷 회장 “GPU·AI 인프라 수주 1600억원 돌파...AI 운영·관리로 사업 확장”",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261209000522",
+          "title": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261210054500008",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "20분 전",
           "hot": 78
         },
         {
-          "title": "최용철 소방청장, 판교 데이터센터 배터리 안전관리 실태 점검",
-          "source": "연합뉴스 사회",
-          "url": "https://www.yna.co.kr/view/AKR20261209176300530",
+          "title": "[기고] AI가 학과는 추천해 줘도, 길까지 정해 줄 수 있을까?",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218275",
           "kind": "news",
-          "time": "2시간 전",
-          "hot": 77
+          "time": "20분 전",
+          "hot": 76
         },
         {
-          "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261209170200017",
+          "title": "코스피, 미국 반도체주 강세에 3.1% 급등 출발",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/money/2026/12/10/BDGXXUPYJ5B7VEEWVQYS6TAOUA/",
           "kind": "news",
-          "time": "3시간 전",
-          "hot": 76
+          "time": "49분 전",
+          "hot": 75
         }
       ]
     },
@@ -305,58 +318,66 @@
       "count": 8,
       "items": [
         {
-          "title": "李대통령, ‘알박기·화염병’ 언급하며 “감안해서 정비사업 기간 정해야”",
+          "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12230374",
+          "url": "https://www.mk.co.kr/news/economy/12230734",
           "kind": "news",
-          "time": "23분 전",
+          "time": "6분 전",
           "hot": 72
         },
         {
-          "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+          "title": "강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급",
           "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261209180100001",
+          "url": "https://www.yna.co.kr/view/AKR20261210060000004",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "9분 전",
           "hot": 71
         },
         {
-          "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/economy/12230264",
+          "title": "'전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261210055600004",
           "kind": "news",
-          "time": "3시간 전",
+          "time": "14분 전",
           "hot": 70
         },
         {
-          "title": "公기관 떠난 수도권 땅에 공공주택 짓는다",
+          "title": "DL이앤씨, CDP 기후변화 평가 ‘A등급’…온실가스 10.3% 감축",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12230213",
+          "url": "https://www.mk.co.kr/news/realestate/12230708",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "20분 전",
           "hot": 69
         },
         {
-          "title": "쿠시먼앤드웨이크필드, 수서 로즈데일빌딩 2700억원 매각 자문 완료",
+          "title": "중랑구 신내6대주 39.84㎡ 5억 8500만원… 최근 3년 신고가 [MAI부동산]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12230124",
+          "url": "https://www.mk.co.kr/news/realestate/12230692",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "24분 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "title": "'CEO♥' 김지영, 남편 없이 생후 4개월 딸 독박육아..\"이렇게 살아야 하나\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/MQYGKMBWGIYDIZBTGEYTSOLEMQ/",
+          "title": "[경제스냅] 주금공, 지역사회 아동 스포츠 문화체험 위한 기부금 전달",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261210056500002",
           "kind": "news",
-          "time": "20분 전",
-          "hot": 57
+          "time": "15분 전",
+          "hot": 83
+        },
+        {
+          "title": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261210050900030",
+          "kind": "news",
+          "time": "4분 전",
+          "hot": 62
         }
       ]
     },
@@ -367,46 +388,46 @@
     },
     "webtoon": {
       "label": "웹툰·엔터",
-      "count": 12,
+      "count": 13,
       "items": [
         {
-          "title": "별을 품은 소드마스터",
+          "title": "육아일기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=816809",
+          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "전지적 독자 시점",
+          "title": "재벌집 막내아들",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=747269",
+          "url": "https://comic.naver.com/webtoon/list?titleId=800770",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "쪽팔려게임",
+          "title": "게임 속 바바리안으로 살아남기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=847135",
+          "url": "https://comic.naver.com/webtoon/list?titleId=808482",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "천마는 조용히 살고싶다",
+          "title": "전직지존",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=834502",
+          "url": "https://comic.naver.com/webtoon/list?titleId=852845",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         },
         {
-          "title": "좋아하면 멍청해진다",
+          "title": "풍작이에요, 마왕님!",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=850214",
+          "url": "https://comic.naver.com/webtoon/list?titleId=837486",
           "kind": "webtoon",
-          "time": "수요일",
+          "time": "목요일",
           "hot": 86
         }
       ]

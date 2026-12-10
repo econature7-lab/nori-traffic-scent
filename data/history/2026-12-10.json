@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-10",
+  "issue": {
+    "no": 55,
+    "label": "No.55 (12.10)",
+    "date": "2026-12-10"
+  },
+  "generated_at": "2026-12-10T09:53:42+09:00",
+  "brief": {
+    "no": "No.55",
+    "date": "2026-12-10",
+    "label": "12.10",
+    "weekday": "목",
+    "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가 · [사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전 · “이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ",
+    "lead": "IT·AI에서는 '[사람들] 권영 군산시 주무관, 'AI 챔피언'…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“이 월급으론 서울 집값 감당 못하겠네요”……' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 8개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261210048200030",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210048200030_01_i_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261210059300055",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210059300055_01_i_P2.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12230734",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.c3802d6980514b24a43e6c921442a30e_R.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12230735",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.b65b2096d74c41c3994a38fb1bfd308b_R.png"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12230733",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261209.9b306cdbfe7d4a18a4924f85e63ab56f_R.png"
+      }
+    ],
+    "metrics": {
+      "topics": 8,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\" 이어서 '에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성', '무보-카타르개발은행 협약…방산·에너지 수주 지원 강화'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210048200030"
+          },
+          {
+            "text": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12230733"
+          },
+          {
+            "text": "무보-카타르개발은행 협약…방산·에너지 수주 지원 강화",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210055700003"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+        "body": "연합뉴스 산업·매일경제·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. [사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초 이어서 '코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장', '[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210059300055"
+          },
+          {
+            "text": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12230721"
+          },
+          {
+            "text": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210054500008"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
+        "body": "매일경제·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. “이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’ 이어서 '강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급', ''전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12230734"
+          },
+          {
+            "text": "강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210060000004"
+          },
+          {
+            "text": "'전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210055600004"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+        "body": "매일경제·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. [MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)] 이어서 '원주시, 혁신도시 공공기관과 함께 진로 박람회 연다', 'CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12230735"
+          },
+          {
+            "text": "원주시, 혁신도시 공공기관과 함께 진로 박람회 연다",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210061700062"
+          },
+          {
+            "text": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261210050900030"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "[경제스냅] 주금공, 지역사회 아동 스포츠 문화체험 위한 기부금 전달",
+        "body": "연합뉴스 경제에서 '[경제스냅] 주금공, 지역사회 아동 스포츠 문화체험 위한 기부금 전달' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "[경제스냅] 주금공, 지역사회 아동 스포츠 문화체험 위한 기부금 전달",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210056500002"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "중랑구 신내6대주 39.84㎡ 5억 8500만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '중랑구 신내6대주 39.84㎡ 5억 8500만원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "중랑구 신내6대주 39.84㎡ 5억 8500만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12230692"
+          },
+          {
+            "text": "노원구 삼익4단지아파트 49.5㎡ 6억 5천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12230693"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 35,
+    "collected": 112,
+    "live_sources": 24,
+    "skipped_sources": 2,
+    "elapsed_sec": 45.3
+  },
+  "ranks": [
+    {
+      "k": "5호선",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGtW1qo8YT6DisJfS2sRazKCZds7Xk1QwnCaA-FHk1U5KXKSX2H0Pw-75R9dc",
+      "src": "Google Trends"
+    },
+    {
+      "k": "온누리상품권",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnwtQzNoBSCLh4KbvLtnshow2Z0ygn47UP-d2ctcUqlwPUMvXoi4MF2C7imIQ",
+      "src": "Google Trends"
+    },
+    {
+      "k": "에릭 센",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFt8kjoM1q4J-hj0gMmafeCVHpstXI_IbVezQb9ZcgyXBY3lhxoy-2XE8iRCw",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 192,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210059300055_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/QcBnYpk1VRk/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "최근",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "원주시",
+      "r": 177,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210061700062_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스 모음",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
