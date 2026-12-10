@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-10T09:53:42+09:00",
+  "generated_at": "2026-12-10T19:25:57+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 55,
-    "label": "No.55 (12.10)",
+    "no": 56,
+    "label": "No.56 (12.10)",
     "date": "2026-12-10"
   },
   "schedule": {
@@ -20,30 +20,30 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "5호선",
-      "rise": 200,
+      "keyword": "가결",
+      "rise": 360,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "온누리상품권",
-      "rise": 200,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 249,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "에릭 센",
+      "keyword": "개인정보",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "AI",
-      "rise": 192,
-      "source": "트렌드픽 수집",
+      "keyword": "잠수함",
+      "rise": 200,
+      "source": "Google Trends",
       "url": ""
     },
     {
@@ -55,212 +55,199 @@
     },
     {
       "rank": 6,
-      "keyword": "최근",
+      "keyword": "SLL",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "3년",
+      "keyword": "조희대",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "MAI부동산",
+      "keyword": "뉴스 모음",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "원주시",
+      "keyword": "뉴스&트렌드",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "뉴스 모음",
+      "keyword": "뉴스콘텐츠",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.55",
+    "no": "No.56",
     "date": "2026-12-10",
     "label": "12.10",
-    "title": "투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가",
-    "lead": "2026-12-10 기준 기사 32건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "title": "대한항공 신공장 가동과 AI 커닝 사태 등 주요 동향 브리프",
+    "lead": "오늘 트렌드픽에서는 대한항공의 부산 차세대 무인기 신공장 가동 소식과 AI 커닝 세무사 수석의 경찰 소환, 그리고 분당·과천 집값 하락세 등 주요 경제 및 IT 동향을 살펴봅니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘[사람들] 권영 군산시 주무관, AI 챔피언 블랙 획득…전북 최초’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층 주택구매력 역대…’ 소식이 세 번째 축으로 잡혔습니다. 출처 24곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매…’ 소식이 가장 눈에 띄고, ‘에이티넘인베스트먼트, 국내 VC 역대…’도 함께 올라왔습니다. IT·AI는 ‘[사람들] 권영 군산시 주무관, AI 챔피언…’ 보도와 ‘코스피, 미 반도체 훈풍·FOMC 불확…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층…’ 소식이 중심이고, ‘강동구 천호8구역, 43층 주상복합으로…’도 같이 볼 만합니다. 사회·생활에서는 ‘[MK 골든크로스 돌파종목 : 동우팜투테이블(…’를 비롯해 ‘원주시, 혁신도시 공공기관과 함께 진로…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘5호선’, ‘온누리상품권’, ‘에릭 센’, ‘AI’, ‘예고편’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Pastel’ — 조회 174,459회로 가장 앞섰습니다. ‘와.. 스파이더맨 어셈블ㄷㄷㄷ ≪스파이더맨…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 경제와 IT, 부동산 분야에서 여러 중요한 소식이 동시에 전해졌습니다. 경제 분야에서는 대한항공이 부산 차세대 무인기 신공장을 가동하며 내년 매출 목표를 제시했고, IT 분야에서는 AI를 악용한 세무사 시험 부정행위와 관련해 수석 합격자가 경찰에 소환되었습니다. 부동산 시장에서는 분당과 과천 등 주요 지역의 집값이 꺾이고 오피스 거래액이 크게 증가하는 등 상반된 흐름이 나타났습니다.",
+      "경제·증시 분야에서는 대한항공의 신공장 가동과 함께 해태제과 빨라쪼의 가격 인상, 국가공무원 7급 최종 합격자 발표 등의 소식을 먼저 확인해야 합니다. IT·AI 분야에서는 경찰의 AI 커닝 세무사 수석 소환 및 수능 소급 적용 방침과 오픈아이 및 앤트로픽의 최신 AI 에이전트 서비스 출시를 주목할 필요가 있습니다. 부동산·정책 분야에서는 분당과 과천 집값 하락세와 LH의 수도권 미분양 매입 계획, 그리고 서울 오피스 거래액 증가 추이를 살펴봐야 합니다. 사회·생활 분야에서는 청와대의 조희대 탄핵안 관련 입장 표명과 중수청 수사관 지원 경쟁률을 점검하는 것이 좋습니다.",
+      "실용 포인트로는 급상승 키워드로 꼽힌 가결, AI, 개인정보, 잠수함, 예고편, SLL, 조희대, 뉴스 모음 등을 챙겨볼 수 있습니다. 유튜브 인기 영상으로는 ≪스파이더맨: 비욘드 더 유니버스≫ 공식 예고편 분석과 SLL 콘텐츠가 주목받고 있습니다. 앱스토어 순위에서는 생산성 분야의 Meta Muse와 피클, Claude by Anthropic 등이 상위권을 차지하고 있어 관련 서비스 동향을 참고할 만합니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
-        "url": "https://www.yna.co.kr/view/AKR20261210048200030",
-        "source": "연합뉴스 경제"
+        "text": "대한항공이 부산 차세대 무인기 신공장을 가동하며 내년 매출 1조3000억원을 목표로 삼았습니다.",
+        "url": "https://www.etnews.com/20261210000416",
+        "source": "전자신문"
       },
       {
         "label": "IT·AI",
-        "text": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
-        "url": "https://www.yna.co.kr/view/AKR20261210059300055",
-        "source": "연합뉴스 산업"
+        "text": "경찰이 AI 커닝을 시도한 세무사 시험 수석 합격자를 소환해 부정행위 수법 시연을 협의 중입니다.",
+        "url": "https://www.chosun.com/national/national_general/2026/12/10/HZKOQDYPANFUPBA5FOAPIDAZSU/",
+        "source": "조선일보"
       },
       {
         "label": "부동산·정책",
-        "text": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
-        "url": "https://www.mk.co.kr/news/economy/12230734",
-        "source": "매일경제"
+        "text": "분당과 과천 등 주요 지역의 집값이 꺾인 반면 10월 서울 오피스 거래액은 10배 늘었습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12231308",
+        "source": "매일경제 부동산"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
+        "title": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261210048200030"
+        "url": "https://www.yna.co.kr/view/AKR20261210191800030"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261210059300055"
+        "title": "경찰, AI 커닝 세무사 수석 소환... “부정행위 수법 재현 협의”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/national_general/2026/12/10/HZKOQDYPANFUPBA5FOAPIDAZSU/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12230734"
+        "title": "분당·과천 집값도 꺾였다",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12231308"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+        "title": "청와대, 조희대 탄핵안 의결에 “헌법절차 존중…헌재, 독립적 판단할 것”",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12230735"
+        "url": "https://www.mk.co.kr/news/politics/12231366"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12230733"
+        "title": "해태제과 '빨라쪼', 3년 만에 가격 인상…컵·콘 1천원씩 올려",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261210189200030"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
-        "body": "경제·증시에서는 ‘투썸플레이스 포근한 초겨울에 아이스 음료 판매량 24% 증가’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성’, ‘무보-카타르개발은행 협약…방산·에너지 수주 지원 강화’도 함께 올라왔습니다. 연합뉴스 경제, 매일경제 등이 전한 소식입니다.",
+        "title": "대한항공, 부산 차세대 무인기 신공장 가동…“내년 매출 1조3000억원 목표”",
+        "body": "대한항공이 부산에 차세대 무인기 신공장을 가동하며 내년 매출 1조3000억원 달성 목표를 밝혔습니다. 이와 함께 해태제과 빨라쪼는 3년 만에 컵과 콘 가격을 1천원씩 인상했으며, 국가공무원 7급 공채는 695명이 최종 합격했습니다.",
         "points": [
           {
-            "text": "투썸플레이스 \"포근한 초겨울에 아이스 음료 판매량 24% 증가\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210048200030"
+            "text": "대한항공 신공장 가동 목표 확인",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261210000416"
           },
           {
-            "text": "에이티넘인베스트먼트, 국내 VC 역대 최대 1조원 규모 펀드 결성",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12230733"
+            "text": "해태제과 빨라쪼 가격 인상 품목",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261210189200030"
           },
           {
-            "text": "무보-카타르개발은행 협약…방산·에너지 수주 지원 강화",
+            "text": "국가공무원 7급 최종 합격 현황",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210055700003"
+            "url": "https://www.yna.co.kr/view/AKR20261210111800001"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
-        "body": "IT·AI에서는 ‘[사람들] 권영 군산시 주무관, AI 챔피언 블랙 획득…전북 최초’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장’, ‘[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑’도 함께 올라왔습니다. 연합뉴스 산업, 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "경찰, AI 커닝 세무사 수석 소환... “부정행위 수법 재현 협의”",
+        "body": "경찰이 인공지능을 이용해 세무사 시험에서 부정행위를 한 수석 합격자를 소환해 수법 재현을 협의하고 있습니다. 정부와 교육 당국은 AI 커닝에 대해 수능 등 주요 시험에 10년간 응시를 제한하는 소급 적용 방침을 밝혔습니다.",
         "points": [
           {
-            "text": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261210059300055"
+            "text": "AI 커닝 세무사 수석 경찰 소환 내용",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/national_general/2026/12/10/HZKOQDYPANFUPBA5FOAPIDAZSU/"
           },
           {
-            "text": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+            "text": "수능 AI 커닝 소급 적용 기준",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12230721"
+            "url": "https://www.mk.co.kr/news/politics/12231355"
           },
           {
-            "text": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210054500008"
+            "text": "오픈AI 및 앤트로픽 신규 서비스",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218311"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
-        "body": "부동산·정책에서는 ‘이 월급으론 서울 집값 감당 못하겠네요…중산층 주택구매력 역대 최저’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급’, ‘전세사기 방지 영등포구, 중개사무소 1천여곳 자율점검 지시’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "분당·과천 집값도 꺾였다",
+        "body": "분당과 과천 등 주요 수도권 지역의 집값 상승세가 꺾이며 거래 열기가 식어가는 양상을 보이고 있습니다. 반면 10월 서울 오피스 거래액은 큰 폭으로 증가했으며, LH는 내년 상반기 착공하는 수도권 미분양 주택을 분양가 100%로 매입하기로 했습니다.",
         "points": [
           {
-            "text": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12230734"
+            "text": "분당 및 과천 집값 변동 추이",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12231308"
           },
           {
-            "text": "강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210060000004"
+            "text": "10월 서울 오피스 거래액 증감",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12231255"
           },
           {
-            "text": "'전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210055600004"
+            "text": "LH 수도권 미분양 매입 조건",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12231251"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
-        "body": "사회·생활에서는 ‘[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘원주시, 혁신도시 공공기관과 함께 진로 박람회 연다’, ‘CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "청와대, 조희대 탄핵안 의결에 “헌법절차 존중…헌재, 독립적 판단할 것”",
+        "body": "청와대는 조희대 탄핵안 의결과 관련해 헌법 절차를 존중하며 헌법재판소가 독립적인 판단을 내릴 것이라는 입장을 밝혔습니다. 한편 경찰과 변호사 등이 지원한 중수청 수사관 모집에는 5.84대 1의 경쟁률을 기록했습니다.",
         "points": [
           {
-            "text": "[MK 골든크로스 돌파종목 : 동우팜투테이블(088910) & 누리플렉스(040160)]",
+            "text": "청와대 조희대 탄핵안 관련 입장",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12230735"
+            "url": "https://www.mk.co.kr/news/politics/12231366"
           },
           {
-            "text": "원주시, 혁신도시 공공기관과 함께 진로 박람회 연다",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261210061700062"
+            "text": "중수청 수사관 지원 경쟁률 확인",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261210180000004"
           },
           {
-            "text": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261210050900030"
-          }
-        ]
-      },
-      {
-        "key": "webtoon",
-        "label": "웹툰·엔터",
-        "title": "웹소설 가격 인상으로 난리난 웹소설 독자들....",
-        "body": "더쿠에서 ‘웹소설 가격 인상으로 난리난 웹소설 독자들....’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "웹소설 가격 인상으로 난리난 웹소설 독자들....",
+            "text": "조희대 탄핵 사유 반박 내용",
             "source": "더쿠",
-            "url": "https://theqoo.net/hot/4433019561"
+            "url": "https://theqoo.net/hot/4433613048"
           }
         ]
       }
@@ -269,47 +256,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 9,
+      "count": 11,
       "items": [
         {
-          "title": "[사람들] 권영 군산시 주무관, 'AI 챔피언' 블랙 획득…전북 최초",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261210059300055",
+          "title": "경찰, AI 커닝 세무사 수석 소환... “부정행위 수법 재현 협의”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/10/HZKOQDYPANFUPBA5FOAPIDAZSU/",
           "kind": "news",
-          "time": "3분 전",
+          "time": "18분 전",
           "hot": 80
         },
         {
-          "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+          "title": "“AI로 커닝했다간 10년간 수능 못 본다”…올해 수능에도 소급 적용",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/stock/12230721",
+          "url": "https://www.mk.co.kr/news/politics/12231355",
           "kind": "news",
-          "time": "16분 전",
+          "time": "25분 전",
           "hot": 79
         },
         {
-          "title": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 장초반 7%대↑",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261210054500008",
+          "title": "용인시, 반도체 철도망 확충 총력",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12231350",
           "kind": "news",
-          "time": "20분 전",
+          "time": "26분 전",
           "hot": 78
         },
         {
-          "title": "[기고] AI가 학과는 추천해 줘도, 길까지 정해 줄 수 있을까?",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218275",
+          "title": "'AI 커닝' 세무사시험 수석 경찰 출석…부정행위 수법 시연 협의",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261210189900004",
           "kind": "news",
-          "time": "20분 전",
-          "hot": 76
+          "time": "30분 전",
+          "hot": 77
         },
         {
-          "title": "코스피, 미국 반도체주 강세에 3.1% 급등 출발",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/money/2026/12/10/BDGXXUPYJ5B7VEEWVQYS6TAOUA/",
+          "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
           "kind": "news",
-          "time": "49분 전",
-          "hot": 75
+          "time": "41분 전",
+          "hot": 76
         }
       ]
     },
@@ -318,68 +305,51 @@
       "count": 8,
       "items": [
         {
-          "title": "“이 월급으론 서울 집값 감당 못하겠네요”…중산층 주택구매력 ‘역대 최저’",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/economy/12230734",
+          "title": "분당·과천 집값도 꺾였다",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12231308",
           "kind": "news",
-          "time": "6분 전",
+          "time": "1시간 전",
           "hot": 72
         },
         {
-          "title": "강동구 천호8구역, 43층 주상복합으로 재개발…520세대 공급",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261210060000004",
+          "title": "10월 서울 오피스 거래액 10배 껑충",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12231255",
           "kind": "news",
-          "time": "9분 전",
+          "time": "1시간 전",
           "hot": 71
         },
         {
-          "title": "'전세사기 방지' 영등포구, 중개사무소 1천여곳 자율점검 지시",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261210055600004",
+          "title": "집값도 거래량도 다틀려 … 못믿을 정부 전망",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12231254",
           "kind": "news",
-          "time": "14분 전",
+          "time": "1시간 전",
           "hot": 70
         },
         {
-          "title": "DL이앤씨, CDP 기후변화 평가 ‘A등급’…온실가스 10.3% 감축",
+          "title": "현대건설 힐스테이트 이천역…조경 부문 우수디자인 선정",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12230708",
+          "url": "https://www.mk.co.kr/news/realestate/12231253",
           "kind": "news",
-          "time": "20분 전",
+          "time": "1시간 전",
           "hot": 69
         },
         {
-          "title": "중랑구 신내6대주 39.84㎡ 5억 8500만원… 최근 3년 신고가 [MAI부동산]",
+          "title": "LH 수도권 미분양 매입 … 내년 상반기 착공땐 분양가 100%로 사줘",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12230692",
+          "url": "https://www.mk.co.kr/news/realestate/12231251",
           "kind": "news",
-          "time": "24분 전",
+          "time": "1시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 2,
-      "items": [
-        {
-          "title": "[경제스냅] 주금공, 지역사회 아동 스포츠 문화체험 위한 기부금 전달",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261210056500002",
-          "kind": "news",
-          "time": "15분 전",
-          "hot": 83
-        },
-        {
-          "title": "CJ, 올해 아동·복지시설 2천300곳에 김장 4만1천포기 후원",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261210050900030",
-          "kind": "news",
-          "time": "4분 전",
-          "hot": 62
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
@@ -388,7 +358,7 @@
     },
     "webtoon": {
       "label": "웹툰·엔터",
-      "count": 13,
+      "count": 12,
       "items": [
         {
           "title": "육아일기",
