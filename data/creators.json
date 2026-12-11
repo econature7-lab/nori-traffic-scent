@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-11T12:23:13+09:00",
+  "generated_at": "2026-12-11T20:35:39+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://econature7-lab.github.io/nori-traffic-scent/"
   },
   "issue": {
-    "no": 58,
-    "label": "No.58 (12.11)",
+    "no": 59,
+    "label": "No.59 (12.11)",
     "date": "2026-12-11"
   },
   "schedule": {
@@ -20,234 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "폴란드",
-      "rise": 320,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 249,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "야구",
-      "rise": 320,
-      "source": "Google Trends",
+      "keyword": "OK",
+      "rise": 163,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "AI",
-      "rise": 307,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 4,
-      "keyword": "SLL",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "아이디어",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "뉴스 모음",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "뉴스&트렌드",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 9,
       "keyword": "예고편",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 10,
-      "keyword": "Show",
+      "rank": 4,
+      "keyword": "SLL",
       "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 5,
+      "keyword": "조국",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "해봐",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
+      "keyword": "삼성 갤럭시 폴드",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 8,
+      "keyword": "제임스 네일",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 9,
+      "keyword": "인수",
+      "rise": 148,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 10,
+      "keyword": "TS트릴리온",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.58",
+    "no": "No.59",
     "date": "2026-12-11",
     "label": "12.11",
-    "title": "외국인 순유출과 주택 시장 변동 속 IT와 정책 이슈 점검",
-    "lead": "오늘 트렌드픽은 외국인 주식 순유출과 국고채 금리 하락 등 경제 지표와 함께, AI 생태계 변화, 재건축 및 청약 등 부동산 주요 소식을 함께 살펴봅니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "title": "회장에 밉보인 임원 지하주차장 근무…DL이앤씨노조 공개",
+    "lead": "2026-12-11 기준 기사 30건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘 경제·증시 부문에서는 올해 내내 외국인의 국내 주식 순유출이 이어지고 국고채 금리가 일제히 하락한 가운데, 건설업 일자리가 집계 이래 최대폭으로 감소했습니다. IT와 AI 부문에서는 엔비디아가 AI 칩 판매 대신 임대로 해외 사업 전면 개편을 추진하고, 카카오가 초경량 옴니모달 모델을 공개하는 등 기술 다변화가 나타났습니다. 부동산 시장은 강남 3구발 집값 하락세가 한강벨트로 확산될 조짐을 보이는 동시에, 서초 롯데캐슬 아트팰리스 청약과 잠실 장미아파트 재건축 참여 등 정비사업 움직임이 교차하고 있습니다.",
-      "경제·증시는 외국인의 국내 주식 1천800억달러 순유출과 국고채 3년물 장중 연 3.590% 하락 등 자본시장 지표를 먼저 확인해야 합니다. IT·AI 분야는 엔비디아의 AI 칩 임대 사업 개편과 카카오의 1.3B 옴니모달 모델 공개를 중심으로 흐름을 점검해야 합니다. 부동산·정책 분야는 서초 롯데캐슬 아트팰리스 청약 돌입과 강남 3구발 집값 하락세의 서울 전역 확산 여부를 눈여겨봐야 합니다. 사회·생활 분야는 성남시 핵심 복지정책의 예산 문제와 강금실 국정원장 후보자의 방미 추진 관련 속보를 파악해야 합니다.",
-      "실용 포인트를 살펴보면 급상승 키워드로 폴란드, 야구, AI, SLL, 아이디어가 올랐습니다. 유튜브 인기 순위에서는 엘플릭스의 《고질라 X 콩: 슈퍼노바》 예고편과 튜브김민교의 SLL 컨텐츠 등이 많은 조회수를 기록했습니다. 앱스토어에서는 생산성 카테고리의 Meta Muse와 피클, Claude 등이 상위권을 유지하고 있습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘회장에 밉보인 임원 지하주차장 근무…DL이앤씨노조 공개’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘경찰 내신냥이 인증 글 허위…실제 AI 부정행위 없었다’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘조국, 배달기사 금지 아파트 논란에 직업에 찍는 낙인’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 30건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘회장에 밉보인 임원 지하주차장 근무…DL이앤씨…’ 소식이 가장 눈에 띄고, ‘한국투자금융지주, 카디프생명 인수 계약…’도 함께 올라왔습니다. IT·AI는 ‘경찰 내신냥이 인증 글 허위…실제 AI 부정행…’ 보도와 ‘또래 여학생 9명 신체 합성…여수서 인…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘조국, 배달기사 금지 아파트 논란에 직업에 찍…’ 소식이 중심이고, ‘우오현 SM그룹 회장…여주대 신입생 전…’도 같이 볼 만합니다. 사회·생활에서는 ‘머리핀 초소형 카메라로 내신 1등급…고교생 부…’를 비롯해 ‘코바코, 한중 디지털 광고 부정 클릭…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘OK’, ‘예고편’, ‘SLL’, ‘조국’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘OK OK OK (Feat. ZICO)’ — 조회 151,492회로 가장 앞섰습니다. ‘[어벤져스: 둠스데이] 코리아 스페셜 예고편’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "외국인이 올해 내내 국내 주식을 팔아 1천800억달러가 순유출되었습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261211073000002",
+        "text": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
+        "url": "https://www.yna.co.kr/view/AKR20261211174500003",
         "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "엔비디아가 AI 칩 판매 대신 임대 방식으로 해외 사업 전면 개편을 추진합니다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
-        "source": "AI타임스"
+        "text": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+        "url": "https://www.yna.co.kr/view/AKR20261211175300063",
+        "source": "연합뉴스 사회"
       },
       {
         "label": "부동산·정책",
-        "text": "‘로또 분양’으로 꼽히는 서초 롯데캐슬 아트팰리스가 14일 청약에 돌입합니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12231766",
-        "source": "매일경제"
+        "text": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+        "url": "https://www.yna.co.kr/view/AKR20261211172600001",
+        "source": "연합뉴스 산업"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "\"소비자 디지털거래역량 4년 새 개선…고령·저소득층은 취약\"",
+        "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261210142300030"
+        "url": "https://www.yna.co.kr/view/AKR20261211174500003"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218333"
+        "title": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261211175300063"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“선시공 후분양 분상제 아파트”…‘부산 장안지구 중흥S-클래스’ 선착순 동·호 지정 계약",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12231819"
+        "title": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261211172600001"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "성남시 핵심 복지정책에 ‘빨간불’…시민 혜택 사라지나",
+        "title": "“머리핀 초소형 카메라로 내신 1등급”…고교생 부정 행위 인증글은 ‘거짓말’",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12231822"
+        "url": "https://www.mk.co.kr/news/society/12232340"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "중기부, 코엑스서 '사회연대경제 글로벌 커넥트'…해외사례 공유",
+        "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261211063100030"
+        "url": "https://www.yna.co.kr/view/AKR20261211109652008"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "외국인 올해 내내 국내 주식 팔았다…1천800억달러 순유출",
-        "body": "올해 내내 외국인의 국내 주식 순유출 규모가 1천800억달러에 달했습니다. 작년 일자리는 24만개 증가했으나 건설업은 집계 이래 최대 감소를 기록했습니다. 국고채 금리는 일제히 하락하여 3년물이 장중 연 3.590%를 나타냈습니다.",
+        "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
+        "body": "경제·증시에서는 ‘회장에 밉보인 임원 지하주차장 근무…DL이앤씨노조 공개’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘한국투자금융지주, 카디프생명 인수 계약…생명보험업 진출(종합2보)’, ‘태광산업, 케이조선 인수 포기…공동투자자 한국카본과 이견’도 함께 올라왔습니다. 연합뉴스 경제, 연합뉴스 산업 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "외국인 주식 순유출 규모 확인",
+            "text": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261211073000002"
+            "url": "https://www.yna.co.kr/view/AKR20261211174500003"
           },
           {
-            "text": "건설업 일자리 증감 추이 파악",
+            "text": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261211073200002"
+            "url": "https://www.yna.co.kr/view/AKR20261211109652008"
           },
           {
-            "text": "국고채 금리 변동 상황 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261211083200008"
+            "text": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261211167400003"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
-        "body": "엔비디아가 기존의 AI 칩 판매 방식에서 임대 방식으로 해외 사업 전면 개편을 추진합니다. 카카오는 텍스트와 이미지, 음성을 하나로 다루는 1.3B 초경량 옴니모달 모델을 공개했습니다. 지하철 역명에 AI 기업 최초로 라이너 AI가 등장하기도 했습니다.",
+        "title": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+        "body": "IT·AI에서는 ‘경찰 내신냥이 인증 글 허위…실제 AI 부정행위 없었다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘또래 여학생 9명 신체 합성…여수서 인공지능 불법 합성 10대 입건’, ‘화장품 만드는 회사 맞아?…전 직원이 AI 열공 중인 뷰티셀렉션’도 함께 올라왔습니다. 연합뉴스 사회, 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "엔비디아 사업 개편 내용 확인",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218333"
+            "text": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261211175300063"
           },
           {
-            "text": "카카오 옴니모달 모델 스펙 확인",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218324"
+            "text": "또래 여학생 9명 신체 합성…여수서 ‘인공지능 불법 합성’ 10대 입건",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12232329"
           },
           {
-            "text": "지하철 역명 AI 도입 사례 파악",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218331"
+            "text": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12232321"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "한강벨트마저 뚫렸다…강남3구發 집값 하락세, 서울 전역 번질까",
-        "body": "강남 3구에서 시작된 집값 하락세가 한강벨트로 확산 조짐을 보이고 있습니다. 서초 롯데캐슬 아트팰리스가 오는 14일 청약에 돌입하며, 현대건설은 내년 도시정비 최대어인 잠실 장미아파트 재건축에 참여합니다. 서울시는 당산동에 아이 키우기 좋은 아파트 380가구를 첫 공급합니다.",
+        "title": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+        "body": "부동산·정책에서는 ‘조국, 배달기사 금지 아파트 논란에 직업에 찍는 낙인’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘우오현 SM그룹 회장…여주대 신입생 전원 장학금’, ‘동거인 듯, 동거 아닌, 동거 같은 … 부모와 자녀를 위한 새로운 노후…’도 함께 올라왔습니다. 연합뉴스 산업, 매일경제 부동산 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "서울 전역 집값 하락세 추이 확인",
+            "text": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261211172600001"
+          },
+          {
+            "text": "우오현 SM그룹 회장…여주대 신입생 전원 장학금",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12231766"
+            "url": "https://www.mk.co.kr/news/realestate/12232270"
           },
           {
-            "text": "서초 롯데캐슬 아트팰리스 청약 일정",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12231804"
-          },
-          {
-            "text": "잠실 장미아파트 재건축 참여 현황",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261211082900003"
+            "text": "“동거인 듯, 동거 아닌, 동거 같은” … 부모와 자녀를 위한 ‘새로운 노후’의 풍경",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12232164"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "성남시 핵심 복지정책에 ‘빨간불’…시민 혜택 사라지나",
-        "body": "성남시의 핵심 복지정책에 빨간불이 켜지며 시민 혜택 축소 우려가 제기되고 있습니다. 강금실 후보자는 국정원이 미국과 정보협력 협의 중이며 취임 시 방미를 우선 추진하겠다고 밝혔습니다. 저소득층과 고령층은 소비자 디지털거래역량에서 취약한 것으로 나타났습니다.",
+        "title": "“머리핀 초소형 카메라로 내신 1등급”…고교생 부정 행위 인증글은 ‘거짓말’",
+        "body": "사회·생활에서는 ‘머리핀 초소형 카메라로 내신 1등급…고교생 부정 행위 인증글은 거짓말’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의’, ‘현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업, 조선일보 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "성남시 복지정책 변화 내용 확인",
+            "text": "“머리핀 초소형 카메라로 내신 1등급”…고교생 부정 행위 인증글은 ‘거짓말’",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12231822"
+            "url": "https://www.mk.co.kr/news/society/12232340"
           },
           {
-            "text": "국정원 미국 정보협력 속보 확인",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261211085700504"
+            "text": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261211172900017"
           },
           {
-            "text": "취약계층 디지털 거래 역량 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210142300030"
+            "text": "현대차 울산공장서 기계에 가슴 끼인 50대 관리자 의식불명",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/regional/2026/12/11/45KEJVSO2FDPTCVQ26ASGDGKA4/"
           }
         ]
       }
@@ -256,93 +256,93 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 13,
+      "count": 11,
       "items": [
         {
-          "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+          "title": "경찰 \"'내신냥이' 인증 글 허위…실제 AI 부정행위 없었다\"",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261211175300063",
           "kind": "news",
-          "time": "16분 전",
+          "time": "18분 전",
           "hot": 80
         },
         {
-          "title": "가트너 \"2027년 스마트 로봇 매출 71조...다기능 로봇이 주도\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218336",
+          "title": "또래 여학생 9명 신체 합성…여수서 ‘인공지능 불법 합성’ 10대 입건",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12232329",
           "kind": "news",
-          "time": "25분 전",
+          "time": "30분 전",
           "hot": 79
         },
         {
-          "title": "\"AI 때문에 온 불신 없애고 싶어\"…얼굴 밝힌 수능만점 박준혁군",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261211083700054",
+          "title": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12232321",
           "kind": "news",
-          "time": "26분 전",
+          "time": "38분 전",
           "hot": 78
         },
         {
-          "title": "\"다음 정차역은 '홍대입구(라이너 AI)역'\"...AI 기업 첫 지하철 역명 등장",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218331",
+          "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12232318",
           "kind": "news",
-          "time": "29분 전",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
+          "title": "\"이번 역은 라이너 AI역\"…홍대입구역에 역명 병기한다",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261211172000017",
           "kind": "news",
-          "time": "32분 전",
+          "time": "1시간 전",
           "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 10,
+      "count": 8,
       "items": [
         {
-          "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+          "title": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261211172600001",
           "kind": "news",
-          "time": "16분 전",
-          "hot": 80
-        },
-        {
-          "title": "“선시공 후분양 분상제 아파트”…‘부산 장안지구 중흥S-클래스’ 선착순 동·호 지정 계약",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12231819",
-          "kind": "news",
-          "time": "18분 전",
+          "time": "10분 전",
           "hot": 72
         },
         {
-          "title": "현대건설, 내년 도시정비 최대어 잠실 장미아파트 재건축 참여",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261211082900003",
+          "title": "우오현 SM그룹 회장…여주대 신입생 전원 장학금",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12232270",
           "kind": "news",
-          "time": "36분 전",
+          "time": "2시간 전",
           "hot": 71
         },
         {
-          "title": "“이재명 주민도 잘 부탁합니다”…청와대 입주한 李, 번호표뽑고 전입신고",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12231810",
+          "title": "“동거인 듯, 동거 아닌, 동거 같은” … 부모와 자녀를 위한 ‘새로운 노후’의 풍경",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12232164",
           "kind": "news",
-          "time": "45분 전",
+          "time": "3시간 전",
           "hot": 70
         },
         {
-          "title": "‘로또 분양’ 서초 롯데캐슬 아트팰리스 14일 청약 돌입",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12231804",
+          "title": "DL이앤씨 노조 “안전감시단 보내 퇴사 유도, 바디캠 끊기면 징계까지”",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12232085",
           "kind": "news",
-          "time": "52분 전",
+          "time": "4시간 전",
           "hot": 69
+        },
+        {
+          "title": "DL이앤씨 대표, 심야소집 사과하며 “샤힌서 대규모 손실 추가될 수도”",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12232059",
+          "kind": "news",
+          "time": "4시간 전",
+          "hot": 68
         }
       ]
     },
