@@ -30,7 +30,7 @@ SRC = ROOT / "src"
 PAGES_DIR = SRC / "pages"
 OUT_LOCAL = ROOT / "index.html"
 OUT_DOWNLOAD = WS / "downloads" / "트렌드픽_v3.html"
-SITE = "https://econature7-lab.github.io/nori-traffic-scent/"
+SITE = "https://trend.everylab.kr/"
 REPO = "econature7-lab/nori-traffic-scent"
 KST = timezone(timedelta(hours=9))
 
@@ -166,6 +166,8 @@ def page_shell(slug: str, label: str, desc: str, body: str, css: str) -> str:
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="{FAVICON}">
 <link rel="sitemap" type="application/xml" title="sitemap" href="{SITE}sitemap.xml">
+<meta name="google-adsense-account" content="ca-pub-4573835949367886">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4573835949367886" crossorigin="anonymous"></script>
 <style>
 {css}
 </style>

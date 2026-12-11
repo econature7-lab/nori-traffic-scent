@@ -1572,12 +1572,7 @@ def build_payload() -> dict:
         "youtube_mode": "api" if os.environ.get("YOUTUBE_API_KEY", "").strip() else "channel-rss",
         "site": {
             "repo": os.environ.get("GITHUB_REPOSITORY", "").strip() or "econature7-lab/nori-traffic-scent",
-            "pages_url": (("https://" + os.environ.get("GITHUB_REPOSITORY", "econature7-lab/nori-traffic-scent")
-                           .split("/")[0].lower() + ".github.io/"
-                           + os.environ.get("GITHUB_REPOSITORY", "econature7-lab/nori-traffic-scent")
-                           .split("/")[-1] + "/")
-                          if os.environ.get("GITHUB_REPOSITORY", "").strip()
-                          else "https://econature7-lab.github.io/nori-traffic-scent/"),
+            "pages_url": "https://trend.everylab.kr/",   # 자체 도메인 (GitHub Pages 커스텀 도메인)
         },
         "posts": posts,
         "news": news,

@@ -36,7 +36,7 @@
     },
     preview: false,               // true 면 광고 ID 없이도 자리 미리보기
     // 쿠팡 배너를 못 불러왔을 때(광고차단·차단 응답) 빈 자리 대신 보여줄 안내
-    fallback: { label: '무료 웹앱 4종 보기', href: 'https://econature7-lab.github.io/nori-apps/' }
+    fallback: { label: '무료 웹앱 4종 보기', href: 'https://everylab.kr/' }
   };
 
   /* ------------------------------------------------------------------
@@ -58,7 +58,7 @@
     // '상품명 또는 키워드': 'https://link.coupang.com/a/단축코드',
   };
 
-  var SITE_URL = 'https://econature7-lab.github.io/nori-traffic-scent/';
+  var SITE_URL = 'https://trend.everylab.kr/';
 
   /* ------------------------------ 유틸 ------------------------------ */
   var $ = function (s, el) { return (el || document).querySelector(s); };
