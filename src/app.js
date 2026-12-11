@@ -36,7 +36,7 @@
     },
     preview: false,               // true 면 광고 ID 없이도 자리 미리보기
     // 쿠팡 배너를 못 불러왔을 때(광고차단·차단 응답) 빈 자리 대신 보여줄 안내
-    fallback: { label: '무료 웹앱 4종 보기', href: 'https://everylab.kr/' }
+    fallback: { label: '무료 웹앱 모음 보기', href: 'https://everylab.kr/' }
   };
 
   /* ------------------------------------------------------------------
