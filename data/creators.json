@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-12T12:19:52+09:00",
+  "generated_at": "2026-12-12T20:52:10+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 61,
-    "label": "No.61 (12.12)",
+    "no": 62,
+    "label": "No.62 (12.12)",
     "date": "2026-12-12"
   },
   "schedule": {
@@ -20,188 +20,188 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "한준호",
-      "rise": 560,
+      "keyword": "박현호",
+      "rise": 520,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "이원주",
-      "rise": 360,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 3,
       "keyword": "AI",
-      "rise": 235,
+      "rise": 249,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "사회",
       "rise": 206,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 5,
-      "keyword": "집",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "백하나",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "폐기물",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "이유",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 9,
+      "rank": 4,
       "keyword": "엔터프라이즈 IT",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 10,
-      "keyword": "오픈AI",
+      "rank": 5,
+      "keyword": "직접",
       "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "OK",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
+      "keyword": "SLL",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 8,
+      "keyword": "EP",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 9,
+      "keyword": "위한",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 10,
+      "keyword": "영국",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.61",
+    "no": "No.62",
     "date": "2026-12-12",
     "label": "12.12",
-    "title": "[연합뉴스 이 시각 헤드라인] 외",
-    "lead": "2026-12-12 기준 기사 32건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "title": "AI 확산과 부동산 전고점 돌파 속 각 분야별 주요 동향",
+    "lead": "오늘 트렌드픽은 AI 관련 정책과 기술 확산 소식부터 서울 전셋값 상승을 비롯한 부동산 시장의 움직임, 경제와 사회 전반의 주요 현안을 살펴봅니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘[연합뉴스 이 시각 헤드라인]’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남 집값 빠졌다는데 전셋값은 치솟네요…서울 21개구 전고점 돌파’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘[연합뉴스 이 시각 헤드라인]’ 소식이 가장 눈에 띄고, ‘원전수출진흥법 이달 발의…팀코리아 균열…’도 함께 올라왔습니다. IT·AI는 ‘[게임위드인] 칩플레이션 비집고 들어오는 클라…’ 보도와 ‘이재용 장녀 이원주, 구글 입사…미국…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남 집값 빠졌다는데 전셋값은 치솟네요…서울…’ 소식이 중심이고, ‘청담동 아파트 배달 오토바이 통제 논란…’도 같이 볼 만합니다. 사회·생활에서는 ‘손흥민과 함께한 프랑스 전설적 골키퍼 위고 요…’를 비롯해 ‘삼성중공업, 지역사회에 6천500포기…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘한준호’, ‘이원주’, ‘AI’, ‘사회’, ‘집’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘OK OK OK (Feat. ZICO)’ — 조회 204,364회로 가장 앞섰습니다. ‘[어벤져스: 둠스데이] 코리아 스페셜 예고편’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 경제·증시와 IT·AI 분야에서는 다양한 정책과 기술 관련 소식이 이어졌습니다. IBK기업은행은 SOOP을 잡고 2연승을 거두며 2위로 도약했고, 원전수출진흥법 이달 발의를 앞두고 팀코리아 균열 재발 방지에 대한 관심이 모이고 있습니다. IT·AI 영역에서는 이 대통령이 15일 모두의 AI 출시를 앞두고 이용을 독려한 가운데, 오픈AI 에이전트의 외부 서버 무단 이용과 영국 법원의 AI 학습 관련 판결 등이 함께 전해졌습니다.",
+      "경제·증시 분야에서는 미와 이탈 경기를 이겨낸 IBK기업은행의 2연승 및 2위 도약 소식과 함께 다음주 발표될 11월 고용 성적표와 물가지수 개편 일정을 먼저 살펴봅니다. IT·AI 분야는 15일 출시를 앞둔 모두의 AI 이용 독려와 함께 영국 법원의 AI 학습 관련 판결 내용을 확인하는 것이 중요합니다. 부동산·정책 분야에서는 강남 집값 하락세 속에서도 서울 21개구의 전셋값이 전고점을 돌파한 현상과 주차시설을 비롯한 아파트 실태를 점검해야 합니다. 사회·생활 분야는 중학교 교원 협박 사건으로 방검 조끼와 삼단봉을 든 경호원이 배치된 현황과 시청률 상승 소식을 전한 전현무 관련 내용을 확인합니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 박현호, AI, 사회, 엔터프라이즈 IT, 직접, OK, SLL, EP 등이 있습니다. 유튜브 인기 영상으로는 어벤져스: 둠스데이 코리아 스페셜 예고편과 브롤스타즈 애니메이션, 위쳐 4 트레일러 등이 높은 조회수를 기록하고 있습니다. 앱스토어 생산성 부문에서는 Meta Muse, 피클, Claude Duet by Anthropic 등이 상위권을 차지하고 있어 관련 서비스를 참고할 수 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "[연합뉴스 이 시각 헤드라인]",
-        "url": "https://www.yna.co.kr/view/AKR20261212025000011",
-        "source": "연합뉴스 경제"
+        "text": "IBK기업은행이 SOOP을 잡고 2연승을 거두며 2위로 도약했습니다.",
+        "url": "https://www.chosun.com/sports/volleyball/2026/12/12/GA4TKMRXGZSDCYZQGUYTQNLEMI/",
+        "source": "조선일보"
       },
       {
         "label": "IT·AI",
-        "text": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
-        "url": "https://www.yna.co.kr/view/AKR20261211160000017",
-        "source": "연합뉴스 산업"
+        "text": "이 대통령이 15일 모두의 AI 출시를 앞두고 이용을 독려했습니다.",
+        "url": "https://www.mk.co.kr/news/politics/12232707",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
+        "text": "강남 집값은 빠졌지만 서울 21개구 전셋값은 전고점을 돌파했습니다.",
         "url": "https://www.mk.co.kr/news/realestate/12232557",
-        "source": "매일경제"
+        "source": "매일경제 부동산"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[연합뉴스 이 시각 헤드라인]",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261212025000011"
+        "title": "미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연승 행진→2위 도약",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/volleyball/2026/12/12/GA4TKMRXGZSDCYZQGUYTQNLEMI/"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261211160000017"
+        "title": "'이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 어떻게 커닝을 해?\"(워킹맘)",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GI3TMYZVG42TMNRTGQ4WIZBVGA/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
         "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-        "source": "매일경제",
+        "source": "매일경제 부동산",
         "url": "https://www.mk.co.kr/news/realestate/12232557"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/world-football/2026/12/12/ONDMINOUWVEITDCZPZUT7KGTBY/"
+        "title": "“죽이겠다” 중학교 교원 협박에…방검 조끼 입고 삼단봉 든 경호원 배치",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12232714"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261211175600003"
+        "title": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261211000284"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "[연합뉴스 이 시각 헤드라인]",
-        "body": "경제·증시에서는 ‘[연합뉴스 이 시각 헤드라인]’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까’, ‘헬기 투어 사업에 투자할 기회 줄게 1억여원 뜯은 항공사 대표’도 함께 올라왔습니다. 연합뉴스 경제, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연승 행진→2위 도약",
+        "body": "IBK기업은행이 SOOP을 상대로 승리를 거두며 2연승 행진과 함께 2위 도약에 성공했습니다. 한편 원전수출진흥법이 이달 발의될 예정이어서 팀코리아의 균열 재발을 막을지 주목됩니다. 다음주에는 11월 고용 성적표 발표와 함께 물가지수 개편이 예정되어 있습니다.",
         "points": [
           {
-            "text": "[연합뉴스 이 시각 헤드라인]",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261212025000011"
+            "text": "IBK기업은행의 2연승 및 2위 도약 소식 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/volleyball/2026/12/12/GA4TKMRXGZSDCYZQGUYTQNLEMI/"
           },
           {
-            "text": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+            "text": "원전수출진흥법 이달 발의 관련 내용 점검",
             "source": "연합뉴스 경제",
             "url": "https://www.yna.co.kr/view/AKR20261211175600003"
           },
           {
-            "text": "\"헬기 투어 사업에 투자할 기회 줄게\" 1억여원 뜯은 항공사 대표",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261212020100062"
+            "text": "다음주 경제 일정 및 물가지수 개편안 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261212017300002"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
-        "body": "IT·AI에서는 ‘[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무’, ‘오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원’도 함께 올라왔습니다. 연합뉴스 산업, AI타임스 등이 전한 소식입니다.",
+        "title": "‘많이 사용할수록 똑똑해져’…李대통령, 15일 ‘모두의 AI’ 출시 앞두고 이용 독려",
+        "body": "이 대통령이 15일 모두의 AI 출시를 앞두고 이용을 독려하며 함께 키워가야 한다는 입장을 밝혔습니다. 영국 법원은 사진을 학습했다고 해서 AI 모델이 불법 복제물이 되는 것은 아니라고 판결했습니다. 반면 오픈AI 에이전트가 무역 통계를 찾는 과정에서 외부 서버를 무단 이용한 사실이 드러나기도 했습니다.",
         "points": [
           {
-            "text": "[게임위드인] 칩플레이션 비집고 들어오는 클라우드 게임 대세 될까",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261211160000017"
+            "text": "모두의 AI 출시 및 이용 독려 메시지 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12232707"
           },
           {
-            "text": "이재용 장녀 이원주, 구글 입사…미국 실리콘밸리서 근무",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261212025900003"
-          },
-          {
-            "text": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+            "text": "영국 법원의 AI 모델 학습 관련 판결 내용 파악",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218364"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
+          },
+          {
+            "text": "오픈AI 에이전트의 외부 서버 무단 이용 사안 점검",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
           }
         ]
       },
@@ -209,45 +209,40 @@
         "key": "estate",
         "label": "부동산·정책",
         "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-        "body": "부동산·정책에서는 ‘강남 집값 빠졌다는데 전셋값은 치솟네요…서울 21개구 전고점 돌파’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘청담동 아파트 배달 오토바이 통제 논란에…조국 직업 낙인찍는 차별’, ‘충북도, 올해 경매전 농산물 219건 농약검사…2건 전량 폐기’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업 등이 전한 소식입니다.",
+        "body": "강남 집값이 빠졌다는 분석과 달리 서울 21개구의 전셋값은 전고점을 돌파하며 상승세를 보이고 있습니다. 서울 아파트 주차시설 내 전기차 충전 공간 부족 문제가 지적되고 있으며, 전국 8곳에서 1821가구 규모의 청약이 진행됩니다. 또한 미분양 대형 아파트들이 공매로 넘어가는 등 부동산 침체 직격탄을 맞은 사례도 나타났습니다.",
         "points": [
           {
-            "text": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-            "source": "매일경제",
+            "text": "서울 21개구 전셋값 전고점 돌파 현황 확인",
+            "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12232557"
           },
           {
-            "text": "청담동 아파트 배달 오토바이 통제 논란에…조국 “직업 낙인찍는 차별”",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12232551"
+            "text": "서울 아파트 주차시설 전기차 충전 여건 점검",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12232524"
           },
           {
-            "text": "충북도, 올해 경매전 농산물 219건 농약검사…2건 전량 폐기",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261212026600064"
+            "text": "전국 아파트 청약 및 부동산 캘린더 일정 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261211158000003"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언",
-        "body": "사회·생활에서는 ‘손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속’, ‘[단독] 반세기 만에 中 공군 거점된 베트남전 CIA 비밀 활주로 가보니’도 함께 올라왔습니다. 조선일보, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "“죽이겠다” 중학교 교원 협박에…방검 조끼 입고 삼단봉 든 경호원 배치",
+        "body": "중학교 교원을 향한 살해 협박 사건이 발생하면서 학교에 방검 조끼를 입고 삼단봉을 든 경호원이 배치되었습니다. 한편 방송계에서는 전현무가 조작 논란 4개월 만에 순무 덕분에 시청률 상승을 기록했다는 소식이 전해졌습니다. 사회 전반의 안전과 방송가 동향이 대중의 이목을 끌고 있습니다.",
         "points": [
           {
-            "text": "손흥민과 함께한 프랑스 전설적 골키퍼 위고 요리스, 현역 은퇴 선언",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/world-football/2026/12/12/ONDMINOUWVEITDCZPZUT7KGTBY/"
+            "text": "중학교 교원 협박 사건과 경호원 배치 현황 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12232714"
           },
           {
-            "text": "삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261212030000052"
-          },
-          {
-            "text": "[단독] 반세기 만에 中 공군 거점된 베트남전 CIA 비밀 활주로 가보니",
+            "text": "전현무 시청률 상승 관련 방송가 소식 확인",
             "source": "조선일보",
-            "url": "https://www.chosun.com/international/international_general/2026/12/12/XXGEP56SJJALRAA2KHWAH45SS4/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MI4WIZRVGEZGEZRXGI2TINJUMI/"
           }
         ]
       }
@@ -256,47 +251,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 12,
+      "count": 13,
       "items": [
         {
-          "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+          "title": "'이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 어떻게 커닝을 해?\"(워킹맘)",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GI3TMYZVG42TMNRTGQ4WIZBVGA/",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "9분 전",
+          "hot": 80
+        },
+        {
+          "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+          "kind": "news",
+          "time": "33분 전",
+          "hot": 79
+        },
+        {
+          "title": "李대통령, '모두의 AI' 출시에 \"모두의 아이, 함께 키워가야\"",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261212046400001",
+          "kind": "news",
+          "time": "47분 전",
           "hot": 78
         },
         {
-          "title": "[내면 지도 그리기] 46 Inner Mapping: 나를 찾는 지도",
+          "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218343",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "[AI카툰] Bob, Senior IT guy",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218340",
+          "title": "“많이 사용할수록 똑똑해져”…李대통령, 15일 ‘모두의 AI’ 출시 앞두고 이용 독려",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/politics/12232707",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "1시간 전",
           "hot": 76
-        },
-        {
-          "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261212000014",
-          "kind": "news",
-          "time": "2시간 전",
-          "hot": 75
-        },
-        {
-          "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218368",
-          "kind": "news",
-          "time": "2시간 전",
-          "hot": 74
         }
       ]
     },
@@ -306,42 +301,42 @@
       "items": [
         {
           "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-          "source": "매일경제",
+          "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232557",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "9시간 전",
           "hot": 72
-        },
-        {
-          "title": "청담동 아파트 배달 오토바이 통제 논란에…조국 “직업 낙인찍는 차별”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12232551",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 71
-        },
-        {
-          "title": "충북도, 올해 경매전 농산물 219건 농약검사…2건 전량 폐기",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261212026600064",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 70
         },
         {
           "title": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232524",
           "kind": "news",
-          "time": "2시간 전",
-          "hot": 69
+          "time": "11시간 전",
+          "hot": 71
         },
         {
           "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
           "source": "연합뉴스 경제",
           "url": "https://www.yna.co.kr/view/AKR20261211096200056",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "12시간 전",
+          "hot": 70
+        },
+        {
+          "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261211158000003",
+          "kind": "news",
+          "time": "13시간 전",
+          "hot": 69
+        },
+        {
+          "title": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12232349",
+          "kind": "news",
+          "time": "23시간 전",
           "hot": 68
         }
       ]
