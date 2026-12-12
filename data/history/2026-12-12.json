@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-12",
+  "issue": {
+    "no": 60,
+    "label": "No.60 (12.12)",
+    "date": "2026-12-12"
+  },
+  "generated_at": "2026-12-12T10:07:50+09:00",
+  "brief": {
+    "no": "No.60",
+    "date": "2026-12-12",
+    "label": "12.12",
+    "weekday": "토",
+    "title": "합병 무산에 주가 급락한 테슬라…이번엔 ‘오토파일럿 사망’ 소 · 오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원 · “전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 ",
+    "lead": "IT·AI에서는 '오픈AI, 중국 본토 첫 자회사 설립…AI 기기…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“전기차 좋대서 샀는데 충전할 곳이…” 서울…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "합병 무산에 주가 급락한 테슬라…이번엔 ‘오토파일럿 사망’ 소송",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/12/GEZWINLBGNSTKMZYGM4TQNJWG4/",
+        "img": "https://www.chosun.com/resizer/v2/GU3DIOLDMVQTIYRYMM3TOMBVGQ.jpg?auth=9274d76b14898ad31aa166aed948a708621eeaa3e7e01ad8b5d783e54dfdddc0&smart=true&width=4000&height=2665"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+        "img": "https://cdn.aitimes.com/news/photo/202612/218364_222933_5016.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/realestate/12232524",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261130.977b13e2ce4d44529600095fd94da377_R.png"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12232534",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261211.999c63b3fd2e4577809a09b9012ed7ac_R.png"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12232525",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.eebe62e1ca6949e69bcccc4a6a0d1359_R.png"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "합병 무산에 주가 급락한 테슬라…이번엔 ‘오토파일럿 사망’ 소송",
+        "body": "조선일보·매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 합병 무산에 주가 급락한 테슬라…이번엔 ‘오토파일럿 사망’ 소송 이어서 '“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”', '원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "합병 무산에 주가 급락한 테슬라…이번엔 ‘오토파일럿 사망’ 소송",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/12/GEZWINLBGNSTKMZYGM4TQNJWG4/"
+          },
+          {
+            "text": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12232525"
+          },
+          {
+            "text": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261211175600003"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+        "body": "AI타임스 등이 전한 IT·AI 흐름입니다. 오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원 이어서 '[내면 지도 그리기] 46 Inner Mapping: 나를 찾는 지도', '[AI카툰] Bob, Senior IT guy'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218364"
+          },
+          {
+            "text": "[내면 지도 그리기] 46 Inner Mapping: 나를 찾는 지도",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218343"
+          },
+          {
+            "text": "[AI카툰] Bob, Senior IT guy",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218340"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
+        "body": "매일경제·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. “전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니 이어서 '[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행', '[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12232524"
+          },
+          {
+            "text": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261211096200056"
+          },
+          {
+            "text": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261211158000003"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+        "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. “산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은? 이어서 '푸틴 이어 젤렌스키도 연말연시 휴전 동의… “전쟁 멈출 좋은 기회”', '올해도 미루셨나요?…팝핀현준·송지효·이정·윤도현, 건강검진 한 번이 살렸'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12232534"
+          },
+          {
+            "text": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… “전쟁 멈출 좋은 기회”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/12/R72CAFMX4FE75HFB7N5HSQ22WI/"
+          },
+          {
+            "text": "올해도 미루셨나요?…팝핀현준·송지효·이정·윤도현, 건강검진 한 번이 살렸다 [헬스타클럽]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/culture/12228549"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+        "body": "매일경제 부동산에서 '“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은' 글이 올라왔습니다. 연합뉴스 정치에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12232349"
+          },
+          {
+            "text": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261211172600001"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+        "body": "AI타임스에서 '미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218368"
+          },
+          {
+            "text": "정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218326"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 34,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 26.8
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 235,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218364_222933_5016.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "고현정",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdEh1F801NWTk_q_7DLOk2dg7JNArClV8TGz7fbq7SkgBFEkUevB4LuPoZuA0",
+      "src": "Google Trends"
+    },
+    {
+      "k": "엔터프라이즈 IT",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "OK",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/TQLVa3iVtTw/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "SLL",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/whrfEucMB9I/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "상장",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQipL2_cXpSik_GC4YFi11Dcs7DRg4lJh3Mq2Z8dQBaTWcULrv7VmzKaC_7CVc",
+      "src": "Google Trends"
+    },
+    {
+      "k": "트럼프",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.eebe62e1ca6949e69bcccc4a6a0d1359_R.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "연준",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.eebe62e1ca6949e69bcccc4a6a0d1359_R.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "기회",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2018/07/18/04/C0A8CA3C00000164AAC1A53100063406_P2.jpeg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "크림",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211077000030_02_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
