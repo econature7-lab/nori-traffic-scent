@@ -1,58 +1,58 @@
 {
   "date": "2026-12-13",
   "issue": {
-    "no": 63,
-    "label": "No.63 (12.13)",
+    "no": 64,
+    "label": "No.64 (12.13)",
     "date": "2026-12-13"
   },
-  "generated_at": "2026-12-13T10:08:13+09:00",
+  "generated_at": "2026-12-13T10:59:39+09:00",
   "brief": {
-    "no": "No.63",
+    "no": "No.64",
     "date": "2026-12-13",
     "label": "12.13",
     "weekday": "일",
-    "title": "11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외  · SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과 · 李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치”",
-    "lead": "IT·AI에서는 'SKT '초개인화' AI 추천 기술, 국제학회서…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '李 “불법 부동산 투기 대응 ‘상설 전담기구…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추 · LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술  · “초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사",
+    "lead": "IT·AI에서는 'LG전자, TV 아트 콘텐츠 5000개 돌파… …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“초등생 자녀 어른 돼야 탈 노선만 잔뜩”……' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 목표치 줄하향",
+        "title": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
         "source": "조선일보",
-        "url": "https://www.chosun.com/economy/money/2026/12/13/QI4LYAXT5FFNLDZ75AFKDX2RFE/",
-        "img": "https://www.chosun.com/resizer/v2/KCTJWC2LNVC4PMYC2MFL4EVAR4.JPG?auth=4be2f57de8d3b6c3efc97a6fff0d86c77711b439fe985e24767d14d7b0663683&smart=true&width=2873&height=1551"
+        "url": "https://www.chosun.com/international/international_general/2026/12/13/MZSGENTBGA2TGMJWMEZDAZJRME/",
+        "img": "https://image.chosun.com/thumb_meta.png"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261213014800017",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213014800017_01_i_P2.jpg"
+        "title": "LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술 35점 추가",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/13/GEYTONLBGM3DIMZQGZSGGZLEMU/",
+        "img": "https://image.chosun.com/thumb_meta.png"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/economy_general/2026/12/13/MM2GCOBVHA2TIMZSMVSTGMRUHA/",
-        "img": "https://www.chosun.com/resizer/v2/NDRCBRDDKFDOREF4VBVV6JBUZA.JPG?auth=6f0c6bf33922fdfc2ccfd2bdee0677d8f514e6168e5c5026f7667b38c3190e2e&smart=true&width=4108&height=2311"
+        "title": "“초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사람들 ‘부글부글’",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12232734",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261211.cd1f6c2f2fb34b0fa9c78216982fda4b_R.png"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
+        "title": "한준호, 이번엔 유흥업소 동영상설까지…韓 “사실무근, 책임 묻겠다”",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12232786",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.43d6c7e8d3d645dba869c0c16cc7496c_R.png"
+        "url": "https://www.mk.co.kr/news/politics/12232801",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/13/rcv.YNA.20261210.PYH2026121009060001300_R.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "현대홈쇼핑, 태국서 K뷰티 행사…\"수출 상담 442만달러 성과\"",
+        "title": "[연합뉴스 이 시각 헤드라인]",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261213014500030",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213014500030_01_i_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261213017400011",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024440001300_P2.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 목표치 줄하향",
-        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 목표치 줄하향 이어서 '현대홈쇼핑, 태국서 K뷰티 행사…\"수출 상담 442만달러 성과\"', '현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약'도 함께 다뤄졌습니다.",
+        "title": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
+        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급 이어서 '[연합뉴스 이 시각 헤드라인]', '[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 목표치 줄하향",
+            "text": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
             "source": "조선일보",
-            "url": "https://www.chosun.com/economy/money/2026/12/13/QI4LYAXT5FFNLDZ75AFKDX2RFE/"
+            "url": "https://www.chosun.com/international/international_general/2026/12/13/MZSGENTBGA2TGMJWMEZDAZJRME/"
           },
           {
-            "text": "현대홈쇼핑, 태국서 K뷰티 행사…\"수출 상담 442만달러 성과\"",
+            "text": "[연합뉴스 이 시각 헤드라인]",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261213014500030"
+            "url": "https://www.yna.co.kr/view/AKR20261213017400011"
           },
           {
-            "text": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
+            "text": "[경제스냅] 재경부, 서울대·한국외대서 KSP 혁신 논의",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261213014300003"
+            "url": "https://www.yna.co.kr/view/AKR20261213017500002"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과",
-        "body": "연합뉴스 산업·연합뉴스 경제·전자신문 등이 전한 IT·AI 흐름입니다. SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과 이어서 '키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개', '미래와소프트웨어 AI 꿈찾기 캠프, 울산서 성료…'찾아가는 AI 초·중학'도 함께 다뤄졌습니다.",
+        "title": "LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술 35점 추가",
+        "body": "조선일보·매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술 35점 추가 이어서 'SKT 초개인화 AI, 국제학회 잇단 채택', '구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261213014800017"
+            "text": "LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술 35점 추가",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/13/GEYTONLBGM3DIMZQGZSGGZLEMU/"
           },
           {
-            "text": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261213013000003"
+            "text": "SKT 초개인화 AI, 국제학회 잇단 채택",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12232794"
           },
           {
-            "text": "미래와소프트웨어 AI 꿈찾기 캠프, 울산서 성료…'찾아가는 AI 초·중학생 진로 캠프'로 자리매김",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261213000005"
+            "text": "구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218385"
           }
         ]
       },
@@ -113,57 +113,14 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치”",
-        "body": "조선일보·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치” 이어서 '법원 \"지주택 일반분양자 입주지연 피해, 조합이 책임져야\"', '“초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사람들 ‘부글'도 함께 다뤄졌습니다.",
+        "title": "“초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사람들 ‘부글부글’",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사람들 ‘부글부글’ 이어서 '“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파', '“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니'도 함께 다뤄졌습니다.",
         "points": [
-          {
-            "text": "李 “불법 부동산 투기 대응 ‘상설 전담기구’ 설치”",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/economy_general/2026/12/13/MM2GCOBVHA2TIMZSMVSTGMRUHA/"
-          },
-          {
-            "text": "법원 \"지주택 일반분양자 입주지연 피해, 조합이 책임져야\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261210175000054"
-          },
           {
             "text": "“초등생 자녀 어른 돼야 탈 노선만 잔뜩”…GTX 기다리던 사람들 ‘부글부글’",
             "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12232734"
-          }
-        ]
-      },
-      {
-        "key": "사회·생활",
-        "label": "사회·생활",
-        "emoji": "📰",
-        "title": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
-        "body": "매일경제·연합뉴스 사회·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. 국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다” 이어서 '동해남부먼바다 풍랑주의보', '한미약품 차기 대표 이르면 이번주 결정…'신약통' 최인영 유력'도 함께 다뤄졌습니다.",
-        "points": [
-          {
-            "text": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12232786"
           },
-          {
-            "text": "동해남부먼바다 풍랑주의보",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261213016900527"
-          },
-          {
-            "text": "한미약품 차기 대표 이르면 이번주 결정…'신약통' 최인영 유력",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261213000400017"
-          }
-        ]
-      },
-      {
-        "key": "estate",
-        "label": "부동산·경매",
-        "emoji": "🏢",
-        "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-        "body": "매일경제 부동산에서 '“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
           {
             "text": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
             "source": "매일경제 부동산",
@@ -177,21 +134,59 @@
         ]
       },
       {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "한준호, 이번엔 유흥업소 동영상설까지…韓 “사실무근, 책임 묻겠다”",
+        "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. 한준호, 이번엔 유흥업소 동영상설까지…韓 “사실무근, 책임 묻겠다” 이어서 '“젊은 애가 뭐가 힘들다고” 핀잔…청년이 노인보다 1.5배 피로했다', '“한라산 설경 여행, 눈꽃버스 이용하세요”'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "한준호, 이번엔 유흥업소 동영상설까지…韓 “사실무근, 책임 묻겠다”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12232801"
+          },
+          {
+            "text": "“젊은 애가 뭐가 힘들다고” 핀잔…청년이 노인보다 1.5배 피로했다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12232800"
+          },
+          {
+            "text": "“한라산 설경 여행, 눈꽃버스 이용하세요”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/regional/2026/12/13/74CJ7SMJ6ZETPMFPBLCLKBNPEI/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+        "body": "매일경제 부동산에서 '“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12232349"
+          }
+        ]
+      },
+      {
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "LG디스플레이, 표정 짓고 눈 맞추는 ‘로봇 얼굴’ 개발… CES 2027 혁신상",
-        "body": "조선일보에서 'LG디스플레이, 표정 짓고 눈 맞추는 ‘로봇 얼굴’ 개발… CES 2027 혁신상' 글이 올라왔습니다. 조선일보에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "심정은, 20일 결혼한다..\"AI 아님·남자 대역 배우 아님\" 폭소",
+        "body": "조선일보에서 '심정은, 20일 결혼한다..\"AI 아님·남자 대역 배우 아님\" 폭소' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "LG디스플레이, 표정 짓고 눈 맞추는 ‘로봇 얼굴’ 개발… CES 2027 혁신상",
+            "text": "심정은, 20일 결혼한다..\"AI 아님·남자 대역 배우 아님\" 폭소",
             "source": "조선일보",
-            "url": "https://www.chosun.com/economy/tech_it/2026/12/13/GNRTGMDEMVSDQNRSHBSGMMTGGM/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/13/HEZWMMRZGZSTEYTDME3TQYZWMY/"
           },
           {
-            "text": "반도체 수출 덕에… 美 달러 강세에도 원·달러 환율 하락세",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/economy_general/2026/12/13/GQYDOMJUGRTGCM3GGU4GGMRZMI/"
+            "text": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218383"
           }
         ]
       }
@@ -200,18 +195,18 @@
     "past": []
   },
   "stats": {
-    "sources": 33,
+    "sources": 34,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 34.0
+    "elapsed_sec": 33.2
   },
   "ranks": [
     {
       "k": "AI",
-      "r": 220,
+      "r": 235,
       "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213014800017_01_i_P2.jpg",
+      "img": "https://image.chosun.com/thumb_meta.png",
       "src": "트렌드픽 수집"
     },
     {
@@ -222,11 +217,11 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "불",
-      "r": 168,
+      "k": "오픈AI",
+      "r": 163,
       "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi0Gb_6ApCkc-_TyxkSPYgd0FlweIyvalQj3reEDj-xQvi4y2yPTVphe4LRC4",
-      "src": "Google Trends"
+      "img": "https://cdn.aitimes.com/news/photo/202612/218383_222966_2510.jpg",
+      "src": "트렌드픽 수집"
     },
     {
       "k": "OK",
@@ -236,45 +231,45 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "노화",
-      "r": 160,
+      "k": "그냥",
+      "r": 163,
       "url": "",
-      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrtRlkJTZjJLEy4iL0e9_uC03vqZYMCmCiD1PZX1ZdNRc1gC1dGbaSbwWtGKs",
-      "src": "Google Trends"
-    },
-    {
-      "k": "치어리더",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMj-sQbxUGy2knBky1Y4qHC5-D41Ry4Q6vxftlGdtvCIf8cVt0MCM42ZBFTuk",
-      "src": "Google Trends"
-    },
-    {
-      "k": "수출",
-      "r": 148,
-      "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213014500030_01_i_P2.jpg",
+      "img": "https://i.ytimg.com/vi/KmC95Qn_HQU/hqdefault.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "개발",
-      "r": 148,
+      "k": "보안",
+      "r": 163,
       "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213013400005_01_i_P2.jpg",
+      "img": "https://social.news.hada.io/topic/38882/p5da85644a09d5d2a0543ce7004607b6",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "추천",
+      "k": "공식",
       "r": 148,
       "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213014800017_01_i_P2.jpg",
+      "img": "https://image.chosun.com/thumb_meta.png",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "캠프",
+      "k": "5배",
       "r": 148,
       "url": "",
-      "img": "https://img.etnews.com/news/article/2026/12/12/news-p.v1.20261212.01278f7ed90645cfb70d97ed631de3a1_P1.jpg",
+      "img": "https://www.chosun.com/resizer/v2/KCTJWC2LNVC4PMYC2MFL4EVAR4.JPG?auth=4be2f57de8d3b6c3efc97a6fff0d86c77711b439fe985e24767d14d7b0663683&smart=true&width=2873&height=1551",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "아님",
+      "r": 148,
+      "url": "",
+      "img": "https://image.chosun.com/thumb_meta.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "SKT",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.1c8514abfebc48e1adfcab9cf5e94619_R.png",
       "src": "트렌드픽 수집"
     }
   ]
