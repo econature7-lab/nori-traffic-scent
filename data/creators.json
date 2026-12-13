@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-13T18:41:39+09:00",
+  "generated_at": "2026-12-14T04:15:06+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 65,
-    "label": "No.65 (12.13)",
-    "date": "2026-12-13"
+    "no": 66,
+    "label": "No.66 (12.14)",
+    "date": "2026-12-14"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,99 +20,99 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "밴쿠버 화이트캡스 fc 대 세인트루이스 시티 sc ",
-      "rise": 440,
+      "keyword": "호펜하임 대 바이에른",
+      "rise": 240,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
       "keyword": "AI",
-      "rise": 235,
+      "rise": 220,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "엔터프라이즈 IT",
-      "rise": 177,
-      "source": "트렌드픽 수집",
+      "keyword": "실버팰리스",
+      "rise": 200,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "Special Post",
+      "keyword": "이유",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "OK",
-      "rise": 163,
+      "keyword": "AI 에이전트",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "넘어",
-      "rise": 148,
+      "keyword": "Special Post",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
       "keyword": "수출",
-      "rise": 148,
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "이달",
-      "rise": 148,
+      "keyword": "OK",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "확대",
+      "keyword": "중국",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "사람",
+      "keyword": "데이터센터",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.65",
-    "date": "2026-12-13",
-    "label": "12.13",
-    "title": "[단독] 경제정책, 성장 넘어 국민행복으로 외",
-    "lead": "2026-12-13 기준 기사 31건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "no": "No.66",
+    "date": "2026-12-14",
+    "label": "12.14",
+    "title": "오늘의 트렌드픽 브리프 경제와 기술 그리고 사회 전반의 주요 소식",
+    "lead": "오늘 트렌드 큐레이션에서는 경제·증시와 IT·AI 분야의 핵심 쟁점부터 부동산 시장의 동향과 사회적 이슈까지 다양한 소식을 살펴봅니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘[단독] 경제정책, 성장 넘어 국민행복으로’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘한강벨트 꿈 포기하는 4050 … 마·용·성 매수 3분의 1 토막’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘[단독] 경제정책, 성장 넘어 국민행복으로’ 소식이 가장 눈에 띄고, ‘국민의힘 경남도당 부산·경남은행 합병반…’도 함께 올라왔습니다. IT·AI는 ‘[매플 인뎁스] AI 쓰면 사람 늘린다고? 월…’ 보도와 ‘12시간 만에 3D 게임 제작...GP…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘한강벨트 꿈 포기하는 4050 … 마·용·성…’ 소식이 중심이고, ‘8억대 서초 역세권 후분양…이번주 전국…’도 같이 볼 만합니다. 사회·생활에서는 ‘50만원짜리 수술, 2천만원 뻥튀기…양심불량에…’를 비롯해 ‘안세영 눈물, 선배들이 갚아주네서승재-…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘밴쿠버 화이트캡스 fc 대 세인트루이스 시티 sc’, ‘AI’, ‘엔터프라이즈 IT’, ‘Special Post’, ‘OK’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Unprepared Breakup’ — 조회 48,782회로 가장 앞섰습니다. ‘[어벤져스: 둠스데이] 코리아 스페셜 예고편’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘의 트렌드픽에서는 경제와 기술, 그리고 부동산 및 사회 전반의 주요 움직임을 집중적으로 짚어봅니다. 경제·증시 분야에서는 미 무역대표의 발언과 韓증시 관련 소식이 전해졌고, IT·AI 분야에서는 9조 달러 규모의 인프라 투자와 데이터센터 관련 소식이 주목받았습니다. 또한 부동산과 정책 분야에서는 마·용·성 매수 물량 감소와 전월세 대책 예고 등 다양한 변화가 동시에 포착되었습니다.",
+      "경제·증시 분야에서는 버블 꺼질 때 찾아온 가짜 반등 속 살아남는 투자법과 김용범 랠리 기대감이 주요 내용으로 다뤄졌습니다. IT·AI 분야에서는 빚으로 지은 데이터센터 위험성과 AI 인프라 투자 규모가 핵심으로 꼽힙니다. 부동산·정책 분야에서는 현금청산 위기에 처한 신통기획 빌라와 집값 꺾임 속 전셋값 상승세 대응 대책을 먼저 확인해야 합니다. 사회·생활 분야에서는 강원 홍천산지의 대설경보와 G20 정상회의 참석차 마이애미에 도착한 시진핑 관련 소식이 눈에 띱니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드인 호펜하임 대 바이에른, AI, 실버팰리스, 이유, AI 에이전트, Special Post, 수출, OK가 있습니다. 유튜브 인기 영상으로는 어벤져스 둠스데이 코리아 스페셜 예고편과 위쳐 4 첫 공개 트레일러 등이 높은 조회수를 기록했습니다. 앱스토어에서는 Meta Muse와 피클 등이 생산성 상위권을 차지했습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
-        "url": "https://www.mk.co.kr/news/economy/12233060",
-        "source": "매일경제"
+        "text": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+        "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/",
+        "source": "조선일보"
       },
       {
         "label": "IT·AI",
-        "text": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
-        "url": "https://www.mk.co.kr/news/business/12233091",
-        "source": "매일경제"
+        "text": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
+        "source": "조선일보"
       },
       {
         "label": "부동산·정책",
@@ -125,16 +125,16 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12233060"
+        "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12233091"
+        "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/"
       },
       {
         "rank": 3,
@@ -146,62 +146,62 @@
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12233086"
+        "title": "강원 홍천산지에 대설경보…인제·고성산지 대설경보 유지",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261214002700527"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261213038000052"
+        "title": "버블 꺼질 때 찾아온 12번의 ‘가짜 반등’… 살아남는 투자법",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/2026/12/14/WH3R6KYDCRH2TIVEX47BGAKS34/"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
-        "body": "경제·증시에서는 ‘[단독] 경제정책, 성장 넘어 국민행복으로’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘국민의힘 경남도당 부산·경남은행 합병반대…독립성 보장해야’, ‘[게시판] 무보, 안심 수출 파트너스 DAY 행사’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+        "body": "미 무역대표의 발언과 함께 韓증시 투자에 대한 기대감이 언급되었습니다. 수출 1조 달러 잔치에 초대받은 기업 소식도 함께 전해졌습니다.",
         "points": [
           {
-            "text": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
+            "text": "바이든 정부의 칩 생산능력 방치 입장 확인하기",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/"
+          },
+          {
+            "text": "김용범 랠리 등 韓증시 투자 환경 살펴보기",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12233060"
+            "url": "https://www.mk.co.kr/news/stock/12233168"
           },
           {
-            "text": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261213038000052"
-          },
-          {
-            "text": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261213035900003"
+            "text": "수출 1조 달러 잔치 관련 기업 명단 확인하기",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261211000315"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
-        "body": "IT·AI에서는 ‘[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘12시간 만에 3D 게임 제작...GPT-6.3 아스트라에 쏟아지는 호평’, ‘뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신…’도 함께 올라왔습니다. 매일경제, AI타임스 등이 전한 소식입니다.",
+        "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
+        "body": "AI 인프라 투자가 9조 달러에 달하는 가운데 데이터센터 관련 우려와 규제 강화 움직임이 나타났습니다. 반도체 유리기판 파일럿 라인 구축 소식도 전해졌습니다.",
         "points": [
           {
-            "text": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12233091"
+            "text": "빚으로 지은 데이터센터의 위험성 보도 확인하기",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/"
           },
           {
-            "text": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
-          },
-          {
-            "text": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+            "text": "뉴섬 퇴임 앞둔 AI 규제 강화 내용 파악하기",
             "source": "AI타임스",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
+          },
+          {
+            "text": "브로드컴과 토판 합작사의 유리기판 라인 구축 보기",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261213000087"
           }
         ]
       },
@@ -209,45 +209,45 @@
         "key": "estate",
         "label": "부동산·정책",
         "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
-        "body": "부동산·정책에서는 ‘한강벨트 꿈 포기하는 4050 … 마·용·성 매수 3분의 1 토막’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘8억대 서초 역세권 후분양…이번주 전국 1821가구 청약’, ‘[매부리 PICK] 국회가 탐냈던 아파트’도 함께 올라왔습니다. 매일경제 부동산 등이 전한 소식입니다.",
+        "body": "4050 세대의 마·용·성 매수가 줄어든 반면 전셋값은 상승세를 보이고 있습니다. 신통기획 빌라 등 재건축 및 청약 관련 소식도 이어졌습니다.",
         "points": [
           {
-            "text": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
+            "text": "마·용·성 매수 감소 현황 및 4050 동향 파악하기",
             "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12233005"
           },
           {
-            "text": "8억대 서초 역세권 후분양…이번주 전국 1821가구 청약",
+            "text": "현금청산 위기에 처한 신통기획 빌라 기사 읽기",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12232946"
+            "url": "https://www.mk.co.kr/news/realestate/12232942"
           },
           {
-            "text": "[매부리 PICK] 국회가 탐냈던 아파트",
+            "text": "이달 예정된 전월세 추가대책 내용 확인하기",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12232944"
+            "url": "https://www.mk.co.kr/news/realestate/12232940"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
-        "body": "사회·생활에서는 ‘50만원짜리 수술, 2천만원 뻥튀기…양심불량에 실손 줄줄 샌다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘안세영 눈물, 선배들이 갚아주네서승재-김원호, 월드파이널 중국 완파 금…’, ‘李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까’도 함께 올라왔습니다. 매일경제, 조선일보, 전자신문 등이 전한 소식입니다.",
+        "title": "강원 홍천산지에 대설경보…인제·고성산지 대설경보 유지",
+        "body": "강원 산지 지역에 대설경보가 발효 및 유지 중이며 외교가 소식도 함께 전해졌습니다. 시진핑 주석의 G20 정상회의 참석과 트럼프와의 만찬 일정이 보도되었습니다.",
         "points": [
           {
-            "text": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12233086"
+            "text": "강원 산지 대설경보 구역 및 유지 상황 확인하기",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261214002700527"
           },
           {
-            "text": "'안세영 눈물, 선배들이 갚아주네'서승재-김원호, 월드파이널 중국 완파 금메달…대회 2연패…",
+            "text": "시진핑 G20 정상회의 참석 관련 기사 보기",
             "source": "조선일보",
-            "url": "https://www.chosun.com/sports/sports_general/2026/12/13/MVSTOMBQMU4TOY3EGU4DIYLEGY/"
+            "url": "https://www.chosun.com/international/international_general/2026/12/14/GA3GGMJUMM4TCOLFGRRDEMDBGU/"
           },
           {
-            "text": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261213000084"
+            "text": "날씨 특보에 따른 주의사항 점검하기",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261214002700527"
           }
         ]
       }
@@ -256,60 +256,60 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 10,
       "items": [
         {
-          "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12233091",
+          "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
           "kind": "news",
-          "time": "방금 전",
+          "time": "1시간 전",
           "hot": 80
+        },
+        {
+          "title": "AI에 별얘기 다 털어놨는데…내 말못할 고민, 몇백억에 팔린다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/it/12233198",
+          "kind": "news",
+          "time": "6시간 전",
+          "hot": 79
+        },
+        {
+          "title": "까도 까도 나오는 앨리스황 의혹...“젠슨황과 결별 후에도 中 반도체 사업 관여”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12233164",
+          "kind": "news",
+          "time": "7시간 전",
+          "hot": 78
         },
         {
           "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
           "kind": "news",
-          "time": "21분 전",
-          "hot": 79
+          "time": "9시간 전",
+          "hot": 77
         },
         {
           "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
           "kind": "news",
-          "time": "26분 전",
-          "hot": 78
-        },
-        {
-          "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-          "kind": "news",
-          "time": "36분 전",
-          "hot": 77
-        },
-        {
-          "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
-          "kind": "news",
-          "time": "37분 전",
+          "time": "9시간 전",
           "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 8,
+      "count": 9,
       "items": [
         {
           "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12233005",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "10시간 전",
           "hot": 72
         },
         {
@@ -317,7 +317,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232946",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "11시간 전",
           "hot": 71
         },
         {
@@ -325,7 +325,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232944",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "11시간 전",
           "hot": 70
         },
         {
@@ -333,7 +333,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232942",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "11시간 전",
           "hot": 69
         },
         {
@@ -341,7 +341,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12232943",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "11시간 전",
           "hot": 68
         }
       ]
@@ -361,43 +361,43 @@
       "count": 12,
       "items": [
         {
-          "title": "육아일기",
+          "title": "환생천마",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
+          "url": "https://comic.naver.com/webtoon/list?titleId=822657",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "별이삼샵",
+          "title": "절대검감",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=737628",
+          "url": "https://comic.naver.com/webtoon/list?titleId=796075",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "천화서고 대공자",
+          "title": "귀촌리",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=805193",
+          "url": "https://comic.naver.com/webtoon/list?titleId=822573",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "권왕환생",
+          "title": "계속 써도 돈이 쌓임",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=839568",
+          "url": "https://comic.naver.com/webtoon/list?titleId=851687",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         },
         {
-          "title": "하남자의 탑 공략법",
+          "title": "파브르 in 사천당가",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=845508",
+          "url": "https://comic.naver.com/webtoon/list?titleId=833702",
           "kind": "webtoon",
-          "time": "일요일",
+          "time": "월요일",
           "hot": 86
         }
       ]
