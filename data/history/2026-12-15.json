@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-15",
+  "issue": {
+    "no": 70,
+    "label": "No.70 (12.15)",
+    "date": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T08:15:59+09:00",
+  "brief": {
+    "no": "No.70",
+    "date": "2026-12-15",
+    "label": "12.15",
+    "weekday": "화",
+    "title": "부산시, 발달장애인 배상책임·상해보험 일괄 가입 추진 · 부산시, 초고령사회 대응 '이지테크 건강돌봄 플랫폼' 개소 · 11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
+    "lead": "IT·AI에서는 '부산시, 초고령사회 대응 '이지테크 건강돌봄 플…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '11월 서울 아파트 거래 신청 '최저'…강북…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "부산시, 발달장애인 배상책임·상해보험 일괄 가입 추진",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261215022200051",
+        "img": "https://img.yna.co.kr/photo/cms/2024/11/04/72/PCM20241104000072990_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "부산시, 초고령사회 대응 '이지테크 건강돌봄 플랫폼' 개소",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261215022400051",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215022400051_02_i_P2.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261214161300004",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121010420001300_P2.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12234297",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20261215.bb2fd54e67864f869ca67ea29625797e_R.jpeg"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "11월 수입물가 유가 급락에 4.1%↓…두 달째 하락",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12234276",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/15/rcv.YNA.20261119.PYH2026111918500006100_R.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "부산시, 발달장애인 배상책임·상해보험 일괄 가입 추진",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 부산시, 발달장애인 배상책임·상해보험 일괄 가입 추진 이어서 '11월 수입물가 유가 급락에 4.1%↓…두 달째 하락', '[연합뉴스 이 시각 헤드라인]'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "부산시, 발달장애인 배상책임·상해보험 일괄 가입 추진",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261215022200051"
+          },
+          {
+            "text": "11월 수입물가 유가 급락에 4.1%↓…두 달째 하락",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12234276"
+          },
+          {
+            "text": "[연합뉴스 이 시각 헤드라인]",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261215016400011"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "부산시, 초고령사회 대응 '이지테크 건강돌봄 플랫폼' 개소",
+        "body": "연합뉴스 사회·매일경제·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. 부산시, 초고령사회 대응 '이지테크 건강돌봄 플랫폼' 개소 이어서 '대한민국 통신산업, 다시 국가전략이 필요하다 [율촌 TMT리포트]', '[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "부산시, 초고령사회 대응 '이지테크 건강돌봄 플랫폼' 개소",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261215022400051"
+          },
+          {
+            "text": "대한민국 통신산업, 다시 국가전략이 필요하다 [율촌 TMT리포트]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12233804"
+          },
+          {
+            "text": "[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든 AI",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214129100030"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
+        "body": "연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속 이어서 '“강남 30억 아파트 경매 왜 이래” … 낙찰률 15%, 1년새 급락 [', '제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214161300004"
+          },
+          {
+            "text": "“강남 30억 아파트 경매 왜 이래” … 낙찰률 15%, 1년새 급락 [손품브리핑]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12233656"
+          },
+          {
+            "text": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12233936"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
+        "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. “60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜? 이어서 '길어봐야 두달 더 하락? ... 내년 강세 베팅 월가보고서', '북핵 100기 추정 IAEA에, 北 “정보 부실해 오판”'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12234297"
+          },
+          {
+            "text": "길어봐야 두달 더 하락? ... 내년 강세 베팅 월가보고서",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12234296"
+          },
+          {
+            "text": "북핵 100기 추정 IAEA에, 北 “정보 부실해 오판”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/15/I25HGFNUNVEUVPNWRI6SCREREE/"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "“말 못 하는 환자의 불편, 센서로 알아챈다”… 장소영 스마트에바 대표, ICT로 바꾸는 돌봄의 현장",
+        "body": "벤처스퀘어에서 '“말 못 하는 환자의 불편, 센서로 알아챈다”… 장소영 스마트에바 대표, ICT로 바꾸는 돌봄의 현장' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "“말 못 하는 환자의 불편, 센서로 알아챈다”… 장소영 스마트에바 대표, ICT로 바꾸는 돌봄의 현장",
+            "source": "벤처스퀘어",
+            "url": "https://www.venturesquare.net/1124030/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "집값 하락하는 분당, 지금이 세일 기회라는데? [n억집]",
+        "body": "매일경제 부동산에서 '집값 하락하는 분당, 지금이 세일 기회라는데? [n억집]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "집값 하락하는 분당, 지금이 세일 기회라는데? [n억집]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12233829"
+          },
+          {
+            "text": "LH 분사 올해 넘길 듯 … 이성훈 \"검토 아직 부족\"",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12233802"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 34,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 30.1
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 278,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214129100030_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "서은수",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStD5tMBO2p74MEMRVGeOOmxK8rYSSQdLA6ROtADtJIbomivhxsOxlCwclTdLA",
+      "src": "Google Trends"
+    },
+    {
+      "k": "삼전 닉스",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1DvDivEsTa42oAxE6DlkKtewYKQhz9xhH1l0xRf6mFwVUZhGQpVRAOL6XU-4",
+      "src": "Google Trends"
+    },
+    {
+      "k": "1원",
+      "r": 192,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "KT",
+      "r": 192,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/20261214_modoo_5.jpeg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "국제",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/Zej8JJnlNKs/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/7pJ9KTuWvpE/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "아파트",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121010420001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "10원",
+      "r": 163,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "부산시",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2024/11/04/72/PCM20241104000072990_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
