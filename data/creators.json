@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-14T04:15:06+09:00",
+  "generated_at": "2026-12-14T10:16:04+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 66,
-    "label": "No.66 (12.14)",
+    "no": 67,
+    "label": "No.67 (12.14)",
     "date": "2026-12-14"
   },
   "schedule": {
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "호펜하임 대 바이에른",
-      "rise": 240,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 2,
       "keyword": "AI",
-      "rise": 220,
+      "rise": 278,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 3,
-      "keyword": "실버팰리스",
+      "rank": 2,
+      "keyword": "박기량",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
+      "rank": 3,
+      "keyword": "뉴스 모음",
+      "rise": 177,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 4,
-      "keyword": "이유",
+      "keyword": "뉴스&트렌드",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "AI 에이전트",
+      "keyword": "뉴스콘텐츠",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "Special Post",
+      "keyword": "사회",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "수출",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
       "keyword": "OK",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 8,
+      "keyword": "전원주",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
       "rank": 9,
-      "keyword": "중국",
-      "rise": 148,
-      "source": "트렌드픽 수집",
+      "keyword": "환율",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "데이터센터",
+      "keyword": "연속",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.66",
+    "no": "No.67",
     "date": "2026-12-14",
     "label": "12.14",
-    "title": "오늘의 트렌드픽 브리프 경제와 기술 그리고 사회 전반의 주요 소식",
-    "lead": "오늘 트렌드 큐레이션에서는 경제·증시와 IT·AI 분야의 핵심 쟁점부터 부동산 시장의 동향과 사회적 이슈까지 다양한 소식을 살펴봅니다.",
+    "title": "금융 및 정책 현안과 기술 산업 동향이 맞물린 하루",
+    "lead": "오늘 트렌드픽은 금융권과 부동산 정책의 변화, 그리고 네이버와 LG전자 등 IT·AI 분야의 기술 성과를 중심으로 다양한 사회적 이슈가 함께 주목받고 있는 흐름을 짚어봅니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘의 트렌드픽에서는 경제와 기술, 그리고 부동산 및 사회 전반의 주요 움직임을 집중적으로 짚어봅니다. 경제·증시 분야에서는 미 무역대표의 발언과 韓증시 관련 소식이 전해졌고, IT·AI 분야에서는 9조 달러 규모의 인프라 투자와 데이터센터 관련 소식이 주목받았습니다. 또한 부동산과 정책 분야에서는 마·용·성 매수 물량 감소와 전월세 대책 예고 등 다양한 변화가 동시에 포착되었습니다.",
-      "경제·증시 분야에서는 버블 꺼질 때 찾아온 가짜 반등 속 살아남는 투자법과 김용범 랠리 기대감이 주요 내용으로 다뤄졌습니다. IT·AI 분야에서는 빚으로 지은 데이터센터 위험성과 AI 인프라 투자 규모가 핵심으로 꼽힙니다. 부동산·정책 분야에서는 현금청산 위기에 처한 신통기획 빌라와 집값 꺾임 속 전셋값 상승세 대응 대책을 먼저 확인해야 합니다. 사회·생활 분야에서는 강원 홍천산지의 대설경보와 G20 정상회의 참석차 마이애미에 도착한 시진핑 관련 소식이 눈에 띱니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드인 호펜하임 대 바이에른, AI, 실버팰리스, 이유, AI 에이전트, Special Post, 수출, OK가 있습니다. 유튜브 인기 영상으로는 어벤져스 둠스데이 코리아 스페셜 예고편과 위쳐 4 첫 공개 트레일러 등이 높은 조회수를 기록했습니다. 앱스토어에서는 Meta Muse와 피클 등이 생산성 상위권을 차지했습니다."
+      "오늘의 경제와 증시 분야에서는 BNK금융지주의 경남·부산은행 통합 검토에 대한 창원시의회의 반대와 함께 하나증권의 미 장단기 금리차 역전 대비 전략 제안 등이 주목받고 있습니다. IT·AI 분야에서는 네이버가 세계 3대 AI 학회 뉴립스에서 논문 8편을 채택받았고, LG전자의 피지컬 AI 기술이 글로벌 안전인증을 획득했습니다. 부동산·정책 분야에서는 11월 서울 아파트 거래 중 6억~9억원대 비중이 늘어나고 토허구역 연장 여부에 무게가 실리는 등 시장의 움직임이 분주하게 전개되는 모습입니다.",
+      "경제·증시 분야에서는 하나증권이 분석한 미국 장단기 금리차 제로 근접에 따른 역전 대비 투자 전략을 먼저 살펴볼 필요가 있습니다. IT·AI 분야에서는 한진과 GS건설이 아파트 단지에서 3개월간 시범 운영하는 로봇 배송 협약 소식을 눈여겨봐야 합니다. 부동산·정책 분야에서는 11월 서울 아파트 거래에서 6억~9억원대 거래가 4건 중 1건을 차지하며 급등한 흐름을 점검해야 합니다. 사회·생활 분야에서는 장동혁 대표의 최고위원회의 발언과 대학가 시국선언문 관련 동향을 확인하는 것이 중요합니다.",
+      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 떠오른 AI와 박기량 등의 검색어 흐름이 있습니다. 또한 앱·게임 순위에서는 생산성 분야의 Meta Muse와 피클, 네이버플러스 스토어 등이 상위권을 형성하고 있습니다. 커뮤니티와 유튜브 등에서는 어벤져스 둠스데이 코리아 스페셜 예고편과 다양한 사회·연예 이슈가 함께 언급되고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-        "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/",
-        "source": "조선일보"
+        "text": "하나증권은 미국 장단기 금리차 제로 근접에 따른 역전 대비 전략이 필요하다고 분석했습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261214052400052",
+        "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
-        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
-        "source": "조선일보"
+        "text": "네이버는 세계 3대 AI 학회인 뉴립스에서 논문 8편이 채택되는 성과를 거두었습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261214039200030",
+        "source": "연합뉴스 산업"
       },
       {
         "label": "부동산·정책",
-        "text": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
-        "url": "https://www.mk.co.kr/news/realestate/12233005",
+        "text": "11월 서울 아파트 거래 4건 중 1건은 6억에서 9억원대로 1년 새 크게 급등했습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12233374",
         "source": "매일경제 부동산"
       }
     ],
@@ -125,129 +125,129 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/"
+        "title": "BNK금융지주 경남·부산은행 통합 검토에 창원시의회 재차 반대",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261214052400052"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/"
+        "title": "한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261214039200030"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12233005"
+        "title": "문체부·국토부, 지방공항 연계 지역관광 활성화 방안 모색",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261214030000030"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "강원 홍천산지에 대설경보…인제·고성산지 대설경보 유지",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261214002700527"
+        "title": "최고위원회의 발언하는 장동혁 대표",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/politics/12233395"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "버블 꺼질 때 찾아온 12번의 ‘가짜 반등’… 살아남는 투자법",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/2026/12/14/WH3R6KYDCRH2TIVEX47BGAKS34/"
+        "title": "재킷처럼 생겼는데 카디건…중국산 의류 관세 13% 적용",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261214052900002"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-        "body": "미 무역대표의 발언과 함께 韓증시 투자에 대한 기대감이 언급되었습니다. 수출 1조 달러 잔치에 초대받은 기업 소식도 함께 전해졌습니다.",
+        "title": "BNK금융지주 경남·부산은행 통합 검토에 창원시의회 재차 반대",
+        "body": "BNK금융지주의 경남·부산은행 통합 검토 움직임에 대해 창원시의회가 재차 반대 입장을 표명했습니다. 한편 하나증권은 미국 장단기 금리차가 제로에 근접함에 따라 역전에 대비한 투자 전략이 필요하다고 제안했습니다. 중소기업중앙회는 내년 중소 및 벤처기업 정책 방향을 논의하며 대내외 경제 환경 변화에 대응하고 있습니다.",
         "points": [
           {
-            "text": "바이든 정부의 칩 생산능력 방치 입장 확인하기",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/"
+            "text": "창원시의회의 은행 통합 반대 입장 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214052400052"
           },
           {
-            "text": "김용범 랠리 등 韓증시 투자 환경 살펴보기",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12233168"
+            "text": "하나증권의 미국 장단기 금리차 분석 점검",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214030800008"
           },
           {
-            "text": "수출 1조 달러 잔치 관련 기업 명단 확인하기",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261211000315"
+            "text": "중기중앙회의 내년 정책 방향 논의 사항 파악",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214033000030"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
-        "body": "AI 인프라 투자가 9조 달러에 달하는 가운데 데이터센터 관련 우려와 규제 강화 움직임이 나타났습니다. 반도체 유리기판 파일럿 라인 구축 소식도 전해졌습니다.",
+        "title": "한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영",
+        "body": "한진과 GS건설이 로봇 배송 협약을 맺고 아파트 단지에서 3개월간 시범 운영에 들어갑니다. 네이버는 세계 3대 AI 학회인 뉴립스에서 논문 8편이 채택되며 연구 역량을 입증했습니다. LG전자의 피지컬 AI 기술도 글로벌 안전인증을 획득하며 산업 전반의 기술 적용이 확대되고 있습니다.",
         "points": [
           {
-            "text": "빚으로 지은 데이터센터의 위험성 보도 확인하기",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/"
+            "text": "한진과 GS건설의 로봇 배송 시범운영 내용 확인",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261214039200030"
           },
           {
-            "text": "뉴섬 퇴임 앞둔 AI 규제 강화 내용 파악하기",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218395"
+            "text": "네이버의 뉴립스 논문 채택 성과 확인",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261214041800017"
           },
           {
-            "text": "브로드컴과 토판 합작사의 유리기판 라인 구축 보기",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261213000087"
+            "text": "LG전자 피지컬 AI 기술의 안전인증 획득 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214035000003"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
-        "body": "4050 세대의 마·용·성 매수가 줄어든 반면 전셋값은 상승세를 보이고 있습니다. 신통기획 빌라 등 재건축 및 청약 관련 소식도 이어졌습니다.",
+        "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
+        "body": "11월 서울 아파트 거래 중 6억에서 9억원대 비중이 4건 중 1건을 기록하며 1년 새 20.8% 급등했습니다. 두산건설은 천호8구역 재개발 공사를 수주하며 누적 수주 6조원을 돌파했습니다. 한편 규제 시한을 앞두고 집값 불안정이 이어지면서 토지거래허가구역 연장에 무게가 실리고 있습니다.",
         "points": [
           {
-            "text": "마·용·성 매수 감소 현황 및 4050 동향 파악하기",
+            "text": "서울 아파트 6억~9억원대 거래 비중 변화 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12233005"
+            "url": "https://www.mk.co.kr/news/realestate/12233374"
           },
           {
-            "text": "현금청산 위기에 처한 신통기획 빌라 기사 읽기",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12232942"
+            "text": "두산건설의 천호8구역 재개발 수주 내역 점검",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214045700003"
           },
           {
-            "text": "이달 예정된 전월세 추가대책 내용 확인하기",
+            "text": "토지거래허가구역 연장 관련 시장 동향 파악",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12232940"
+            "url": "https://www.mk.co.kr/news/realestate/12233354"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "강원 홍천산지에 대설경보…인제·고성산지 대설경보 유지",
-        "body": "강원 산지 지역에 대설경보가 발효 및 유지 중이며 외교가 소식도 함께 전해졌습니다. 시진핑 주석의 G20 정상회의 참석과 트럼프와의 만찬 일정이 보도되었습니다.",
+        "title": "최고위원회의 발언하는 장동혁 대표",
+        "body": "장동혁 대표가 최고위원회의에서 발언하고 대학가 시국선언문을 살펴보는 등 정치·사회적 행보를 보이고 있습니다. 비만치료제 마운자로를 투여하는 과정에서 영양실조 증세를 겪는 사례 등 생활 속 건강 이슈도 함께 보도되었습니다. 사회 전반의 다양한 목소리와 현안들이 커뮤니티와 뉴스를 통해 공유되고 있습니다.",
         "points": [
           {
-            "text": "강원 산지 대설경보 구역 및 유지 상황 확인하기",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261214002700527"
+            "text": "장동혁 대표의 최고위원회의 주요 발언 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12233395"
           },
           {
-            "text": "시진핑 G20 정상회의 참석 관련 기사 보기",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/international/international_general/2026/12/14/GA3GGMJUMM4TCOLFGRRDEMDBGU/"
+            "text": "대학가 시국선언문 관련 동향 파악",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12233392"
           },
           {
-            "text": "날씨 특보에 따른 주의사항 점검하기",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261214002700527"
+            "text": "마운자로 복용 관련 건강 부작용 사례 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12233391"
           }
         ]
       }
@@ -256,93 +256,93 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 10,
+      "count": 9,
       "items": [
         {
-          "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
+          "title": "한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214039200030",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "9분 전",
+          "hot": 81
+        },
+        {
+          "title": "네이버, 세계 3대 AI 학회 '뉴립스'서 논문 8편 채택",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214041800017",
+          "kind": "news",
+          "time": "12분 전",
           "hot": 80
         },
         {
-          "title": "AI에 별얘기 다 털어놨는데…내 말못할 고민, 몇백억에 팔린다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12233198",
+          "title": "LG전자 피지컬 AI 기술, 글로벌 안전인증 획득",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261214035000003",
           "kind": "news",
-          "time": "6시간 전",
-          "hot": 79
-        },
-        {
-          "title": "까도 까도 나오는 앨리스황 의혹...“젠슨황과 결별 후에도 中 반도체 사업 관여”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12233164",
-          "kind": "news",
-          "time": "7시간 전",
+          "time": "15분 전",
           "hot": 78
         },
         {
-          "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+          "title": "\"앞에 뭐가 보여?\"…시각장애인 관광 돕는 AI 관광 집사",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214037000030",
           "kind": "news",
-          "time": "9시간 전",
-          "hot": 77
+          "time": "17분 전",
+          "hot": 74
         },
         {
-          "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
-          "kind": "news",
-          "time": "9시간 전",
-          "hot": 76
+          "title": "숏드라마의 진화 - 웹소설 광고에서 AI 제작까지, 결국 돈은 플랫폼이 번다",
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38945&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "kind": "blog",
+          "time": "45분 전",
+          "hot": 62
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 9,
+      "count": 10,
       "items": [
         {
-          "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233005",
+          "title": "한진-GS건설, '로봇 배송' 협약…아파트 단지 3개월 시범운영",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214039200030",
           "kind": "news",
-          "time": "10시간 전",
+          "time": "9분 전",
+          "hot": 81
+        },
+        {
+          "title": "문체부·국토부, 지방공항 연계 지역관광 활성화 방안 모색",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214030000030",
+          "kind": "news",
+          "time": "8분 전",
+          "hot": 73
+        },
+        {
+          "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12233374",
+          "kind": "news",
+          "time": "12분 전",
           "hot": 72
         },
         {
-          "title": "8억대 서초 역세권 후분양…이번주 전국 1821가구 청약",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12232946",
+          "title": "두산건설, 천호8구역 재개발 공사 따내…누적 수주 6조원 돌파",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261214045700003",
           "kind": "news",
-          "time": "11시간 전",
+          "time": "17분 전",
           "hot": 71
         },
         {
-          "title": "[매부리 PICK] 국회가 탐냈던 아파트",
+          "title": "“같은 서울인데 반값에 팔렸다”…신촌 명물거리 무슨 일이?",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12232944",
+          "url": "https://www.mk.co.kr/news/realestate/12233360",
           "kind": "news",
-          "time": "11시간 전",
+          "time": "31분 전",
           "hot": 70
-        },
-        {
-          "title": "현금청산 위기 덮친 '신통기획 빌라'",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12232942",
-          "kind": "news",
-          "time": "11시간 전",
-          "hot": 69
-        },
-        {
-          "title": "\"설계보다 시공사부터\" 달라진 재건축 풍경",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12232943",
-          "kind": "news",
-          "time": "11시간 전",
-          "hot": 68
         }
       ]
     },
@@ -353,12 +353,21 @@
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "“같은 서울인데 반값에 팔렸다”…신촌 명물거리 무슨 일이?",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12233360",
+          "kind": "news",
+          "time": "31분 전",
+          "hot": 70
+        }
+      ]
     },
     "webtoon": {
       "label": "웹툰·엔터",
-      "count": 12,
+      "count": 14,
       "items": [
         {
           "title": "환생천마",
