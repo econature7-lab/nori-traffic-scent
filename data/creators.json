@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-14T10:52:55+09:00",
+  "generated_at": "2026-12-14T19:00:07+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 68,
-    "label": "No.68 (12.14)",
+    "no": 69,
+    "label": "No.69 (12.14)",
     "date": "2026-12-14"
   },
   "schedule": {
@@ -20,104 +20,104 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "rise": 249,
-      "source": "트렌드픽 수집",
+      "keyword": "세븐",
+      "rise": 520,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "박기량",
+      "keyword": "우지원",
       "rise": 200,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "뉴스 모음",
-      "rise": 177,
+      "keyword": "정치",
+      "rise": 192,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "뉴스&트렌드",
+      "keyword": "AI",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "뉴스콘텐츠",
+      "keyword": "국제",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "OK",
-      "rise": 163,
+      "keyword": "플랫폼·커머스",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "임용",
-      "rise": 163,
+      "keyword": "스타트업 가이드",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "한국",
-      "rise": 148,
+      "keyword": "예고편",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "가장",
-      "rise": 148,
+      "keyword": "SLL",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "신고",
-      "rise": 148,
+      "keyword": "마이프차",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.68",
+    "no": "No.69",
     "date": "2026-12-14",
     "label": "12.14",
-    "title": "증시 저평가 발언과 AI 보안 및 플랫폼 이슈의 동시 부각",
-    "lead": "오늘 트렌드픽에서는 한국 주식시장 저평가 진단과 플랫폼 기업들의 개인정보 유출 예방 행보, 그리고 서울 아파트 거래 동향과 사회적 이슈들이 폭넓게 다뤄졌습니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "title": "[인사] 현대해상 외",
+    "lead": "2026-12-14 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘의 주요 흐름은 경제, IT·AI, 부동산, 사회 부문에서 각기 다른 현상들이 동시에 전개된 점입니다. 경제·증시 분야에서는 이 대통령의 한국 주식시장 저평가 발언이 주목받았으며, IT·AI 분야에서는 쿠팡과 네이버 등 플랫폼 대표들의 개인정보위 회동과 AI 해킹 우려에 따른 보안주 강세가 나타났습니다. 부동산 시장에서는 11월 서울 아파트 거래 중 6억~9억원 비중이 급등하고 토허구역 연장 논의가 이어지는 등 정책과 거래 양상이 엇갈리고 있습니다. 사회·생활 부문에서는 유승민 딸 교수 임용 부정청탁 감사원 발표와 관련한 정치보복 주장 등 다양한 논란이 커뮤니티와 뉴스를 통해 확산하고 있습니다.",
-      "경제·증시 분야에서는 이 대통령이 한국 주식시장이 저평가되어 있으며 지금 투자하는 것이 가장 싸다고 언급한 발언과 고양시의 내년 종량제봉투 판매가격 6% 인상 소식을 함께 살펴봐야 합니다. IT·AI 분야에서는 개인정보위원장이 쿠팡 등 플랫폼 5사 대표를 만나 유출 예방을 당부하고 AI 해킹 우려로 보안주가 강세를 보인 동향을 먼저 확인해야 합니다. 부동산·정책 분야에서는 11월 서울 아파트 거래 4건 중 1건이 6억~9억원대로 1년 새 급등한 현상과 토허구역 연장 무게 소식을 점검하는 것이 중요합니다. 사회·생활 분야에서는 유승민 전 의원의 딸 교수 임용 부정청탁 감사원 발표에 대한 정치보복 반발과 관련 커뮤니티 반응을 차분히 살펴볼 필요가 있습니다.",
-      "실용 포인트로는 급상승 키워드로 꼽힌 AI, 박기량, 뉴스 모음, 뉴스&트렌드, 뉴스콘텐츠, OK, 임용, 한국 등이 있습니다. 유튜브 인기 순위에서는 마블코리아의 어벤져스: 둠스데이 코리아 스페셜 예고편이 160만 회를 넘는 조회수를 기록하며 주목받았고, 이지금 채널의 아이유 stranger 트레일러도 상위에 올랐습니다. 앱스토어에서는 메타 뮤스와 피클, 네이버플러스 스토어가 생산성과 쇼핑 부문 상위권을 차지하고 있어 각 플랫폼의 이용자 유입 흐름을 실시간으로 파악하는 데 참고할 수 있습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘[인사] 현대해상’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘[인사] 현대해상’ 소식이 가장 눈에 띄고, ‘[연합뉴스 이 시각 헤드라인]’도 함께 올라왔습니다. IT·AI는 ‘모두의 AI Q&A, 무료 기간·공공 API…’ 보도와 ‘앤트로픽 미소스, 연구자가 수정한 기억…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘제주 5성 호텔 메종글래드…코람코운용, 220…’ 소식이 중심이고, ‘대한토목학회 신임 회장…공정식 고려대…’도 같이 볼 만합니다. 사회·생활에서는 ‘[속보] 서울북부지법 판사들 탄핵소추권 남용…’를 비롯해 ‘서울고법도 曺탄핵 유감 표명…재판독립…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘세븐’, ‘우지원’, ‘정치’, ‘AI’, ‘국제’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Unprepared Breakup’ — 조회 133,826회로 가장 앞섰습니다. ‘[범죄도시5] 2027년 개봉 확정! 런칭…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "李대통령이 한국 주식시장이 저평가되어 있으며 지금 투자하는 것이 가장 싸다고 언급했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261214026151001",
-        "source": "연합뉴스 정치"
+        "text": "[인사] 현대해상",
+        "url": "https://www.yna.co.kr/view/AKR20261214165400002",
+        "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "개인정보위원장이 쿠팡 등 플랫폼 5사 대표를 만나 유출 예방을 당부했습니다.",
-        "url": "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/",
-        "source": "조선일보"
+        "text": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+        "source": "AI타임스"
       },
       {
         "label": "부동산·정책",
-        "text": "11월 서울 아파트 거래 4건 중 1건은 6억~9억원대로 1년 새 20.8% 급등했습니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12233374",
+        "text": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
+        "url": "https://www.mk.co.kr/news/realestate/12233936",
         "source": "매일경제 부동산"
       }
     ],
@@ -125,129 +125,142 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"(종합)",
-        "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20261214026151001"
+        "title": "[연합뉴스 이 시각 헤드라인]",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261214150700011"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "“선박 고장도 AI로 미리 예측”…실리콘밸리서 도전장 낸 24세 한인 창업가",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12233427"
+        "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218437"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "익산시, 2035년까지 주택공급 시동…\"3천100∼5천600세대 필요\"",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261214064900055"
+        "title": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12233936"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "유승민 ‘딸 교수 임용 부정청탁’ 감사원 발표에 “정치보복”",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12233425"
+        "title": "[속보] 서울북부지법 판사들 \"탄핵소추권 남용 안돼…깊은 유감\"",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261214166400004"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "고양시, 내년 종량제봉투 판매가격 6% 인상",
+        "title": "무보, 민관 협력으로 9조원 중소·중견기업 금융지원 기반",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261214066000060"
+        "url": "https://www.yna.co.kr/view/AKR20261214160500003"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "李대통령 '한국 주식시장 저평가…지금 투자하는게 가장 싸다'(종합)",
-        "body": "이 대통령은 한국 주식시장이 저평가되어 있으며 지금 투자하는 것이 가장 싸다고 밝혔습니다. 이와 함께 고양시는 내년 종량제봉투 판매가격을 6% 인상하기로 했으며, 제주 주거용 위반건축물 양성화 신고 접수가 시작되었습니다. 또한 미래에셋증권은 실제 매매까지 수행하는 개인연금 로보랩을 출시하며 서비스 다변화에 나섰습니다.",
+        "title": "[인사] 현대해상",
+        "body": "경제·증시에서는 ‘[인사] 현대해상’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[연합뉴스 이 시각 헤드라인]’, ‘무보, 민관 협력으로 9조원 중소·중견기업 금융지원 기반’도 함께 올라왔습니다. 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "주식시장 저평가 관련 대통령 발언 내용 확인",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261214026151001"
+            "text": "[인사] 현대해상",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214165400002"
           },
           {
-            "text": "고양시 내년 종량제봉투 가격 인상폭 점검",
+            "text": "[연합뉴스 이 시각 헤드라인]",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261214066000060"
+            "url": "https://www.yna.co.kr/view/AKR20261214150700011"
           },
           {
-            "text": "제주 주거용 위반건축물 양성화 신고 일정 확인",
+            "text": "무보, 민관 협력으로 9조원 중소·중견기업 금융지원 기반",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261214063300056"
+            "url": "https://www.yna.co.kr/view/AKR20261214160500003"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "쿠팡·네이버·카카오 CEO 한자리에…개인정보위 “사전예방 강화”",
-        "body": "개인정보위원장이 쿠팡과 네이버, 카카오 등 주요 플랫폼 5사 대표를 만나 유출 예방을 당부했습니다. AI 해킹 우려가 커지면서 보안주가 강세를 보였고 일부 종목은 상한가를 기록했습니다. 또한 내년 CES에는 중국 휴머노이드 로봇들이 대거 출격하여 피지컬 AI를 화두로 내세울 전망입니다.",
+        "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+        "body": "IT·AI에서는 ‘모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘앤트로픽 미소스, 연구자가 수정한 기억 몰래 복구...감시 시스템도 놓쳐’, ‘GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법…’도 함께 올라왔습니다. AI타임스 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "플랫폼 5사 대표 회동 및 개인정보위 요구사항 확인",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/"
+            "text": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218437"
           },
           {
-            "text": "AI 해킹 우려에 따른 보안주 주가 변동성 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261214063600008"
+            "text": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218406"
           },
           {
-            "text": "내년 CES 출격 예정인 휴머노이드 로봇 트렌드 파악",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12233419"
+            "text": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218422"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
-        "body": "11월 서울 아파트 거래 중 6억~9억원대 비중이 4건 중 1건을 기록하며 1년 새 20.8% 급등했습니다. 규제 시한 종료를 앞두고 집값이 여전히 들썩이면서 토허구역 연장에 무게가 실리고 있습니다. 반면 한강벨트 매수세는 크게 위축되며 4050세대의 매수가 3분의 1 토막 난 것으로 나타났습니다.",
+        "title": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
+        "body": "부동산·정책에서는 ‘제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘대한토목학회 신임 회장…공정식 고려대 교수 선출’, ‘집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은’도 함께 올라왔습니다. 매일경제 부동산, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "서울 아파트 6억~9억원대 거래 비중 변화 확인",
+            "text": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12233374"
+            "url": "https://www.mk.co.kr/news/realestate/12233936"
           },
           {
-            "text": "토지거래허가구역 연장 관련 시장 반응 점검",
+            "text": "대한토목학회 신임 회장…공정식 고려대 교수 선출",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12233354"
+            "url": "https://www.mk.co.kr/news/realestate/12233916"
           },
           {
-            "text": "한강벨트 4050세대 아파트 매수 동향 파악",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12233005"
+            "text": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261214156300003"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "유승민 ‘딸 교수 임용 부정청탁’ 감사원 발표에 “정치보복”",
-        "body": "감사원의 유승민 전 의원 딸 교수 임용 부정청탁 발표에 대해 정치보복이라는 입장이 제기되었습니다. 커뮤니티에서는 해당 의혹과 관련된 사실관계 및 임용 취소 여부를 두고 다양한 의견이 오가고 있습니다. 이 외에도 겨울철 샤워 빈도나 빨래방 이용 관련 일상 소통 글들이 주목을 받았습니다.",
+        "title": "[속보] 서울북부지법 판사들 \"탄핵소추권 남용 안돼…깊은 유감\"",
+        "body": "사회·생활에서는 ‘[속보] 서울북부지법 판사들 탄핵소추권 남용 안돼…깊은 유감’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘서울고법도 曺탄핵 유감 표명…재판독립 위협 결코 용인못해(종합)’, ‘한미 국방장관, 15일 美서 회담… 전작권 전환 논의’도 함께 올라왔습니다. 연합뉴스 사회, 조선일보 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "딸 교수 임용 관련 감사원 발표 내용과 반응 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12233425"
+            "text": "[속보] 서울북부지법 판사들 \"탄핵소추권 남용 안돼…깊은 유감\"",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261214166400004"
           },
           {
-            "text": "커뮤니티 내 관련 이슈 반응 및 여론 동향 파악",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4435924236"
+            "text": "서울고법도 '曺탄핵' 유감 표명…\"재판독립 위협 결코 용인못해\"(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261214159051004"
           },
           {
-            "text": "일상 생활 관련 커뮤니티 인기글 주제 살피기",
+            "text": "한미 국방장관, 15일 美서 회담… 전작권 전환 논의",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/economy_general/2026/12/14/HE2DKOJTMU3TQOBVHBSTMMBWGE/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "title": "새마을금고, 지역수협, 신협에서 전세대출 받지 마라!...",
+        "body": "네이트판에서 ‘새마을금고, 지역수협, 신협에서 전세대출 받지 마라!...’ 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "새마을금고, 지역수협, 신협에서 전세대출 받지 마라!...",
             "source": "네이트판",
-            "url": "https://pann.nate.com/talk/375769490"
+            "url": "https://pann.nate.com/talk/375770029"
           }
         ]
       }
@@ -256,47 +269,47 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 7,
+      "count": 10,
       "items": [
         {
-          "title": "“선박 고장도 AI로 미리 예측”…실리콘밸리서 도전장 낸 24세 한인 창업가",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12233427",
+          "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
           "kind": "news",
-          "time": "1분 전",
+          "time": "33분 전",
           "hot": 80
         },
         {
-          "title": "내년 CES에 中 휴머노이드 로봇 대거 출격 “피지컬 AI 화두”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12233419",
+          "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
           "kind": "news",
-          "time": "7분 전",
+          "time": "42분 전",
+          "hot": 79
+        },
+        {
+          "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+          "kind": "news",
+          "time": "59분 전",
+          "hot": 78
+        },
+        {
+          "title": "정부 \"외부 AI에 공공서비스 개방, 데이터 주권 등 고려해 신중\"",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261214155900017",
+          "kind": "news",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "[특징주] AI 해킹 우려에 보안주 강세…일부 상한가",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261214063600008",
+          "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
           "kind": "news",
-          "time": "13분 전",
-          "hot": 74
-        },
-        {
-          "title": "“개도 옷 입는데 로봇개는요”…로봇 맞춤작업복 만든 한국회사",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12233416",
-          "kind": "news",
-          "time": "17분 전",
-          "hot": 73
-        },
-        {
-          "title": "인핸스 “AI 운영 주도권까지 확보해야 진정한 데이터 주권”",
-          "source": "바이라인네트워크",
-          "url": "https://byline.network/2026/12/0838123/",
-          "kind": "blog",
           "time": "1시간 전",
-          "hot": 62
+          "hot": 76
         }
       ]
     },
@@ -305,74 +318,56 @@
       "count": 9,
       "items": [
         {
-          "title": "익산시, 2035년까지 주택공급 시동…\"3천100∼5천600세대 필요\"",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261214064900055",
+          "title": "제주 5성 호텔 메종글래드…코람코운용, 2200억에 인수",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12233936",
           "kind": "news",
-          "time": "12분 전",
+          "time": "1시간 전",
           "hot": 72
         },
         {
-          "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
+          "title": "대한토목학회 신임 회장…공정식 고려대 교수 선출",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233374",
+          "url": "https://www.mk.co.kr/news/realestate/12233916",
           "kind": "news",
-          "time": "48분 전",
+          "time": "1시간 전",
           "hot": 71
         },
         {
-          "title": "“같은 서울인데 반값에 팔렸다”…신촌 명물거리 무슨 일이?",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233360",
+          "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261214156300003",
           "kind": "news",
           "time": "1시간 전",
           "hot": 70
         },
         {
-          "title": "규제 시한 끝나가는데 집값은 여전히 들썩…토허구역 연장 무게",
+          "title": "집값 하락하는 분당, 지금이 세일 기회라는데? [n억집]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233354",
+          "url": "https://www.mk.co.kr/news/realestate/12233829",
           "kind": "news",
           "time": "1시간 전",
           "hot": 69
         },
         {
-          "title": "[12/14, 매경부동산 추천매물] 경기 광주역세권 대기업 직영 슈퍼 17억8000만원 등",
+          "title": "LH 분사 올해 넘길 듯 … 이성훈 \"검토 아직 부족\"",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233253",
+          "url": "https://www.mk.co.kr/news/realestate/12233802",
           "kind": "news",
-          "time": "3시간 전",
+          "time": "2시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "케어링, 돌봄 현장의 경험을 전국 센터의 자산으로…제2회 ‘케어링 한마당’ 성료",
-          "source": "벤처스퀘어",
-          "url": "https://www.venturesquare.net/1136904/",
-          "kind": "blog",
-          "time": "2분 전",
-          "hot": 62
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 1,
-      "items": [
-        {
-          "title": "“같은 서울인데 반값에 팔렸다”…신촌 명물거리 무슨 일이?",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12233360",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 70
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "webtoon": {
       "label": "웹툰·엔터",
