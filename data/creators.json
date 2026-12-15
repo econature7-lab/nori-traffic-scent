@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-15T16:38:12+09:00",
+  "generated_at": "2026-12-15T22:15:05+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 71,
-    "label": "No.71 (12.15)",
+    "no": 72,
+    "label": "No.72 (12.15)",
     "date": "2026-12-15"
   },
   "schedule": {
@@ -20,28 +20,28 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "AI",
-      "rise": 364,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 2,
-      "keyword": "갈등",
-      "rise": 320,
+      "keyword": "내일 날씨",
+      "rise": 959,
       "source": "Google Trends",
       "url": ""
     },
     {
-      "rank": 3,
-      "keyword": "예고편",
-      "rise": 177,
+      "rank": 2,
+      "keyword": "AI",
+      "rise": 264,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 3,
+      "keyword": "유럽",
+      "rise": 200,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
       "rank": 4,
-      "keyword": "정치",
+      "keyword": "예고편",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
@@ -69,9 +69,9 @@
     },
     {
       "rank": 8,
-      "keyword": "노동자",
-      "rise": 168,
-      "source": "Google Trends",
+      "keyword": "에이전트",
+      "rise": 163,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
@@ -83,41 +83,41 @@
     },
     {
       "rank": 10,
-      "keyword": "아파트",
-      "rise": 163,
+      "keyword": "클로드",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.71",
+    "no": "No.72",
     "date": "2026-12-15",
     "label": "12.15",
-    "title": "환율 급등과 코스피 하락 속 AI 및 주택공급 이슈 집중",
-    "lead": "오늘 경제·증시 부문에서는 미국 증시 하락과 달러 강세 여파로 환율이 급등하고 코스피가 하락 마감했습니다. IT·AI 분야에서는 AI 에이전트와 학습 트렌드가 주목받았으며, 부동산 시장에서는 주택공급 법안과 전세시장 비상 소식이 이어졌습니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자…",
+    "lead": "2026-12-15 기준 기사 31건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘 금융시장에서는 미국 증시 하락과 달러 강세의 영향으로 원달러 환율이 22.1원 급등하여 1,340원대를 기록했습니다. 코스피는 2.4% 내린 5,010으로 마감하며 5천 선을 간신히 지켰습니다. 이와 함께 SK하닉 20조 자사주 매입 종료 임박에 따른 코스피 수급 악화 우려와 SKS PE의 성진종합전기 투자 소식이 전해졌습니다. IT·AI 분야에서는 카카오 플레이MCP 서버가 500개를 돌파했고, 휴넷이 AI 학습 트렌드 보고서를 발간했습니다.",
-      "경제·증시 분야에서는 환율 1,340원대 진입과 코스피 5,010 마감 등 수급 변동 지표를 먼저 확인해야 합니다. IT·AI 분야에서는 전남대 연구팀의 조기경보 성능 검증을 거친 환자 위험 신호 감소 AI와 카카오 플레이MCP 서버 500개 돌파 소식을 살펴봐야 합니다. 부동산·정책 분야에서는 11월 코픽스가 2년 11개월 만에 최고치를 기록하며 주담대 금리가 오른 점과 내년 서울 전세시장 비상 소식을 점검해야 합니다. 사회·생활 분야에서는 세라젬이 특약으로 확보한 협력사 도면을 중국에 넘긴 혐의로 고발당한 사안을 주시해야 합니다.",
-      "실용 포인트로는 급상승 키워드로 AI, 갈등, 예고편, 정치, 뉴스 모음 등이 꼽혔습니다. 유튜브 인기 순위에서는 범죄도시5 런칭 예고편 관련 영상들이 높은 조회수를 기록하며 주목을 받았습니다. 앱스토어에서는 Meta Muse와 AI 에이전트 앱인 피클이 상위권을 차지했습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘오픈AI, 챗GPT에 워크 통합...일반 대화에서 에이전트 바로 실행’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘작년 1257억서 올해 5166억으로 폭등…안…’ 소식이 가장 눈에 띄고, ‘韓·美·日 등돌려서 매출 40% 줄었네…’도 함께 올라왔습니다. IT·AI는 ‘오픈AI, 챗GPT에 워크 통합...일반 대화…’ 보도와 ‘클로드, 원하는 기능 설명하면 스마트폰…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률…’ 소식이 중심이고, ‘입주민에 자산관리 서비스 … 현대건설…’도 같이 볼 만합니다. 사회·생활에서는 ‘마지막 3분으로 지워지기에는 찬란했던 3년..…’를 비롯해 ‘출근길 우산 챙기세요…내일 전국 흐리고…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘내일 날씨’, ‘AI’, ‘유럽’, ‘예고편’, ‘뉴스 모음’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘After A Long Time’ — 조회 108,834회로 가장 앞섰습니다. ‘[범죄도시5] 2027년 개봉 확정! 런칭…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "미국 증시 하락과 달러 강세에 환율이 22.1원 급등하며 1,340원대로 올랐습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261215148500002",
-        "source": "연합뉴스 경제"
+        "text": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
+        "url": "https://www.mk.co.kr/news/it/12235043",
+        "source": "매일경제"
       },
       {
         "label": "IT·AI",
-        "text": "카카오 플레이MCP 서버가 500개를 돌파하며 AI 에이전트 생태계 확장 채비에 나섰습니다.",
-        "url": "https://www.etnews.com/20261215000269",
-        "source": "전자신문"
+        "text": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+        "source": "AI타임스"
       },
       {
         "label": "부동산·정책",
-        "text": "주담대 금리가 오르는 가운데 11월 코픽스가 2년 11개월 만에 최고치를 기록했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261215144300002",
+        "text": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+        "url": "https://www.yna.co.kr/view/AKR20261215183000003",
         "source": "연합뉴스 경제"
       }
     ],
@@ -125,129 +125,129 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "‘블룸에너지 대박’ SKS PE, 이번엔 변압기 ‘찜’…성진종합전기 투자",
+        "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12234753"
+        "url": "https://www.mk.co.kr/news/it/12235043"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "환자 위험 신호 놓치는 비율 줄인 AI…전남대 참여 연구팀, 조기경보 성능 검증",
+        "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
         "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218448"
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "순창군, 공공임대주택 100호 조성…2031년 준공 목표",
+        "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261215149600055"
+        "url": "https://www.yna.co.kr/view/AKR20261215183000003"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "특약으로 확보한 협력사 도면 中에 넘겨…세라젬 고발 직면",
+        "title": "마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수' 끝 동행 '마침표'",
         "source": "조선일보",
-        "url": "https://www.chosun.com/economy/smb-venture/2026/12/15/G5RWEZLFME4DSOBQGMYTIMBZHE/"
+        "url": "https://www.chosun.com/sports/football/2026/12/15/MQ3WGMZQMEZTAZJVMUZTGOLEMQ/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "SK하닉 20조 자사주 매입 종료 임박…코스피 수급악화 우려(종합)",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261215074651008"
+        "title": "“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12235016"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합)",
-        "body": "미국 증시 하락과 달러 강세가 겹치면서 환율이 22.1원 급등하여 1,340원대로 올라섰습니다. 코스피는 2.4% 내린 5,010으로 마감하며 5천 선을 간신히 지켰습니다. 한편 SKS PE는 성진종합전기에 투자하며 변압기 분야로 영역을 넓혔습니다.",
+        "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
+        "body": "경제·증시에서는 ‘작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘韓·美·日 등돌려서 매출 40% 줄었네요…발길 끊긴 프랑스 파리’, ‘강호동 농협중앙회장, 한국협동조합협의회장 취임’도 함께 올라왔습니다. 매일경제, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "환율 1,340원대 진입 배경 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215148500002"
-          },
-          {
-            "text": "코스피 5,010 마감 지표 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215140351008"
-          },
-          {
-            "text": "SKS PE의 성진종합전기 투자 파악",
+            "text": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12234753"
+            "url": "https://www.mk.co.kr/news/it/12235043"
+          },
+          {
+            "text": "“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12235016"
+          },
+          {
+            "text": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261215181400030"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
-        "body": "카카오의 플레이MCP 서버가 500개를 돌파하며 AI 에이전트 생태계 확장을 준비하고 있습니다. 전남대 참여 연구팀은 환자 위험 신호 놓치는 비율을 줄인 AI 조기경보 성능을 검증했습니다. 또한 휴넷은 직장인 AI 학습 트렌드 보고서를 발간했습니다.",
+        "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+        "body": "IT·AI에서는 ‘오픈AI, 챗GPT에 워크 통합...일반 대화에서 에이전트 바로 실행’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작’, ‘클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS 새로운 방어…’도 함께 올라왔습니다. AI타임스 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "카카오 플레이MCP 서버 현황 확인",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261215000269"
+            "text": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
           },
           {
-            "text": "AI 의료 조기경보 성능 검증 결과 파악",
+            "text": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218448"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218463"
           },
           {
-            "text": "휴넷 AI 학습 트렌드 보고서 내용 점검",
+            "text": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218479"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218473"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-        "body": "11월 코픽스가 2년 11개월 만에 최고치를 기록하면서 주택담보대출 금리가 인상될 전망입니다. 입주 물량 감소와 이주 수요 집중으로 인해 내년 서울 전세시장에 비상이 걸렸습니다. 주택공급 법안 3건 중 2건이 국회 문턱을 넘지 못한 상태입니다.",
+        "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+        "body": "부동산·정책에서는 ‘서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업’, ‘소형 많이 짓는 재개발 녹지규제 완화’도 함께 올라왔습니다. 연합뉴스 경제, 매일경제 부동산 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "11월 코픽스 및 주담대 금리 변동 확인",
+            "text": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215144300002"
+            "url": "https://www.yna.co.kr/view/AKR20261215183000003"
           },
           {
-            "text": "내년 서울 전세시장 전망 파악",
+            "text": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/economy/12234674"
+            "url": "https://www.mk.co.kr/news/realestate/12234896"
           },
           {
-            "text": "주택공급 법안 국회 처리 현황 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215148800003"
+            "text": "소형 많이 짓는 재개발 녹지규제 완화",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12234897"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "특약으로 확보한 협력사 도면 中에 넘겨…세라젬 고발 직면",
-        "body": "세라젬이 특약으로 확보한 협력사 도면을 중국에 유출한 혐의로 고발 조치에 직면했습니다. 열매나눔재단은 광장시장과 손잡고 아동 상생 나눔 캠페인을 진행합니다. 사회·생활 부문에서는 공정 거래와 나눔 활동에 대한 소식이 이어졌습니다.",
+        "title": "마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수' 끝 동행 '마침표'",
+        "body": "사회·생활에서는 ‘마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, 승격 3수 끝…’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘출근길 우산 챙기세요…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도’, ‘한효주♥유연석, 11년 전 프라하 연인이었다..공명 현재는 저와 로맨스…’도 함께 올라왔습니다. 조선일보, 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "세라젬 고발 관련 사실관계 확인",
+            "text": "마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수'…",
             "source": "조선일보",
-            "url": "https://www.chosun.com/economy/smb-venture/2026/12/15/G5RWEZLFME4DSOBQGMYTIMBZHE/"
+            "url": "https://www.chosun.com/sports/football/2026/12/15/MQ3WGMZQMEZTAZJVMUZTGOLEMQ/"
           },
           {
-            "text": "열매나눔재단 아동 상생 나눔 캠페인 파악",
+            "text": "“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12234752"
+            "url": "https://www.mk.co.kr/news/society/12235051"
           },
           {
-            "text": "관련 협력사 도면 유출 의혹 점검",
+            "text": "한효주♥유연석, 11년 전 프라하 연인이었다..공명 \"현재는 저와 로맨스\" 견제 ('틈만나면…",
             "source": "조선일보",
-            "url": "https://www.chosun.com/economy/smb-venture/2026/12/15/G5RWEZLFME4DSOBQGMYTIMBZHE/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MQYDENZSGQ4DAY3EGBRTQYLBGQ/"
           }
         ]
       }
@@ -256,46 +256,46 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 12,
+      "count": 13,
       "items": [
         {
-          "title": "환자 위험 신호 놓치는 비율 줄인 AI…전남대 참여 연구팀, 조기경보 성능 검증",
+          "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218448",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
           "kind": "news",
-          "time": "방금 전",
+          "time": "3시간 전",
           "hot": 80
         },
         {
-          "title": "직장인 AI 공부, \"學에서 習으로\"...휴넷, AI 학습 트렌드 보고서 발간",
+          "title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
           "kind": "news",
-          "time": "7분 전",
+          "time": "3시간 전",
           "hot": 79
         },
         {
-          "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261215000269",
+          "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
           "kind": "news",
-          "time": "11분 전",
+          "time": "3시간 전",
           "hot": 78
         },
         {
-          "title": "제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218476",
+          "title": "메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261215175400017",
           "kind": "news",
-          "time": "20분 전",
+          "time": "3시간 전",
           "hot": 77
         },
         {
-          "title": "팬스타엔터, AI 기반 공급망 지능화 시스템 실증 기관 선정",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261215149700051",
+          "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
           "kind": "news",
-          "time": "23분 전",
+          "time": "3시간 전",
           "hot": 76
         }
       ]
@@ -305,72 +305,63 @@
       "count": 9,
       "items": [
         {
-          "title": "순창군, 공공임대주택 100호 조성…2031년 준공 목표",
+          "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
           "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261215149600055",
+          "url": "https://www.yna.co.kr/view/AKR20261215183000003",
           "kind": "news",
-          "time": "24분 전",
+          "time": "1시간 전",
           "hot": 72
         },
         {
-          "title": "'닥공' 외치지만…주택공급 법안 3건 중 2건 국회 문턱 못넘어",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261215148800003",
+          "title": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12234896",
           "kind": "news",
-          "time": "27분 전",
+          "time": "4시간 전",
           "hot": 71
         },
         {
-          "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261215144300002",
+          "title": "소형 많이 짓는 재개발 녹지규제 완화",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12234897",
           "kind": "news",
-          "time": "35분 전",
+          "time": "4시간 전",
           "hot": 70
         },
         {
-          "title": "아파트 사기 어려워지자 빌라로…서울 비아파트 거래 ‘절반 육박’",
+          "title": "\"더 떨어질까 걱정에 못사요\" 서울 아파트 토허 신청 최저",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12234704",
+          "url": "https://www.mk.co.kr/news/realestate/12234894",
           "kind": "news",
-          "time": "49분 전",
+          "time": "4시간 전",
           "hot": 69
         },
         {
-          "title": "입주 물량 줄고 이주 수요 몰려…내년 서울 전세시장 비상",
+          "title": "올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/economy/12234674",
+          "url": "https://www.mk.co.kr/news/realestate/12234895",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "4시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "열매나눔재단, 광장시장과 손잡고 ‘아동 상생 나눔 캠페인’ 진행",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12234752",
-          "kind": "news",
-          "time": "6분 전",
-          "hot": 63
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
       "count": 1,
       "items": [
         {
-          "title": "밀가루 제로, 영광 찰보리와 팥으로 만든 53㎉ 저당 찰보리빵 1개 400원 특가",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/startup_story/2026/10/02/Z4SNWLUS65GORIW6GM7VMDSZ6E/",
+          "title": "반값 공매마저 외면 … 출구없는 지방부동산",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12234893",
           "kind": "news",
-          "time": "11분 전",
-          "hot": 57
+          "time": "4시간 전",
+          "hot": 67
         }
       ]
     },
