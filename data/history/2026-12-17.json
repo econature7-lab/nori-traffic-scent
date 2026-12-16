@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-17",
+  "issue": {
+    "no": 77,
+    "label": "No.77 (12.17)",
+    "date": "2026-12-17"
+  },
+  "generated_at": "2026-12-17T04:16:10+09:00",
+  "brief": {
+    "no": "No.77",
+    "date": "2026-12-17",
+    "label": "12.17",
+    "weekday": "목",
+    "title": "한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 · EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검 · 세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한",
+    "lead": "IT·AI에서는 'EU서 테슬라 자율주행 길 열렸지만…국토부 “중…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '세금·규제 걷어내면 집값·월세 잡힌다… 영·…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 승부수 \"너클볼 안 통하면 그만두겠다\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/17/MU3DEMJWMU2GENDGGFRWMNBUME/",
+        "img": "https://www.chosun.com/resizer/v2/GJRTQOBVGIYTCZJTGA3WIZJZGQ.jpg?auth=a81700bb344a36bea68c966c751e70147187fc10d46984872e6beb3833b49a95&smart=true&width=530&height=652"
+      },
+      {
+        "rank": 2,
+        "label": "부동산·정책",
+        "title": "세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/",
+        "img": "https://www.chosun.com/resizer/v2/FLSQNA5B45C4HGTL6BSJX5N6S4.png?auth=63c37a51d1dd35c57e687bb54996420123ffd608037a3746b4e34328c15b9bbd&smart=true&width=1920&height=1080"
+      },
+      {
+        "rank": 3,
+        "label": "IT·AI",
+        "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12236105",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.c2836cb0a633469c9c01134613585a54_R.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "강원 화천에 대설주의보…인제산지 등 6곳 대설주의보 유지",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261217004400527",
+        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261216170500008",
+        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 승부수 \"너클볼 안 통하면 그만두겠다\"",
+        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 승부수 \"너클볼 안 통하면 그만두겠다\" 이어서 '금양그린파워 \"강동그린에너지 주식 108억원에 취득\"', 'HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 승부수 \"너클볼 안 통하면 그만두겠다\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/17/MU3DEMJWMU2GENDGGFRWMNBUME/"
+          },
+          {
+            "text": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261216170500008"
+          },
+          {
+            "text": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261216169100008"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”",
+        "body": "매일경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요” 이어서 'EU 테슬라 자율주행 허용에도 한국은 \"안전성 확보해야\"(종합)', '“미토스처럼 갑자기 막히면 어쩌나”…이 대통령, ‘모두의 AI’ 비판에 '도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12236105"
+          },
+          {
+            "text": "EU 테슬라 자율주행 허용에도 한국은 \"안전성 확보해야\"(종합)",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261216186400003"
+          },
+          {
+            "text": "“미토스처럼 갑자기 막히면 어쩌나”…이 대통령, ‘모두의 AI’ 비판에 정면 반박",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/politics/12236058"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식",
+        "body": "조선일보·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식 이어서 '경북도·포항시, 영일만대교 노선 국토부 안에 합의', '호반산업 건설안전관리 최고 등급'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/"
+          },
+          {
+            "text": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261216175800053"
+          },
+          {
+            "text": "호반산업 건설안전관리 최고 등급",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12235796"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "강원 화천에 대설주의보…인제산지 등 6곳 대설주의보 유지",
+        "body": "연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 강원 화천에 대설주의보…인제산지 등 6곳 대설주의보 유지 이어서 '고로케 장인의 튀김옷, 들기름 소스… 개성까지 갖춘 돈가스 맛집', '주유소의 oil, gas, fuel… 어떤 것을 넣어야 할까'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "강원 화천에 대설주의보…인제산지 등 6곳 대설주의보 유지",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261217004400527"
+          },
+          {
+            "text": "고로케 장인의 튀김옷, 들기름 소스… 개성까지 갖춘 돈가스 맛집",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/culture-life/food-taste/2026/12/17/Z2A5KVWIZZEWBKAC2K6UEGVBU4/"
+          },
+          {
+            "text": "주유소의 oil, gas, fuel… 어떤 것을 넣어야 할까",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/education/2026/12/17/FDXFHR4M2JGJZLGDWSVW52D7JM/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "총파업 예고한 LH노조… 공공주도 '닥공'도 암초",
+        "body": "매일경제 부동산에서 '총파업 예고한 LH노조… 공공주도 '닥공'도 암초' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "총파업 예고한 LH노조… 공공주도 '닥공'도 암초",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12235794"
+          },
+          {
+            "text": "\"재초환에 착공못해\" 거리 나온 재건축조합",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12235793"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+        "body": "AI타임스에서 '오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218503"
+          },
+          {
+            "text": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 44.7
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 278,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.5b98746bb4aa44b98345aa50a1b30cae_R.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "psg 대 마멜로디 선다운즈",
+      "r": 240,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSP2rCnKGYd26GLvq8yOyDrJdYv31UpRV6vTGAdgGZpTNwxx7OL2Bklbir9vU",
+      "src": "Google Trends"
+    },
+    {
+      "k": "SLL",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/GUTOE2YiZZk/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "1원",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스 모음",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스&트렌드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "대학",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng",
+      "src": "Google Trends"
+    },
+    {
+      "k": "주식",
+      "r": 148,
+      "url": "",
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "테슬라",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.c2836cb0a633469c9c01134613585a54_R.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
