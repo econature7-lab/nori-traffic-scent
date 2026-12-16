@@ -1,58 +1,58 @@
 {
   "date": "2026-12-16",
   "issue": {
-    "no": 73,
-    "label": "No.73 (12.16)",
+    "no": 74,
+    "label": "No.74 (12.16)",
     "date": "2026-12-16"
   },
-  "generated_at": "2026-12-16T01:02:48+09:00",
+  "generated_at": "2026-12-16T10:15:46+09:00",
   "brief": {
-    "no": "No.73",
+    "no": "No.74",
     "date": "2026-12-16",
     "label": "12.16",
     "weekday": "수",
-    "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 · 관세·우크라전·AI 규제… G20, 생중계 내내 난타전 · “시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
-    "lead": "IT·AI에서는 '관세·우크라전·AI 규제… G20, 생중계 내내…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“시세 절반에 서초 입성”…아트팰리스 청약에…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모 · 뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개 · 아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무",
+    "lead": "IT·AI에서는 '뷰런테크놀로지, CES 2027서 ‘AI 파운더…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '아파트 공사장 15층서 근로자 추락사…건설사…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12235043",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20261106.c6e63631d5604a8da9f1a1612f9d5dd1_R.png"
+        "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261216063800064",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216063800064_01_i_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/",
-        "img": "https://www.chosun.com/resizer/v2/G5RDANJVGM2TOOBUGIZGKNBUHA.jpg?auth=5fd1dc5e1b95d4b5b5b4c51265fda588dc08c451a09131330749d7c75f95e733&smart=true&width=4007&height=2434"
+        "title": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12235358",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.29f06feb8f744fb0a155205311ee2c33_R.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12235071",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20261215.597688aa54ec47248d2574da99be7a9b_R.png"
+        "title": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261216050400051",
+        "img": "https://img.yna.co.kr/photo/cms/2025/03/27/28/PCM20250327000028990_P2.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[두근두근 뇌 운동] [3011] 제목 외우기",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/nie/2026/12/16/XO5JD7GSGNHKDFRB76E3Y47WPE/",
-        "img": "https://www.chosun.com/resizer/v2/LLSD2KOV4JG4XJG2VG6JUFPDTA.jpg?auth=ce4b81554ac9395ef266228341dda79e8b3676d0720f788e57688ecb69702495&smart=true&width=650&height=985"
+        "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12235357",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/16/rcv.YNA.20261216.PAF20261216092101009_R.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12235016",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20260127.4f2019a2870e4f22bbd2a63cadc0ae4d_R.jpg"
+        "title": "[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증가",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261216056400017",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/04/15/PYH2026041511870001300_P2.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
-        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증 이어서 '“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리', '강호동 농협중앙회장, 한국협동조합협의회장 취임'도 함께 다뤄졌습니다.",
+        "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 충북 근로소득 3조8천억원 순유출…전국 네 번째 규모 이어서 '[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증', '동서발전, 고성군·강원개발공사와 공공주도 육상풍력 개발 맞손'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12235043"
-          },
-          {
-            "text": "“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12235016"
-          },
-          {
-            "text": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+            "text": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215181400030"
+            "url": "https://www.yna.co.kr/view/AKR20261216063800064"
+          },
+          {
+            "text": "[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증가",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261216056400017"
+          },
+          {
+            "text": "동서발전, 고성군·강원개발공사와 공공주도 육상풍력 개발 맞손",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261216059000057"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
-        "body": "조선일보·연합뉴스 정치·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 관세·우크라전·AI 규제… G20, 생중계 내내 난타전 이어서 '李대통령 \"모두의 AI, 사랑으로 키워야…열 끌로드 안부럽다\"', 'SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)'도 함께 다뤄졌습니다.",
+        "title": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
+        "body": "매일경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개 이어서 '구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지', '내달 CES 앞두고 힘받는 '로봇 ETF'…최근 1개월 수익률 최고 40'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/"
+            "text": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12235358"
           },
           {
-            "text": "李대통령 \"모두의 AI, 사랑으로 키워야…열 끌로드 안부럽다\"",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261216000700001"
-          },
-          {
-            "text": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
+            "text": "구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지",
             "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261215156351061"
+            "url": "https://www.yna.co.kr/view/AKR20261216065000017"
+          },
+          {
+            "text": "내달 CES 앞두고 힘받는 '로봇 ETF'…최근 1개월 수익률 최고 40%",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261216061200008"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "“시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
-        "body": "매일경제·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다 이어서 '서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1', '소형 많이 짓는 재개발 녹지규제 완화'도 함께 다뤄졌습니다.",
+        "title": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
+        "body": "연합뉴스 사회·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄 이어서 '관악구 신림동 동부 7억 4천만원… 최근 3년 신고가 [MAI부동산]', '강서구 가양동 한보구암마을 59.58㎡, 9억 4천만원 거래… 최근 3년'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "“시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12235071"
+            "text": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261216050400051"
           },
           {
-            "text": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261215183000003"
-          },
-          {
-            "text": "소형 많이 짓는 재개발 녹지규제 완화",
+            "text": "관악구 신림동 동부 7억 4천만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12234897"
+            "url": "https://www.mk.co.kr/news/realestate/12235284"
+          },
+          {
+            "text": "강서구 가양동 한보구암마을 59.58㎡, 9억 4천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12235282"
           }
         ]
       },
@@ -137,23 +137,37 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "[두근두근 뇌 운동] [3011] 제목 외우기",
-        "body": "조선일보 등이 전한 사회·생활 흐름입니다. [두근두근 뇌 운동] [3011] 제목 외우기 이어서 '2030 ‘조용한 분노’ 끓어오르다', '법무부, 박상용 검사직 박탈… 李 공소취소 수순'도 함께 다뤄졌습니다.",
+        "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
+        "body": "매일경제 등이 전한 사회·생활 흐름입니다. ‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 이어서 '뉴온, 롯데중앙연구소와 기능성 표시식품 공동개발 MOU', '스트레칭부터 미술 감상까지…글로벌세아, 직원 복지 다각화'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[두근두근 뇌 운동] [3011] 제목 외우기",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/nie/2026/12/16/XO5JD7GSGNHKDFRB76E3Y47WPE/"
+            "text": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12235357"
           },
           {
-            "text": "2030 ‘조용한 분노’ 끓어오르다",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/national_general/2026/12/16/IFBRQZLOFFCAHJGT5F6JOEUXZM/"
+            "text": "뉴온, 롯데중앙연구소와 기능성 표시식품 공동개발 MOU",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12235356"
           },
           {
-            "text": "법무부, 박상용 검사직 박탈… 李 공소취소 수순",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/court_law/2026/12/16/NPYFR6GC4BAUNBFBMPWDAQLIRY/"
+            "text": "스트레칭부터 미술 감상까지…글로벌세아, 직원 복지 다각화",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12235355"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "요즘 고등학교 급식 수준 근황",
+        "body": "보배드림에서 '요즘 고등학교 급식 수준 근황' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "요즘 고등학교 급식 수준 근황",
+            "source": "보배드림",
+            "url": "https://www.bobaedream.co.kr/view?code=best&No=1055501&vdate="
           }
         ]
       },
@@ -161,37 +175,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고",
-        "body": "조선일보에서 '홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "홍진영, 한밤중 아파트서 폭식 현장 포착?..알고 보니 '반전' 컴백 예고",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/MVQWCZJQME4TSZRSMY3DAOJYGU/"
-          },
-          {
-            "text": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
+            "text": "영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12234896"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "emoji": "🤖",
-        "title": "NASA·핵 연구시설까지 AI해킹",
-        "body": "매일경제에서 'NASA·핵 연구시설까지 AI해킹' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "NASA·핵 연구시설까지 AI해킹",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12235080"
+            "url": "https://www.mk.co.kr/news/realestate/12235283"
           },
           {
-            "text": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
+            "text": "성북구 길음현대 59.98㎡ 7억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12235281"
           }
         ]
       }
@@ -204,28 +199,63 @@
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 27.5
+    "elapsed_sec": 33.4
   },
   "ranks": [
     {
-      "k": "AI",
-      "r": 220,
+      "k": "한준호",
+      "r": 320,
       "url": "",
-      "img": "https://www.chosun.com/resizer/v2/G5RDANJVGM2TOOBUGIZGKNBUHA.jpg?auth=5fd1dc5e1b95d4b5b5b4c51265fda588dc08c451a09131330749d7c75f95e733&smart=true&width=4007&height=2434",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx4h8F_Qk6oTkDYNWZbrm-xAqF6E-RkDY7Cq8IoAMA7dzNrgEC2_N7XvyL69s",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 307,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.29f06feb8f744fb0a155205311ee2c33_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "유럽",
-      "r": 200,
+      "k": "최근",
+      "r": 192,
       "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-bOV98mFwY6KMLLIyAW1UO8A7F15M3lmc1zAglALkWlnkXCblBQ5gzwknTZQ",
-      "src": "Google Trends"
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216061200008_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "게임",
+      "r": 177,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216052700017_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
     },
     {
       "k": "예고편",
       "r": 177,
       "url": "",
       "img": "https://i.ytimg.com/vi/7pJ9KTuWvpE/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "정치",
+      "r": 177,
+      "url": "",
+      "img": "",
       "src": "트렌드픽 수집"
     },
     {
@@ -240,41 +270,6 @@
       "r": 177,
       "url": "",
       "img": "",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "뉴스콘텐츠",
-      "r": 177,
-      "url": "",
-      "img": "",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "기능",
-      "r": 163,
-      "url": "",
-      "img": "https://cdn.aitimes.com/news/photo/202612/218463_223091_2316.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "SLL",
-      "r": 163,
-      "url": "",
-      "img": "https://i.ytimg.com/vi/nCGclG8rGZA/hqdefault.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "게임",
-      "r": 163,
-      "url": "",
-      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/DJI_20261214154601_0735_D.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "에이전트",
-      "r": 148,
-      "url": "",
-      "img": "https://cdn.aitimes.com/news/photo/202612/218460_223089_512.png",
       "src": "트렌드픽 수집"
     }
   ]
