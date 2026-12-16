@@ -1,62 +1,62 @@
 {
   "date": "2026-12-16",
   "issue": {
-    "no": 74,
-    "label": "No.74 (12.16)",
+    "no": 75,
+    "label": "No.75 (12.16)",
     "date": "2026-12-16"
   },
-  "generated_at": "2026-12-16T10:15:46+09:00",
+  "generated_at": "2026-12-16T13:44:42+09:00",
   "brief": {
-    "no": "No.74",
+    "no": "No.75",
     "date": "2026-12-16",
     "label": "12.16",
     "weekday": "수",
-    "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모 · 뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개 · 아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무",
-    "lead": "IT·AI에서는 '뷰런테크놀로지, CES 2027서 ‘AI 파운더…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '아파트 공사장 15층서 근로자 추락사…건설사…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "title": "중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억  · 서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90 · “재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+    "lead": "IT·AI에서는 '서울대 연구팀, 구글급 AI 기상예측 모델 개발…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“재초환은 재산권 침해”…청와대로 몰려간 재…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
+        "title": "중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억 지원",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261216063800064",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216063800064_01_i_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261216080100030",
+        "img": "https://img.yna.co.kr/photo/cms/2023/03/20/54/PCM20230320000254990_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12235358",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.29f06feb8f744fb0a155205311ee2c33_R.jpg"
+        "title": "서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218504",
+        "img": "https://cdn.aitimes.com/news/photo/202612/218504_223152_1351.png"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261216050400051",
-        "img": "https://img.yna.co.kr/photo/cms/2025/03/27/28/PCM20250327000028990_P2.jpg"
+        "title": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12235505",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.7d43259a6a144791a015c5e87841f19a_R.jpeg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
+        "title": "“건강한 일상이 기부로 이어져”…헥토그룹, 걸음 모아 소아암 환아 지원",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12235357",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/16/rcv.YNA.20261216.PAF20261216092101009_R.jpg"
+        "url": "https://www.mk.co.kr/news/business/12235508",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.d5098d3a24bc4a63862bd647a1d2d061_R.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증가",
+        "title": "강원 국도·국지도 14개 사업 국가계획 반영…1조1천741억 규모",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261216056400017",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/04/15/PYH2026041511870001300_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261216095000062",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216095000062_01_i_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 7,
+      "topics": 6,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
-        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 충북 근로소득 3조8천억원 순유출…전국 네 번째 규모 이어서 '[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증', '동서발전, 고성군·강원개발공사와 공공주도 육상풍력 개발 맞손'도 함께 다뤄졌습니다.",
+        "title": "중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억 지원",
+        "body": "연합뉴스 경제·연합뉴스 산업 등이 전한 경제·증시 흐름입니다. 중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억 지원 이어서 '강원 국도·국지도 14개 사업 국가계획 반영…1조1천741억 규모', '익산시, 마을기업 정책평가 '우수'…육성·관리 성과 인정'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "충북 근로소득 3조8천억원 순유출…전국 네 번째 규모",
+            "text": "중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억 지원",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261216063800064"
+            "url": "https://www.yna.co.kr/view/AKR20261216080100030"
           },
           {
-            "text": "[바이오스냅] 식품안전담보사업 참여한 중소 K-푸드 기업 수출 26% 증가",
+            "text": "강원 국도·국지도 14개 사업 국가계획 반영…1조1천741억 규모",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261216056400017"
+            "url": "https://www.yna.co.kr/view/AKR20261216095000062"
           },
           {
-            "text": "동서발전, 고성군·강원개발공사와 공공주도 육상풍력 개발 맞손",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261216059000057"
+            "text": "익산시, 마을기업 정책평가 '우수'…육성·관리 성과 인정",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261216105500055"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
-        "body": "매일경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개 이어서 '구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지', '내달 CES 앞두고 힘받는 '로봇 ETF'…최근 1개월 수익률 최고 40'도 함께 다뤄졌습니다.",
+        "title": "서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감",
+        "body": "AI타임스·매일경제·전자신문 등이 전한 IT·AI 흐름입니다. 서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감 이어서 '“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는?', '韓 디스플레이, '칩플레이션' 속 3분기까지 외형 성장…수익성은 주춤'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "뷰런테크놀로지, CES 2027서 ‘AI 파운더리’ 공개",
+            "text": "서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218504"
+          },
+          {
+            "text": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는?",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12235358"
+            "url": "https://www.mk.co.kr/news/stock/12235498"
           },
           {
-            "text": "구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261216065000017"
-          },
-          {
-            "text": "내달 CES 앞두고 힘받는 '로봇 ETF'…최근 1개월 수익률 최고 40%",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261216061200008"
+            "text": "韓 디스플레이, '칩플레이션' 속 3분기까지 외형 성장…수익성은 주춤",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261216000224"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
-        "body": "연합뉴스 사회·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄 이어서 '관악구 신림동 동부 7억 4천만원… 최근 3년 신고가 [MAI부동산]', '강서구 가양동 한보구암마을 59.58㎡, 9억 4천만원 거래… 최근 3년'도 함께 다뤄졌습니다.",
+        "title": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+        "body": "매일경제·연합뉴스 산업·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. “재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들 이어서 '통합 대한항공, 국토부 운항증명 승인 받아…17일 출범준비 완료', '재건축조합원들 청와대 앞 집회…\"초과이익 환수는 재산권 침해\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261216050400051"
+            "text": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12235505"
           },
           {
-            "text": "관악구 신림동 동부 7억 4천만원… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235284"
+            "text": "통합 대한항공, 국토부 운항증명 승인 받아…17일 출범준비 완료",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261216103900003"
           },
           {
-            "text": "강서구 가양동 한보구암마을 59.58㎡, 9억 4천만원 거래… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235282"
+            "text": "재건축조합원들 청와대 앞 집회…\"초과이익 환수는 재산권 침해\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261215147500003"
           }
         ]
       },
@@ -137,37 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
-        "body": "매일경제 등이 전한 사회·생활 흐름입니다. ‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만 이어서 '뉴온, 롯데중앙연구소와 기능성 표시식품 공동개발 MOU', '스트레칭부터 미술 감상까지…글로벌세아, 직원 복지 다각화'도 함께 다뤄졌습니다.",
+        "title": "“건강한 일상이 기부로 이어져”…헥토그룹, 걸음 모아 소아암 환아 지원",
+        "body": "매일경제·연합뉴스 사회 등이 전한 사회·생활 흐름입니다. “건강한 일상이 기부로 이어져”…헥토그룹, 걸음 모아 소아암 환아 지원 이어서 '정점식 “거짓말쟁이 한준호, 장관 인정 못해…‘한준호 방지법’ 추진”', '\"위기가구 조기 발견\"…양천구 '명예사회복지공무원' 늘린다'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "‘트럼프식 G20’에 무너진 만장일치 외교…“부자삼촌 주최 가족휴가” 비난만",
+            "text": "“건강한 일상이 기부로 이어져”…헥토그룹, 걸음 모아 소아암 환아 지원",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12235357"
+            "url": "https://www.mk.co.kr/news/business/12235508"
           },
           {
-            "text": "뉴온, 롯데중앙연구소와 기능성 표시식품 공동개발 MOU",
+            "text": "정점식 “거짓말쟁이 한준호, 장관 인정 못해…‘한준호 방지법’ 추진”",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12235356"
+            "url": "https://www.mk.co.kr/news/politics/12235507"
           },
           {
-            "text": "스트레칭부터 미술 감상까지…글로벌세아, 직원 복지 다각화",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12235355"
-          }
-        ]
-      },
-      {
-        "key": "mom",
-        "label": "맘카페·육아",
-        "emoji": "🌿",
-        "title": "요즘 고등학교 급식 수준 근황",
-        "body": "보배드림에서 '요즘 고등학교 급식 수준 근황' 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "요즘 고등학교 급식 수준 근황",
-            "source": "보배드림",
-            "url": "https://www.bobaedream.co.kr/view?code=best&No=1055501&vdate="
+            "text": "\"위기가구 조기 발견\"…양천구 '명예사회복지공무원' 늘린다",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261216107400004"
           }
         ]
       },
@@ -175,18 +161,37 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]",
-        "body": "매일경제 부동산에서 '영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "젠슨 황, 'CES 2027'서 대외 활동 재개…'AI 서버 임대' 전환 전략 주목",
+        "body": "전자신문에서 '젠슨 황, 'CES 2027'서 대외 활동 재개…'AI 서버 임대' 전환 전략 주목' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235283"
+            "text": "젠슨 황, 'CES 2027'서 대외 활동 재개…'AI 서버 임대' 전환 전략 주목",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261216000215"
           },
           {
-            "text": "성북구 길음현대 59.98㎡ 7억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "text": "위블록, 글로벌 부동산 토큰화 나선다…SGC와 업무협약",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235281"
+            "url": "https://www.mk.co.kr/news/stock/12235444"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "[동남정보보호클러스터] AI 보안 위협 대응할 '초광역 클러스터' 협력 이끈다",
+        "body": "전자신문에서 '[동남정보보호클러스터] AI 보안 위협 대응할 '초광역 클러스터' 협력 이끈다' 글이 올라왔습니다. 전자신문에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "[동남정보보호클러스터] AI 보안 위협 대응할 '초광역 클러스터' 협력 이끈다",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261216000115"
+          },
+          {
+            "text": "엔비디아, 中 수출 허용 AI 칩마저 출하 중단…주가 52주 신저가",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261216000214"
           }
         ]
       }
@@ -195,67 +200,39 @@
     "past": []
   },
   "stats": {
-    "sources": 33,
+    "sources": 34,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 33.4
+    "elapsed_sec": 34.2
   },
   "ranks": [
     {
-      "k": "한준호",
-      "r": 320,
+      "k": "AI",
+      "r": 264,
       "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx4h8F_Qk6oTkDYNWZbrm-xAqF6E-RkDY7Cq8IoAMA7dzNrgEC2_N7XvyL69s",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218504_223152_1351.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "투수",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkCan-wvbWsGGZOJX4_WWiOJFRVmtMCe65bhkIUFBGRl1M5-c98AHOuqEaxEI",
       "src": "Google Trends"
     },
     {
-      "k": "AI",
-      "r": 307,
+      "k": "최형우",
+      "r": 200,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.29f06feb8f744fb0a155205311ee2c33_R.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "최근",
-      "r": 192,
-      "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216061200008_01_i_P2.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "게임",
-      "r": 177,
-      "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216052700017_01_i_P2.jpg",
-      "src": "트렌드픽 수집"
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7629K-ptnKfYTqoTLBa4IMhv1iX6on0w8cvVwaBy-5cq9xA-sc3KJ7gQbua0",
+      "src": "Google Trends"
     },
     {
       "k": "예고편",
       "r": 177,
       "url": "",
       "img": "https://i.ytimg.com/vi/7pJ9KTuWvpE/hqdefault.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "3년",
-      "r": 177,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "MAI부동산",
-      "r": 177,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "정치",
-      "r": 177,
-      "url": "",
-      "img": "",
       "src": "트렌드픽 수집"
     },
     {
@@ -270,6 +247,34 @@
       "r": 177,
       "url": "",
       "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "ces",
+      "r": 164,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ40F09U_xfgMX1zLugYk8uOa1vN7_TP9wpsC9y6CaaeDyKoJ-W20MC-tYyc40",
+      "src": "Google Trends"
+    },
+    {
+      "k": "지원",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2023/03/20/54/PCM20230320000254990_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "육성",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/08/11/PYH2026081110720005500_P2.jpg",
       "src": "트렌드픽 수집"
     }
   ]
