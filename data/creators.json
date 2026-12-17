@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-17T22:16:41+09:00",
+  "generated_at": "2026-12-18T01:30:42+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 81,
-    "label": "No.81 (12.17)",
-    "date": "2026-12-17"
+    "no": 82,
+    "label": "No.82 (12.18)",
+    "date": "2026-12-18"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,99 +20,99 @@
   "top10": [
     {
       "rank": 1,
+      "keyword": "설운도",
+      "rise": 520,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 2,
       "keyword": "AI",
       "rise": 220,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 2,
-      "keyword": "가정폭력",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
       "rank": 3,
-      "keyword": "어린이",
-      "rise": 200,
-      "source": "Google Trends",
+      "keyword": "고려대",
+      "rise": 192,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
+      "keyword": "학생총회",
+      "rise": 192,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 5,
       "keyword": "SLL",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "keyword": "연구",
+      "rise": 168,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 7,
       "keyword": "생성",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 6,
+      "rank": 8,
       "keyword": "모델",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 7,
-      "keyword": "Show",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "GN",
-      "rise": 163,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
       "rank": 9,
-      "keyword": "중기부",
+      "keyword": "게임",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "해킹",
-      "rise": 148,
+      "keyword": "2년",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.81",
-    "date": "2026-12-17",
-    "label": "12.17",
-    "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-    "lead": "2026-12-17 기준 기사 32건과 커뮤니티·영상·블로그 40건을 6개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "no": "No.82",
+    "date": "2026-12-18",
+    "label": "12.18",
+    "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+    "lead": "2026-12-18 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
     "engine": "rule-based",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…’ 소식이 가장 눈에 띄고, ‘19조 선물보따리면 산타랠리 기대해도…’도 함께 올라왔습니다. IT·AI는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도…’ 보도와 ‘메타, 이미지·동영상 생성 모델 동시…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 중심이고, ‘5억 깎아드릴테니 사가주세요…송파서 급…’도 같이 볼 만합니다. 사회·생활에서는 ‘홍천 산사태 발생지서 3개월여 만에 또 굉음…’를 비롯해 ‘양이로 만나기 위해 이지헤, 100만…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘가정폭력’, ‘어린이’, ‘SLL’, ‘생성’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Good night (Feat. ASH ISLAND)’ — 조회 146,133회로 가장 앞섰습니다. ‘≪어벤져스: 둠스데이≫ 스포일러 리뷰 &…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 가장 눈에 띄고, ‘오늘 코스피 왜 오른 거예요?…열흘째…’도 함께 올라왔습니다. IT·AI는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형…’ 보도와 ‘앤트로픽, 클로드 코드에 실시간 음성…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 중심이고, ‘5억 깎아드릴테니 사가주세요…송파서 급…’도 같이 볼 만합니다. 사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석…’를 비롯해 ‘[속보] 고려대, 대법원장 탄핵 규탄…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘설운도’, ‘AI’, ‘고려대’, ‘학생총회’, ‘SLL’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Good night (Feat. ASH ISLAND)’ — 조회 161,183회로 가장 앞섰습니다. ‘≪어벤져스: 둠스데이≫ 스포일러 리뷰 &…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-        "source": "연합뉴스 경제"
+        "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "url": "https://www.mk.co.kr/news/world/12237251",
+        "source": "매일경제"
       },
       {
         "label": "IT·AI",
-        "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
-        "source": "AI타임스"
+        "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "url": "https://www.mk.co.kr/news/society/12237225",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
@@ -125,16 +125,16 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261217186300017"
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12237251"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218555"
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12237225"
       },
       {
         "rank": 3,
@@ -146,48 +146,53 @@
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261217188600062"
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+        "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12237120"
+        "url": "https://www.mk.co.kr/news/stock/12237217"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "body": "경제·증시에서는 ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입’, ‘금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다’도 함께 올라왔습니다. 연합뉴스 경제, 매일경제 등이 전한 소식입니다.",
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "body": "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘오늘 코스피 왜 오른 거예요?…열흘째 던진 외국인도 이긴 호재’, ‘[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％’도 함께 올라왔습니다. 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217186300017"
-          },
-          {
-            "text": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+            "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12237120"
+            "url": "https://www.mk.co.kr/news/world/12237251"
           },
           {
-            "text": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217176100002"
+            "text": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12237217"
+          },
+          {
+            "text": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12237208"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "body": "IT·AI에서는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로’, ‘폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정’도 함께 올라왔습니다. AI타임스, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "body": "IT·AI에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’, ‘메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로’도 함께 올라왔습니다. 매일경제, AI타임스 등이 전한 소식입니다.",
         "points": [
+          {
+            "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12237225"
+          },
           {
             "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
             "source": "AI타임스",
@@ -197,11 +202,6 @@
             "text": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
             "source": "AI타임스",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218551"
-          },
-          {
-            "text": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217174400008"
           }
         ]
       },
@@ -231,49 +231,36 @@
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-        "body": "사회·생활에서는 ‘홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘양이로 만나기 위해 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑…’, ‘고윤정x김도훈, 사적으로도 통화하는 사이라니..차승원은 사기캐(편스토랑)’도 함께 올라왔습니다. 연합뉴스 사회, 조선일보 등이 전한 소식입니다.",
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "body": "사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 나도 가고싶어’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[속보] 고려대, 대법원장 탄핵 규탄 학생총회 끝내 개회…2000명 정…’, ‘고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의’도 함께 올라왔습니다. 조선일보, 연합뉴스 정치 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261217188600062"
+            "text": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/"
           },
           {
-            "text": "\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑('관종언니')",
+            "text": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워",
             "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5RDIMBVGM3GKMRTGZSGMNDFHA/"
+            "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/"
           },
           {
-            "text": "고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스토랑')",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GFSTSNRTGFRTANJQGI3WCYLCMM/"
-          }
-        ]
-      },
-      {
-        "key": "estate",
-        "label": "부동산·경매",
-        "title": "41억에 낙찰된 김포 아파트",
-        "body": "더쿠에서 ‘41억에 낙찰된 김포 아파트’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "41억에 낙찰된 김포 아파트",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4438465983"
+            "text": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261218002100004"
           }
         ]
       },
       {
         "key": "ai",
         "label": "AI·부업",
-        "title": "드디어 법조계가 무너진다 ai",
-        "body": "보배드림에서 ‘드디어 법조계가 무너진다 ai’ 글이 올라왔습니다.",
+        "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+        "body": "더쿠에서 ‘AI 비서로 티켓팅 가능해서 난리난 놀티켓’ 글이 올라왔습니다.",
         "points": [
           {
-            "text": "드디어 법조계가 무너진다 ai",
-            "source": "보배드림",
-            "url": "https://www.bobaedream.co.kr/view?code=best&No=1056044&vdate="
+            "text": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4438614739"
           }
         ]
       }
@@ -282,30 +269,22 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 13,
+      "count": 10,
       "items": [
         {
           "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
           "kind": "news",
-          "time": "3시간 전",
-          "hot": 80
+          "time": "7시간 전",
+          "hot": 79
         },
         {
           "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
           "kind": "news",
-          "time": "4시간 전",
-          "hot": 79
-        },
-        {
-          "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261217174400008",
-          "kind": "news",
-          "time": "4시간 전",
+          "time": "7시간 전",
           "hot": 78
         },
         {
@@ -313,29 +292,37 @@
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "7시간 전",
           "hot": 77
+        },
+        {
+          "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261217174400008",
+          "kind": "news",
+          "time": "7시간 전",
+          "hot": 76
         },
         {
           "title": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
           "source": "AI타임스",
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
           "kind": "news",
-          "time": "4시간 전",
-          "hot": 76
+          "time": "7시간 전",
+          "hot": 75
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 10,
+      "count": 9,
       "items": [
         {
           "title": "강남4구 집값 올해 상승분 모두 반납",
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12237024",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "7시간 전",
           "hot": 72
         },
         {
@@ -343,7 +330,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12236987",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "7시간 전",
           "hot": 71
         },
         {
@@ -351,7 +338,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12236830",
           "kind": "news",
-          "time": "5시간 전",
+          "time": "8시간 전",
           "hot": 70
         },
         {
@@ -359,7 +346,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/society/12236831",
           "kind": "news",
-          "time": "5시간 전",
+          "time": "8시간 전",
           "hot": 69
         },
         {
@@ -367,7 +354,7 @@
           "source": "매일경제 부동산",
           "url": "https://www.mk.co.kr/news/realestate/12236829",
           "kind": "news",
-          "time": "5시간 전",
+          "time": "8시간 전",
           "hot": 68
         }
       ]
@@ -381,8 +368,8 @@
           "source": "연합뉴스 경제",
           "url": "https://www.yna.co.kr/view/AKR20261217175400002",
           "kind": "news",
-          "time": "4시간 전",
-          "hot": 85
+          "time": "7시간 전",
+          "hot": 83
         }
       ]
     },
@@ -396,43 +383,43 @@
       "count": 12,
       "items": [
         {
-          "title": "육아일기",
+          "title": "광마회귀",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
+          "url": "https://comic.naver.com/webtoon/list?titleId=776601",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "재벌집 막내아들",
+          "title": "나 혼자 만렙 뉴비",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=800770",
+          "url": "https://comic.naver.com/webtoon/list?titleId=773797",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "게임 속 바바리안으로 살아남기",
+          "title": "상남자",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=808482",
+          "url": "https://comic.naver.com/webtoon/list?titleId=751168",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "전직지존",
+          "title": "나 혼자 탑에서 농사",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=852845",
+          "url": "https://comic.naver.com/webtoon/list?titleId=808389",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         },
         {
-          "title": "풍작이에요, 마왕님!",
+          "title": "악당들의 후원자가 되었다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=837486",
+          "url": "https://comic.naver.com/webtoon/list?titleId=844063",
           "kind": "webtoon",
-          "time": "목요일",
+          "time": "금요일",
           "hot": 86
         }
       ]

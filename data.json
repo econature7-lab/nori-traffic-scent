@@ -1,17 +1,17 @@
 {
   "schema": "trendpick/3",
-  "generated_at": "2026-12-17T22:16:41+09:00",
+  "generated_at": "2026-12-18T01:30:42+09:00",
   "issue": {
-    "no": 81,
-    "label": "No.81 (12.17)",
-    "date": "2026-12-17"
+    "no": 82,
+    "label": "No.82 (12.18)",
+    "date": "2026-12-18"
   },
   "stats": {
     "sources": 33,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 35.2
+    "elapsed_sec": 37.4
   },
   "sources": [
     "ABOentertainment",
@@ -22,7 +22,7 @@
     "ILLIT",
     "Lee yoon hee - Topic",
     "MarvelKorea",
-    "Yountoven - Topic",
+    "Stray Kids - Topic",
     "danieldaeschle",
     "gofiber",
     "google-gemini",
@@ -43,7 +43,7 @@
     "슬로우뉴스",
     "연합뉴스 경제",
     "연합뉴스 사회",
-    "연합뉴스 산업",
+    "연합뉴스 정치",
     "저라뎃 JUSTLIKETHAT",
     "조선일보",
     "튜브김민교"
@@ -93,12 +93,12 @@
       "rise": 227
     },
     {
-      "id": "c_a299ae967e",
+      "id": "c_70cd94634d",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "여친있는데도 남자들은 이런농담 하나요..",
-      "url": "https://pann.nate.com/talk/375775775",
+      "title": "오빠여친이 임신했는데 개를 데리고 결혼한다고 엄마...",
+      "url": "https://pann.nate.com/talk/375776756",
       "published": "",
       "time": "최근",
       "img": "",
@@ -112,12 +112,12 @@
       "rise": 227
     },
     {
-      "id": "c_9c43f12d29",
+      "id": "c_9df7bb7b45",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "나랑 남친 둘다 20살이고 같은과 CC야.. 사귄지는 이제 2달쫌넘었어이번 주말에 처음으로 둘이서...",
-      "url": "https://pann.nate.com/talk/375775775",
+      "title": "오빠랑 여친(예비새언니)사이에 애가 생겼다네요. 둘다 28살이에요. 결혼하겠다고 오빠가 집에다...",
+      "url": "https://pann.nate.com/talk/375776756",
       "published": "",
       "time": "최근",
       "img": "",
@@ -131,12 +131,12 @@
       "rise": 227
     },
     {
-      "id": "c_c75028c04f",
+      "id": "c_7457dd8aef",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "학교에 소문이 나버렸어",
-      "url": "https://pann.nate.com/talk/375775812",
+      "title": "천만원 2년 적금에 넣어놓으면",
+      "url": "https://pann.nate.com/talk/375776617",
       "published": "",
       "time": "최근",
       "img": "",
@@ -150,12 +150,12 @@
       "rise": 227
     },
     {
-      "id": "c_55d2aebf8a",
+      "id": "c_1a4c4678f9",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "나랑 남친 둘다 대학생이고 CC야난 1학년이고 남친은 같은과 선배고 사귄지는 100일 좀 넘었어난...",
-      "url": "https://pann.nate.com/talk/375775812",
+      "title": "이자 많이 받나요?. 백수라 이자라도 받아야 살수 있을것 같습니다.",
+      "url": "https://pann.nate.com/talk/375776617",
       "published": "",
       "time": "최근",
       "img": "",
@@ -169,135 +169,17 @@
       "rise": 227
     },
     {
-      "id": "c_64f0fc5e77",
+      "id": "c_4e44c03566",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "하다하다 앨범 커버까지 직접 만드는 지드래곤",
-      "url": "https://theqoo.net/hot/4438498926",
+      "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+      "url": "https://theqoo.net/hot/4438614739",
       "published": "",
       "time": "최근",
       "img": "",
       "keywords": [
         "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_cc7f046d25",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "41억에 낙찰된 김포 아파트",
-      "url": "https://theqoo.net/hot/4438465983",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [
-        "estate"
-      ],
-      "topics": [
-        "estate"
-      ],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_dcbe573560",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "한국인이 기대하고 먹으면 백프로 실망한다는 그 음식",
-      "url": "https://theqoo.net/hot/4438464994",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_55ec45947b",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "연애의 조건 역주행 시초가 투어스라는 유언비어가 돌아서 정정하려고 쓰는 글.jpg",
-      "url": "https://theqoo.net/hot/4438454169",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_77e45c12b8",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "지금 이 비가 너무 수상한 사람들의 모임",
-      "url": "https://theqoo.net/hot/4438447050",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_1d94964e12",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "문어 도둑 맞아서 개빡친 횟집 사장",
-      "url": "https://theqoo.net/hot/4438408038",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_0234898926",
-      "cat": "comm",
-      "source": "보배드림",
-      "source_key": "bobaedream",
-      "title": "드디어 법조계가 무너진다 ai",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056044&vdate=",
-      "published": "",
-      "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/17/21/sera1797509584_28430486.jpg",
-      "keywords": [
-        "보배드림"
       ],
       "sample": false,
       "topics_kw": [
@@ -310,15 +192,110 @@
       "rise": 227
     },
     {
-      "id": "c_40351d985a",
+      "id": "c_f64aae6815",
+      "cat": "comm",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "샤이니 공계 \"늘 당신을 사랑합니다\"",
+      "url": "https://theqoo.net/hot/4438608903",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "더쿠"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_4c02ce478f",
+      "cat": "comm",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "2026년 유행 디저트(음식) 이중에서 몇개 먹어봤어?",
+      "url": "https://theqoo.net/hot/4438587007",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "더쿠"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_57327f4743",
+      "cat": "comm",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "고려대 학생총회 현장중계 유튭채널 : 성령과 부흥",
+      "url": "https://theqoo.net/hot/4438579960",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "더쿠"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_22630a2af9",
+      "cat": "comm",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "ㅈ된 주말날씨 ㄷㄷ",
+      "url": "https://theqoo.net/hot/4438578395",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "더쿠"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_918298fc1d",
+      "cat": "comm",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "[속보] 고려대 학생총회 인원 미달 계속…자정까지 더 대기",
+      "url": "https://theqoo.net/hot/4438561620",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "더쿠"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_63ef1770c8",
       "cat": "comm",
       "source": "보배드림",
       "source_key": "bobaedream",
-      "title": "전공의 시험에서 스마트안경 적발 ㅋㅋㅋ",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056042&vdate=",
+      "title": "자연인 이승윤 건담사진에 댓글단 유부남들",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056056&vdate=",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/17/20/roun1797508492_76140432.png",
+      "img": "https://file1.bobaedream.co.kr/humor/2026/12/18/00/loga1797519738_2097040663.webp",
       "keywords": [
         "보배드림"
       ],
@@ -329,15 +306,15 @@
       "rise": 227
     },
     {
-      "id": "c_da2645cee7",
+      "id": "c_506b7c6677",
       "cat": "comm",
       "source": "보배드림",
       "source_key": "bobaedream",
-      "title": "꼴값 떠는 대한항공 직원들",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056045&vdate=",
+      "title": "한국인에게 일본 욕하는 외국인",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056053&vdate=",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/17/20/etha1797508154_763028011.jpg",
+      "img": "https://file1.bobaedream.co.kr/humor/2026/12/17/23/loga1797519595_1839500607.webp",
       "keywords": [
         "보배드림"
       ],
@@ -348,15 +325,34 @@
       "rise": 227
     },
     {
-      "id": "c_ddf91a74d5",
+      "id": "c_eb04ce0b2e",
       "cat": "comm",
       "source": "보배드림",
       "source_key": "bobaedream",
-      "title": "초비상 걸린 현대차 근황",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056043&vdate=",
+      "title": "겸손몰 팩트 체크",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056052&vdate=",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/17/20/BQQM1797507791_1720063342.webp",
+      "img": "https://file1.bobaedream.co.kr/strange/2026/12/17/23/pkt41797516377_1546498373.jpg",
+      "keywords": [
+        "보배드림"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_acfe7d7ce7",
+      "cat": "comm",
+      "source": "보배드림",
+      "source_key": "bobaedream",
+      "title": "야 반명것들아 왜 이러는것이냐?",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056065&vdate=",
+      "published": "",
+      "time": "최근",
+      "img": "https://file1.bobaedream.co.kr/strange/2026/12/17/23/on441797516434_860279151.jpg",
       "keywords": [
         "보배드림"
       ],
@@ -369,18 +365,20 @@
   ],
   "news": [
     {
-      "id": "n_1c5f256261",
+      "id": "n_fa2860b914",
       "section": "경제·증시",
       "feed_section": "경제·증시",
-      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-      "published": "2026-12-17T20:53:59+09:00",
-      "time": "1시간 전",
-      "fresh": 0.966,
-      "keywords": [],
+      "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/world/12237251",
+      "published": "2026-12-17T23:11:54+09:00",
+      "time": "2시간 전",
+      "fresh": 0.942,
+      "keywords": [
+        "헤드라인"
+      ],
       "noise": false,
-      "img": "https://img.yna.co.kr/photo/cms/2026/02/23/05/PCM20260223000005990_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/18/20261218_01170108000001_S00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 88,
@@ -391,24 +389,70 @@
       "topics": []
     },
     {
-      "id": "n_d8bb9bc76f",
+      "id": "n_f9b91cf1e1",
       "section": "경제·증시",
       "feed_section": "경제·증시",
-      "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+      "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
       "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12237120",
-      "published": "2026-12-17T20:27:29+09:00",
-      "time": "1시간 전",
-      "fresh": 0.955,
+      "url": "https://www.mk.co.kr/news/stock/12237217",
+      "published": "2026-12-17T22:26:35+09:00",
+      "time": "3시간 전",
+      "fresh": 0.923,
       "keywords": [
         "헤드라인"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/17/rcv.NEWSIS.NEWSIS.20261217.NISI20261217_0021572045_R.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/17/rcv.NEWS1.NEWS1.20261217.2026-12-17T155417_1008269214_FINANCE-STOCK_I_R.jpg",
       "sample": false,
       "cat": "news",
       "hot": 87,
       "rise": 254,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "n_f6df8f3fee",
+      "section": "경제·증시",
+      "feed_section": "경제·증시",
+      "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/world/12237208",
+      "published": "2026-12-17T22:19:14+09:00",
+      "time": "3시간 전",
+      "fresh": 0.92,
+      "keywords": [
+        "헤드라인"
+      ],
+      "noise": false,
+      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.a540f2165e494702935d85faa00e5241_R.png",
+      "sample": false,
+      "cat": "news",
+      "hot": 86,
+      "rise": 248,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "n_1c5f256261",
+      "section": "경제·증시",
+      "feed_section": "경제·증시",
+      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+      "source": "연합뉴스 경제",
+      "url": "https://www.yna.co.kr/view/AKR20261217186300017",
+      "published": "2026-12-17T20:53:59+09:00",
+      "time": "4시간 전",
+      "fresh": 0.885,
+      "keywords": [],
+      "noise": false,
+      "img": "https://img.yna.co.kr/photo/cms/2026/02/23/05/PCM20260223000005990_P2.jpg",
+      "sample": false,
+      "cat": "news",
+      "hot": 85,
+      "rise": 242,
       "comments": 0,
       "views": 0,
       "topics_kw": [],
@@ -422,15 +466,15 @@
       "source": "연합뉴스 경제",
       "url": "https://www.yna.co.kr/view/AKR20261217176100002",
       "published": "2026-12-17T18:31:58+09:00",
-      "time": "3시간 전",
-      "fresh": 0.907,
+      "time": "6시간 전",
+      "fresh": 0.826,
       "keywords": [],
       "noise": false,
       "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716970001300_P2.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 86,
-      "rise": 248,
+      "hot": 84,
+      "rise": 236,
       "comments": 0,
       "views": 0,
       "topics_kw": [],
@@ -444,15 +488,15 @@
       "source": "연합뉴스 경제",
       "url": "https://www.yna.co.kr/view/AKR20261217175400002",
       "published": "2026-12-17T18:07:20+09:00",
-      "time": "4시간 전",
-      "fresh": 0.896,
+      "time": "7시간 전",
+      "fresh": 0.815,
       "keywords": [],
       "noise": false,
       "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217175400002_01_i_P2.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 85,
-      "rise": 242,
+      "hot": 83,
+      "rise": 230,
       "comments": 0,
       "views": 0,
       "topics_kw": [
@@ -470,15 +514,15 @@
       "source": "연합뉴스 경제",
       "url": "https://www.yna.co.kr/view/AKR20261217173400003",
       "published": "2026-12-17T18:03:44+09:00",
-      "time": "4시간 전",
-      "fresh": 0.895,
+      "time": "7시간 전",
+      "fresh": 0.814,
       "keywords": [],
       "noise": false,
       "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217173400003_01_i_P2.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 84,
-      "rise": 236,
+      "hot": 82,
+      "rise": 224,
       "comments": 0,
       "views": 0,
       "topics_kw": [],
@@ -492,59 +536,39 @@
       "source": "연합뉴스 경제",
       "url": "https://www.yna.co.kr/view/AKR20261217165300011",
       "published": "2026-12-17T18:00:00+09:00",
-      "time": "4시간 전",
-      "fresh": 0.893,
+      "time": "7시간 전",
+      "fresh": 0.812,
       "keywords": [],
       "noise": false,
       "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217165300011_01_i_P2.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 83,
-      "rise": 230,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "n_84497564e3",
-      "section": "경제·증시",
-      "feed_section": "부동산·정책",
-      "title": "SK하닉 곽노정 \"호실적에 안주하면 안돼\"…본원적 경쟁력 강조",
-      "source": "연합뉴스 산업",
-      "url": "https://www.yna.co.kr/view/AKR20261217172500003",
-      "published": "2026-12-17T17:48:54+09:00",
-      "time": "4시간 전",
-      "fresh": 0.889,
-      "keywords": [],
-      "noise": false,
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/09/PYH2026090903730000301_P2.jpg",
-      "sample": false,
-      "cat": "news",
-      "hot": 82,
-      "rise": 224,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "n_7024a5fc73",
-      "section": "경제·증시",
-      "feed_section": "부동산·정책",
-      "title": "강원랜드, 석탄산업 전환지역 이전기업 3곳 선정",
-      "source": "연합뉴스 산업",
-      "url": "https://www.yna.co.kr/view/AKR20261217171200062",
-      "published": "2026-12-17T17:41:35+09:00",
-      "time": "4시간 전",
-      "fresh": 0.886,
-      "keywords": [],
-      "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217171200062_01_i_P2.jpg",
-      "sample": false,
-      "cat": "news",
       "hot": 81,
       "rise": 218,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "n_8851c17d04",
+      "section": "IT·AI",
+      "feed_section": "경제·증시",
+      "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/society/12237225",
+      "published": "2026-12-17T22:34:17+09:00",
+      "time": "2시간 전",
+      "fresh": 0.927,
+      "keywords": [
+        "헤드라인"
+      ],
+      "noise": false,
+      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.8d7f26200806432e87026f8bda06e7ae_R.png",
+      "sample": false,
+      "cat": "news",
+      "hot": 80,
+      "rise": 212,
       "comments": 0,
       "views": 0,
       "topics_kw": [],
@@ -558,15 +582,15 @@
       "source": "AI타임스",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
       "published": "2026-12-17T18:23:59+09:00",
-      "time": "3시간 전",
-      "fresh": 0.903,
+      "time": "7시간 전",
+      "fresh": 0.822,
       "keywords": [],
       "noise": false,
       "img": "https://cdn.aitimes.com/news/photo/202612/218555_223219_4727.png",
       "sample": false,
       "cat": "news",
-      "hot": 80,
-      "rise": 212,
+      "hot": 79,
+      "rise": 206,
       "comments": 0,
       "views": 0,
       "topics_kw": [
@@ -584,44 +608,18 @@
       "source": "AI타임스",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
       "published": "2026-12-17T18:08:27+09:00",
-      "time": "4시간 전",
-      "fresh": 0.897,
+      "time": "7시간 전",
+      "fresh": 0.816,
       "keywords": [],
       "noise": false,
       "img": "https://cdn.aitimes.com/news/photo/202612/218551_223213_5351.jpg",
-      "sample": false,
-      "cat": "news",
-      "hot": 79,
-      "rise": 206,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "n_6e63e64c75",
-      "section": "IT·AI",
-      "feed_section": "경제·증시",
-      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261217174400008",
-      "published": "2026-12-17T17:56:28+09:00",
-      "time": "4시간 전",
-      "fresh": 0.892,
-      "keywords": [],
-      "noise": false,
-      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
       "sample": false,
       "cat": "news",
       "hot": 78,
       "rise": 200,
       "comments": 0,
       "views": 0,
-      "topics_kw": [
-        "ai"
-      ],
+      "topics_kw": [],
       "topics": [
         "ai"
       ]
@@ -634,8 +632,8 @@
       "source": "AI타임스",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
       "published": "2026-12-17T17:58:03+09:00",
-      "time": "4시간 전",
-      "fresh": 0.892,
+      "time": "7시간 전",
+      "fresh": 0.812,
       "keywords": [],
       "noise": false,
       "img": "https://cdn.aitimes.com/news/photo/202612/218569_223255_3728.png",
@@ -653,6 +651,32 @@
       ]
     },
     {
+      "id": "n_6e63e64c75",
+      "section": "IT·AI",
+      "feed_section": "경제·증시",
+      "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+      "source": "연합뉴스 경제",
+      "url": "https://www.yna.co.kr/view/AKR20261217174400008",
+      "published": "2026-12-17T17:56:28+09:00",
+      "time": "7시간 전",
+      "fresh": 0.811,
+      "keywords": [],
+      "noise": false,
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "sample": false,
+      "cat": "news",
+      "hot": 76,
+      "rise": 188,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "n_75441fa9df",
       "section": "IT·AI",
       "feed_section": "IT·AI",
@@ -660,15 +684,15 @@
       "source": "AI타임스",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
       "published": "2026-12-17T17:49:17+09:00",
-      "time": "4시간 전",
-      "fresh": 0.889,
+      "time": "7시간 전",
+      "fresh": 0.808,
       "keywords": [],
       "noise": false,
       "img": "https://cdn.aitimes.com/news/photo/202612/218578_223250_5117.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 76,
-      "rise": 188,
+      "hot": 75,
+      "rise": 182,
       "comments": 0,
       "views": 0,
       "topics_kw": [],
@@ -684,15 +708,15 @@
       "source": "연합뉴스 경제",
       "url": "https://www.yna.co.kr/view/AKR20261217172100002",
       "published": "2026-12-17T17:47:08+09:00",
-      "time": "4시간 전",
-      "fresh": 0.888,
+      "time": "7시간 전",
+      "fresh": 0.807,
       "keywords": [],
       "noise": false,
       "img": "https://img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102815070001300_P2.jpg",
       "sample": false,
       "cat": "news",
-      "hot": 75,
-      "rise": 182,
+      "hot": 74,
+      "rise": 176,
       "comments": 0,
       "views": 0,
       "topics_kw": [
@@ -710,44 +734,18 @@
       "source": "AI타임스",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
       "published": "2026-12-17T17:42:18+09:00",
-      "time": "4시간 전",
-      "fresh": 0.886,
+      "time": "7시간 전",
+      "fresh": 0.805,
       "keywords": [],
       "noise": false,
       "img": "https://cdn.aitimes.com/news/photo/202612/218579_223252_1424.png",
-      "sample": false,
-      "cat": "news",
-      "hot": 74,
-      "rise": 176,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "n_83483e39b9",
-      "section": "IT·AI",
-      "feed_section": "부동산·정책",
-      "title": "신한울 3·4호기 현장서 AI·로봇으로 사고대응 훈련",
-      "source": "연합뉴스 산업",
-      "url": "https://www.yna.co.kr/view/AKR20261217170500003",
-      "published": "2026-12-17T17:35:33+09:00",
-      "time": "4시간 전",
-      "fresh": 0.883,
-      "keywords": [],
-      "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217170500003_01_i_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 73,
       "rise": 170,
       "comments": 0,
       "views": 0,
-      "topics_kw": [
-        "ai"
-      ],
+      "topics_kw": [],
       "topics": [
         "ai"
       ]
@@ -760,8 +758,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12237024",
       "published": "2026-12-17T17:40:35+09:00",
-      "time": "4시간 전",
-      "fresh": 0.885,
+      "time": "7시간 전",
+      "fresh": 0.804,
       "keywords": [
         "부동산"
       ],
@@ -788,8 +786,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236987",
       "published": "2026-12-17T17:33:57+09:00",
-      "time": "4시간 전",
-      "fresh": 0.882,
+      "time": "7시간 전",
+      "fresh": 0.802,
       "keywords": [
         "부동산"
       ],
@@ -814,8 +812,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236830",
       "published": "2026-12-17T16:59:46+09:00",
-      "time": "5시간 전",
-      "fresh": 0.868,
+      "time": "8시간 전",
+      "fresh": 0.787,
       "keywords": [
         "부동산"
       ],
@@ -842,8 +840,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/society/12236831",
       "published": "2026-12-17T16:59:46+09:00",
-      "time": "5시간 전",
-      "fresh": 0.868,
+      "time": "8시간 전",
+      "fresh": 0.787,
       "keywords": [
         "부동산"
       ],
@@ -870,8 +868,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236829",
       "published": "2026-12-17T16:59:45+09:00",
-      "time": "5시간 전",
-      "fresh": 0.868,
+      "time": "8시간 전",
+      "fresh": 0.787,
       "keywords": [
         "부동산"
       ],
@@ -896,8 +894,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236826",
       "published": "2026-12-17T16:59:44+09:00",
-      "time": "5시간 전",
-      "fresh": 0.868,
+      "time": "8시간 전",
+      "fresh": 0.787,
       "keywords": [
         "부동산"
       ],
@@ -924,8 +922,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236827",
       "published": "2026-12-17T16:59:44+09:00",
-      "time": "5시간 전",
-      "fresh": 0.868,
+      "time": "8시간 전",
+      "fresh": 0.787,
       "keywords": [
         "부동산"
       ],
@@ -952,8 +950,8 @@
       "source": "매일경제 부동산",
       "url": "https://www.mk.co.kr/news/realestate/12236783",
       "published": "2026-12-17T16:34:38+09:00",
-      "time": "5시간 전",
-      "fresh": 0.858,
+      "time": "8시간 전",
+      "fresh": 0.777,
       "keywords": [
         "부동산"
       ],
@@ -971,18 +969,18 @@
       ]
     },
     {
-      "id": "n_aaef6ea890",
+      "id": "n_8fbfd19a27",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-      "source": "연합뉴스 사회",
-      "url": "https://www.yna.co.kr/view/AKR20261217188600062",
-      "published": "2026-12-17T22:11:22+09:00",
-      "time": "5분 전",
-      "fresh": 0.998,
+      "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
+      "published": "2026-12-17T16:20:55+00:00",
+      "time": "9분 전",
+      "fresh": 0.996,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090404920006200_P2.jpg",
+      "img": "https://www.chosun.com/resizer/v2/G5RTSOJQGFRDEYJYMUYWCNDDMQ.jpg?auth=3c58ad2da36665084a223870d7e4edd4da6a7caeddee49437a75b4e4940c914b&smart=true&width=700&height=466",
       "sample": false,
       "cat": "news",
       "hot": 64,
@@ -993,18 +991,18 @@
       "topics": []
     },
     {
-      "id": "n_4091efb675",
+      "id": "n_6e77a62bc0",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑('관종언니')",
+      "title": "와 이 선수가 진짜 두산으로? 당뇨 극복하고 메이저리거까지 '인간 승리'",
       "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5RDIMBVGM3GKMRTGZSGMNDFHA/",
-      "published": "2026-12-17T13:12:00+00:00",
-      "time": "4분 전",
-      "fresh": 0.998,
+      "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MY2DSOJRG42DAY3DGJSWCOBVME/",
+      "published": "2026-12-17T16:15:56+00:00",
+      "time": "14분 전",
+      "fresh": 0.994,
       "keywords": [],
-      "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GZSTMMRRGQ3DOYZTHFSDIMLCMQ.jpg?auth=abe5c8db373eac5cdb25b48b5b2dde1ce231308e82331950680f0da33f89b2b2&smart=true&width=650&height=300",
+      "noise": true,
+      "img": "https://www.chosun.com/resizer/v2/HEYDSMBXMFQWGYJTMJQTQM3CHA.jpg?auth=7ff21f21aa578305ee9a1815ecfd686691e8ebeef5ef9fb1c04058f47ae83640&smart=true&width=700&height=702",
       "sample": false,
       "cat": "news",
       "hot": 63,
@@ -1015,18 +1013,18 @@
       "topics": []
     },
     {
-      "id": "n_34c9d0f84e",
+      "id": "n_3a05d46727",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스토랑')",
+      "title": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워",
       "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GFSTSNRTGFRTANJQGI3WCYLCMM/",
-      "published": "2026-12-17T13:08:00+00:00",
-      "time": "8분 전",
-      "fresh": 0.996,
+      "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/",
+      "published": "2026-12-17T16:13:27+00:00",
+      "time": "16분 전",
+      "fresh": 0.993,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GNRDQZLFMI4DGNJTMYYGIMBZGI.png?auth=2a8cecd413e48c1ab630300703fb8b2e62a0f7aa59ddc6fbc25e56a3c8f63e20&smart=true&width=650&height=362",
+      "img": "https://www.chosun.com/resizer/v2/MUKOPYMADRFHZGXXJEH4ISHE6I.jpg?auth=e00a8f4eea0ada74cdb8e5eebd91c7af849f6fc45e8bd915b4aa5615d9b00244&smart=true&width=4000&height=3000",
       "sample": false,
       "cat": "news",
       "hot": 62,
@@ -1037,20 +1035,18 @@
       "topics": []
     },
     {
-      "id": "n_9847b080f5",
+      "id": "n_b47c2e8a94",
       "section": "사회·생활",
-      "feed_section": "경제·증시",
-      "title": "네타냐후 떠난 이스라엘, 트럼프와 첫 정상회담…이란전 새 국면 맞나",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/world/12237198",
-      "published": "2026-12-17T22:04:46+09:00",
-      "time": "11분 전",
-      "fresh": 0.995,
-      "keywords": [
-        "헤드라인"
-      ],
+      "feed_section": "부동산·정책",
+      "title": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
+      "source": "연합뉴스 정치",
+      "url": "https://www.yna.co.kr/view/AKR20261218002100004",
+      "published": "2026-12-18T01:10:18+09:00",
+      "time": "20분 전",
+      "fresh": 0.992,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.37aafedf23c246888bcebe634d211846_R.jpg",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121723940001300_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 61,
@@ -1061,20 +1057,18 @@
       "topics": []
     },
     {
-      "id": "n_53dc27ea55",
+      "id": "n_a9b9855a65",
       "section": "사회·생활",
-      "feed_section": "경제·증시",
-      "title": "비트코인 떨어지더라니…트럼프 일가 코인·관련주 평가액 88% ‘뚝’",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12237191",
-      "published": "2026-12-17T21:59:37+09:00",
-      "time": "16분 전",
-      "fresh": 0.993,
-      "keywords": [
-        "헤드라인"
-      ],
+      "feed_section": "사회·생활",
+      "title": "“KIA가 잘 묶었더라” 드디어 공개된다. ‘100억’ 홍창기 보상 선수, LG 깜짝 지명 나올까",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/sports/baseball/2026/12/18/GY3DKYJYGE2TANJSMZRGGNZVGQ/",
+      "published": "2026-12-17T16:12:00+00:00",
+      "time": "18분 전",
+      "fresh": 0.992,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.54493eb9b57f48e1865a4b49a5813b96_R.png",
+      "img": "https://www.chosun.com/resizer/v2/MIYGIYTBHA4TGMZRMJRGEOBVME.jpg?auth=606766d191e2ed24ab9f0360df8e7d25e6e320ad6f930f092058907e92eaec54&smart=true&width=647&height=452",
       "sample": false,
       "cat": "news",
       "hot": 60,
@@ -1085,18 +1079,18 @@
       "topics": []
     },
     {
-      "id": "n_e5cb00a239",
+      "id": "n_59319911a5",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "하지원, 갑작스러운 작별인사 왜?..\"두 번의 청춘\" 또 다른 도전 '예고'",
+      "title": "예수 탄생 알린 ‘베들레헴의 별’… 천체 궤도 5억가지 분석해 보니",
       "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MFRDKNBVMJSTQNTCMYYWMOJVGY/",
-      "published": "2026-12-17T13:00:00+00:00",
-      "time": "16분 전",
-      "fresh": 0.993,
+      "url": "https://www.chosun.com/economy/science/2026/12/18/E2JC54742FCY7KB56VXF2IRLU4/",
+      "published": "2026-12-17T16:11:00+00:00",
+      "time": "19분 전",
+      "fresh": 0.992,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/MRSTSY3EGMZGMOBQMM4DQNTDHE.png?auth=4dfaa17095bd7908af80635954e01550a84b7fdddb30a62cbc3e05e8e8b288cf&smart=true&width=650&height=359",
+      "img": "https://www.chosun.com/resizer/v2/LFY4NVHYL5DUZPCPWD2QOAG424.jpg?auth=a800a5e56cfcc4a6d5cc8a6e8710a2ff4e758c370c44d444606ada202538e52a&smart=true&width=2626&height=4096",
       "sample": false,
       "cat": "news",
       "hot": 59,
@@ -1107,20 +1101,18 @@
       "topics": []
     },
     {
-      "id": "n_145fd54c69",
+      "id": "n_f2d832eaaa",
       "section": "사회·생활",
-      "feed_section": "경제·증시",
-      "title": "K-푸드산업혁신협회, K-푸드 지속가능 방안 모색",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/economy/12237187",
-      "published": "2026-12-17T21:53:29+09:00",
-      "time": "22분 전",
-      "fresh": 0.991,
-      "keywords": [
-        "헤드라인"
-      ],
+      "feed_section": "사회·생활",
+      "title": "‘308억 계약하고 미국 간다’ 삼성 떠난 구자욱, 24시간 비행부터 새로운 도전 “시차 적응이 힘들더라”",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/sports/baseball/2026/12/18/GM3DIYZUGA3DSZTFHFRWMMDDHE/",
+      "published": "2026-12-17T16:10:00+00:00",
+      "time": "20분 전",
+      "fresh": 0.992,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.07e17448b7aa4944aa09d62db086ff02_R.jpg",
+      "img": "https://www.chosun.com/resizer/v2/MMZTCZRWMY2TEZBQHFRTGMZXHA.jpg?auth=dff68b341ad199b70ccf872213ad06098ec4185607052281fb4932c996872595&smart=true&width=530&height=673",
       "sample": false,
       "cat": "news",
       "hot": 58,
@@ -1131,18 +1123,18 @@
       "topics": []
     },
     {
-      "id": "n_a80db57b9a",
+      "id": "n_7f5ee15af9",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "47세 이규한, 2세에 긍정적..“♥솔비 만나고 자식관 바뀌어, 안 무섭다” (‘끼리끼리2’)",
-      "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MUZDEM3CMYYGMNJQGIYTKNZQMY/",
-      "published": "2026-12-17T12:54:00+00:00",
-      "time": "22분 전",
-      "fresh": 0.991,
+      "title": "[속보] 고려대 학생총회, 2년 만에 개의…2천명 정족수 달성",
+      "source": "연합뉴스 사회",
+      "url": "https://www.yna.co.kr/view/AKR20261218002000004",
+      "published": "2026-12-18T01:05:21+09:00",
+      "time": "25분 전",
+      "fresh": 0.99,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GYYTMMRZHFSTGOBYMU2TEMRWG4.png?auth=89241d1d00d72839b75daa2a8b6120fd4d3e3f76d4c0ddb8a89b935f7772c503&smart=true&width=650&height=362",
+      "img": "https://img.yna.co.kr/photo/cms/2023/08/24/52/PCM20230824000052990_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 57,
@@ -1160,7 +1152,7 @@
       "kind": "long",
       "title": "Good night (Feat. ASH ISLAND)",
       "channel": "BE'O - Topic",
-      "views": 146133,
+      "views": 161183,
       "published": "2026-12-16T09:04:16Z",
       "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=R7cHKQ2rw7w",
@@ -1184,7 +1176,7 @@
       "kind": "long",
       "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
       "channel": "무비띵크_Movie Think",
-      "views": 1321100,
+      "views": 1417410,
       "published": "2026-12-16T12:23:12Z",
       "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=4dSnwp8xnGs",
@@ -1203,19 +1195,19 @@
       "topics": []
     },
     {
-      "id": "y_15f3d78a58",
+      "id": "y_4d45bffc65",
       "rank": 3,
       "kind": "long",
-      "title": "자기가 죽여놓고 웃고 있어요",
-      "channel": "괴물쥐 유튜브",
-      "views": 550418,
-      "published": "2026-12-16T14:01:01Z",
-      "time": "23시간 전",
-      "url": "https://www.youtube.com/watch?v=BgL4UBmyLbg",
-      "img": "https://i.ytimg.com/vi/BgL4UBmyLbg/hqdefault.jpg",
+      "title": "\"우린 여기서 이런 선택을 해버려\", 모든 팀들이 피하고 싶어했던 대처 불가능한 밴픽 | 2026 SLL WINTER 8강",
+      "channel": "스맵",
+      "views": 399551,
+      "published": "2026-12-17T05:55:41Z",
+      "time": "10시간 전",
+      "url": "https://www.youtube.com/watch?v=nuLEVjwp480",
+      "img": "https://i.ytimg.com/vi/nuLEVjwp480/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "괴물쥐 유튜브",
+      "source": "스맵",
       "hot": 75,
       "rise": 235,
       "comments": 0,
@@ -1232,7 +1224,7 @@
       "kind": "long",
       "title": "참을 수 없는 건 이별뿐이라서",
       "channel": "Lee yoon hee - Topic",
-      "views": 366131,
+      "views": 374315,
       "published": "2026-12-13T03:03:04Z",
       "time": "4일 전",
       "url": "https://www.youtube.com/watch?v=TGPA37jWtJg",
@@ -1256,7 +1248,7 @@
       "kind": "long",
       "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
       "channel": "ABOentertainment",
-      "views": 599984,
+      "views": 603740,
       "published": "2026-12-13T23:00:18Z",
       "time": "3일 전",
       "url": "https://www.youtube.com/watch?v=7pJ9KTuWvpE",
@@ -1275,19 +1267,19 @@
       "topics": []
     },
     {
-      "id": "y_aed737900d",
+      "id": "y_15f3d78a58",
       "rank": 6,
       "kind": "long",
-      "title": "'SLL 최약체?' 교톰사고팀 드디어 대회 출격｜SLL EP.12",
-      "channel": "튜브김민교",
-      "views": 646037,
-      "published": "2026-12-15T23:18:03Z",
+      "title": "자기가 죽여놓고 웃고 있어요",
+      "channel": "괴물쥐 유튜브",
+      "views": 587772,
+      "published": "2026-12-16T14:01:01Z",
       "time": "1일 전",
-      "url": "https://www.youtube.com/watch?v=GUTOE2YiZZk",
-      "img": "https://i.ytimg.com/vi/GUTOE2YiZZk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BgL4UBmyLbg",
+      "img": "https://i.ytimg.com/vi/BgL4UBmyLbg/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "튜브김민교",
+      "source": "괴물쥐 유튜브",
       "hot": 72,
       "rise": 220,
       "comments": 0,
@@ -1304,7 +1296,7 @@
       "kind": "long",
       "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
       "channel": "ILLIT",
-      "views": 1768455,
+      "views": 2088654,
       "published": "2026-12-16T11:00:00Z",
       "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=wMGpj3HZjHE",
@@ -1328,7 +1320,7 @@
       "kind": "long",
       "title": "[어벤져스: 둠스데이] 둠의 위협에 맞서는 비장한 결집",
       "channel": "MarvelKorea",
-      "views": 233444,
+      "views": 239230,
       "published": "2026-12-16T09:00:33Z",
       "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=08iDYeocz3k",
@@ -1347,19 +1339,19 @@
       "topics": []
     },
     {
-      "id": "y_4d45bffc65",
+      "id": "y_d1e804b636",
       "rank": 9,
       "kind": "long",
-      "title": "\"우린 여기서 이런 선택을 해버려\", 모든 팀들이 피하고 싶어했던 대처 불가능한 밴픽 | 2026 SLL WINTER 8강",
-      "channel": "스맵",
-      "views": 323129,
-      "published": "2026-12-17T05:55:41Z",
-      "time": "7시간 전",
-      "url": "https://www.youtube.com/watch?v=nuLEVjwp480",
-      "img": "https://i.ytimg.com/vi/nuLEVjwp480/hqdefault.jpg",
+      "title": "\"저라뎃만 할 수 있는 플레이\" 불리한 게임 뒤집는 슈퍼스타 저라뎃ㄷㄷ｜2026 SLL 본선 첫 경기",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "views": 425852,
+      "published": "2026-12-16T14:38:33Z",
+      "time": "1일 전",
+      "url": "https://www.youtube.com/watch?v=V0PIU2kabu8",
+      "img": "https://i.ytimg.com/vi/V0PIU2kabu8/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "스맵",
+      "source": "저라뎃 JUSTLIKETHAT",
       "hot": 69,
       "rise": 205,
       "comments": 0,
@@ -1371,19 +1363,19 @@
       "topics": []
     },
     {
-      "id": "y_161eb1513b",
+      "id": "y_0fe5e412f5",
       "rank": 10,
       "kind": "long",
-      "title": "Love isn't a weapon",
-      "channel": "Yountoven - Topic",
-      "views": 114006,
-      "published": "2026-12-14T09:04:21Z",
-      "time": "3일 전",
-      "url": "https://www.youtube.com/watch?v=pYhbFj-nMuA",
-      "img": "https://i.ytimg.com/vi/pYhbFj-nMuA/hqdefault.jpg",
+      "title": "Irreplaceable",
+      "channel": "Stray Kids - Topic",
+      "views": 90644,
+      "published": "2026-12-17T05:02:52Z",
+      "time": "11시간 전",
+      "url": "https://www.youtube.com/watch?v=6qz_nkDlcQo",
+      "img": "https://i.ytimg.com/vi/6qz_nkDlcQo/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "Yountoven - Topic",
+      "source": "Stray Kids - Topic",
       "hot": 68,
       "rise": 200,
       "comments": 0,
@@ -1400,7 +1392,7 @@
       "kind": "long",
       "title": "현혹 | 메인 예고편 | 디즈니+",
       "channel": "Disney Plus Korea 디즈니 플러스 코리아",
-      "views": 1224710,
+      "views": 1296859,
       "published": "2026-12-15T00:00:08Z",
       "time": "2일 전",
       "url": "https://www.youtube.com/watch?v=8OKj5R-9u_c",
@@ -1419,19 +1411,19 @@
       "topics": []
     },
     {
-      "id": "y_d1e804b636",
+      "id": "y_aed737900d",
       "rank": 12,
       "kind": "long",
-      "title": "\"저라뎃만 할 수 있는 플레이\" 불리한 게임 뒤집는 슈퍼스타 저라뎃ㄷㄷ｜2026 SLL 본선 첫 경기",
-      "channel": "저라뎃 JUSTLIKETHAT",
-      "views": 403680,
-      "published": "2026-12-16T14:38:33Z",
-      "time": "22시간 전",
-      "url": "https://www.youtube.com/watch?v=V0PIU2kabu8",
-      "img": "https://i.ytimg.com/vi/V0PIU2kabu8/hqdefault.jpg",
+      "title": "'SLL 최약체?' 교톰사고팀 드디어 대회 출격｜SLL EP.12",
+      "channel": "튜브김민교",
+      "views": 660862,
+      "published": "2026-12-15T23:18:03Z",
+      "time": "1일 전",
+      "url": "https://www.youtube.com/watch?v=GUTOE2YiZZk",
+      "img": "https://i.ytimg.com/vi/GUTOE2YiZZk/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "저라뎃 JUSTLIKETHAT",
+      "source": "튜브김민교",
       "hot": 66,
       "rise": 190,
       "comments": 0,
@@ -1445,31 +1437,27 @@
   ],
   "blogs": [
     {
-      "id": "b_79176c7c20",
-      "title": "Show GN: 갈비스 - 결제 버튼 앞에서 멈추는 AI 에이전트",
+      "id": "b_b554b280f3",
+      "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "time": "3시간 전",
-      "desc": "AI 에이전트 실사용 후기에서 제일 많이 보이는 불만이 「시키지 않은 걸 했다」였습니다. 그래서 갈비스는 「어디서 멈추나」부터 정하고 만들었습니다. [멈추는 선] 결제·예매·전송처럼 되돌리기 어려운 건 무조건 묻고, 금액이 바뀌면 다시 묻습니다 그 직전까지는 끝까지 갑니다. 최저가는 쿠폰·배송비 넣은 실결제가 비교 → 장",
+      "url": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "time": "56분 전",
+      "desc": "캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22 를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음 공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축 을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업자는 명령 사실을 이용자에게 알릴",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39163/p2016939137d75489af8a236c16fc7e0",
+      "img": "https://social.news.hada.io/topic/39181/p3121974de828138cce35837bff6ebd2",
       "sample": false,
       "cat": "web",
       "hot": 62,
       "rise": 140,
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
+      "topics_kw": [],
+      "topics": []
     },
     {
       "id": "b_9488083468",
       "title": "“집값 오른 게 내 잘못이냐”고 반문하는 사람들에게",
       "source": "슬로우뉴스",
       "url": "https://slownews.kr/171348",
-      "time": "4시간 전",
+      "time": "8시간 전",
       "desc": "우리나라 부의 절반가량인 47%는 상위 10%가 소유하고 있다. 하위 50%의 몫은 8.9%에 불과하다. 상위 10%가 보유한 순자산이 하위 50%의 순자산을 모두 합친 것보다 5배 이상 많다. ‘2 대 8의 사회’를 넘어 ‘1 대 9의 사회’로 자산 불균형이 심화하고 있다. 최근 국가데이터처(옛 통계청)가 발표한 ‘20",
       "keywords": [
         "경제",
@@ -1488,18 +1476,18 @@
       ]
     },
     {
-      "id": "b_66bad6aa15",
-      "title": "시놀로지, 기업 프라이빗AI·보안 수요에 한국 매출 30%↑…데이터 관리·영상보안 사업 강화",
+      "id": "b_be2aa1e9c1",
+      "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
       "source": "바이라인네트워크",
-      "url": "https://byline.network/2026/12/17-644/",
-      "time": "3시간 전",
-      "desc": "글로벌 데이터 관리 솔루션 기업 시놀로지(Synology)가 국내 기업용 스토리지를 비롯한 데이터 관리·보호, 영상보안 솔루션 사업을 한층 강화한다. 올해 한국 시장에서 전년 대비 약 30%의 매출 성장을 거둔 시놀로지는 AI 시대 기업들이 데이터를 안전하게 저장·보호해 업무에 활용해 생산성을 높일 수 있도록 적극 지원할",
+      "url": "https://byline.network/2026/12/17_28172763/",
+      "time": "1시간 전",
+      "desc": "모두 이용자를 대신해 일하는 비서를 자처하지만 자세히 들여다보면 조금씩 잘하는 일이 다르다. 지금 시점에서는 어떤 AI가 가장 똑똑한지버다 내가 무엇을 대신 맡기고 싶은지에 따라 에이전트를 선택할 필요가 있다. 국내에서 쓸 수 있는 AI 에이전트들을 살펴봤다.",
       "keywords": [
+        "AI",
         "기사",
-        "엔터프라이즈 IT",
-        "AI"
+        "AI 에이전트"
       ],
-      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/Synology-Victor-Wang_261217.jpg",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/다재다능한-AI-비서의-하루.jpg",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1516,7 +1504,7 @@
       "title": "씨엔티테크, 벤처스튜디오 1호 ‘닥터 두리틀’ 흥행 가능성 확인…뮤지컬 일간 예매 7위",
       "source": "벤처스퀘어",
       "url": "https://www.venturesquare.net/1138384/",
-      "time": "1시간 전",
+      "time": "4시간 전",
       "desc": "씨엔티테크의 벤처스튜디오 1호 프로젝트인 창작 XR 뮤지컬 ‘닥터 두리틀’이 12월 17일 낮 12시 30분 기준 NOL 티켓 뮤지컬 일간 예매 순위에서 예매율 3.8%로 7위를 기록했다. 해당 집계 시점에서 국내 창작뮤지컬 가운데 가장 높은 순위다. 씨엔티테크는 에이... The post 씨엔티테크, 벤처스튜디오 1호 ",
       "keywords": [
         "스타트업 가이드",
@@ -1550,14 +1538,14 @@
       "topics": []
     },
     {
-      "id": "b_8caadb91d7",
-      "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
+      "id": "b_34c669f787",
+      "title": "PgBouncer 1.26.2, 비밀번호 'md5'로 로그인할 수 있는 취약점 등 CVE 10건 수정",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "time": "4시간 전",
-      "desc": "A Tiny Cup은 펠트로 만든 가상 카페에서 드립 커피를 내리고 주고받는 웹 서비스입니다. https://atinycup.app 에 접속해 테이블을 열면 바리스타가 되고, 열린 테이블에 앉으면 손님이 됩니다. 로그인이나 설치는 필요 없습니다. 손님이 메뉴판에서 원두를 고르면, 바리스타가 필터를 놓고 원두를 담고 물을 ",
+      "url": "https://news.hada.io/topic?id=39180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "time": "1시간 전",
+      "desc": "PgBouncer 1.6.0부터 1.26.1까지 auth_query 가 비밀번호로 NULL 을 반환하면 문자열 md5 를 실제 비밀번호로 저장하고 인증을 허용 하는 취약점이 있었음 비밀번호가 만료됐거나 설정되지 않은 계정이 영향을 받았으며, SCRAM-SHA-256 인증을 사용해도 취약했고 기존 비밀번호 만료 관련 보안 ",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39160/p176dde54ce7ee502327468a7ffd72e1",
+      "img": "https://social.news.hada.io/topic/39180/pe4f58ea92e5842b2fa10ae9d1aaeb0c",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1570,7 +1558,7 @@
       "title": "글항아리 논쟁의 본질, 책임질 수 없는 글에는 서명하지 않는 게 맞다.",
       "source": "슬로우뉴스",
       "url": "https://slownews.kr/171320",
-      "time": "10시간 전",
+      "time": "14시간 전",
       "desc": "라벨과 서명 지난 12월 9일, 출판사 글항아리가 번역서 한 권의 판매를 멈추고 책값을 모두 돌려주겠다고 밝혔다. 문제가 된 책은 10월 16일에 출판된 콜린 우다드의 <분열하는 미국>이다. 이 책은 인공지능이 옮긴 것으로 밝혀졌다. 그런데 번역서엔 ‘김주헌’이라는 번역가의 이름이 찍혀 있었다. 대학에서 경영학과 정치학을",
       "keywords": [
         "사회",
@@ -1585,18 +1573,18 @@
       "topics": []
     },
     {
-      "id": "b_450a5ec5db",
-      "title": "이소영 중기부 장관이 2026 코스포 타운홀에서 약속한 것들",
+      "id": "b_283345346a",
+      "title": "[플레이BN] 게임이 노동이 된 시대, ‘쁘띠플래닛’이 주는 휴식",
       "source": "바이라인네트워크",
-      "url": "https://byline.network/2026/12/83942809240204234/",
-      "time": "5시간 전",
-      "desc": "이소영 중소벤처기업부 장관은 지난 15일 서울 강남구 마루180에서 열린 스타트업 타운홀 미팅에서 내년 초부터 코스포 방문을 예고했다. 코리아스타트업포럼(이하 코스포)이 주최한 이날 행사에는 이 장관을 비롯해 목승환 중기부 창업벤처혁신실장, 김재원 코스포 의장 겸 엘리스그룹 대표, 이도경 본에이아이 대표, 이재원 NXN랩",
+      "url": "https://byline.network/2026/12/17-646/",
+      "time": "1시간 전",
+      "desc": "하루 일과를 마치고 게임에 접속하면 또다른 일이 시작됩니다. 일일·주간 임무와 같은 숙제를 하고, 이를 통해 얻은 한정된 재화를 어떻게 효율적으로 사용할지 고민합니다. 다른 이용자에게 뒤처지지 않으려 매일 시간과 노력을 쏟던 제 과거 모습입니다. 재미와 휴식을 위해 시작한 게임이 어느새 노동이 돼 있었죠. 호요버스가 최근",
       "keywords": [
         "기사",
-        "스타트업",
-        "중기부"
+        "콘텐츠·게임",
+        "게임"
       ],
-      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/Yousoyeong-MSS.jpg",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/39.jpg",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1609,7 +1597,7 @@
       "title": "유메타랩, 운세 산업에 AI 기술 접목…‘호리AI’ 출시 10개월 만에 매출 30억원",
       "source": "벤처스퀘어",
       "url": "https://www.venturesquare.net/1138376/",
-      "time": "1시간 전",
+      "time": "4시간 전",
       "desc": "유메타랩의 대화형 운명학 서비스 ‘호리AI’가 베타서비스 출시 10개월 만에 누적 이용자 35만명과 매출 30억원을 달성했다. 자체 계산 엔진과 거대언어모델의 역할을 분리하고 동서양의 약 15종 운명학 도구를 활용한 교차 해석 기능을 구현했다. 운명학 전문 연구 조직 ... The post 유메타랩, 운세 산업에 AI 기",
       "keywords": [
         "뉴스 모음",
@@ -1647,31 +1635,27 @@
       "topics": []
     },
     {
-      "id": "b_caccee1a1b",
-      "title": "Show GN: AI를 활용해 1인 개발로 만든 iOS 게임 '워딩'을 소개합니다. 지난 12월 15일 출시했습니다.",
+      "id": "b_fae5feaea7",
+      "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "time": "5시간 전",
-      "desc": "규칙은 한 줄입니다. 보드에 놓인 상대 단어를 향해 뜻이 가까운 단어를 입력해 쏘면, 그 단어를 내 것으로 뺏어옵니다. 예를 들어 상대의 '얼음' 옆에 '빙하'를 치면 얼음과 눈까지 한 번에 넘어오는 식이라, 9대5로 지고 있다가 마지막 한 수로 판이 뒤집히기도 합니다. 꼬맨틀처럼 임베딩으로 의미 유사도를 재는 방식을 1",
+      "url": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "time": "1시간 전",
+      "desc": "Apple의 디스크 공간 진단 프로파일 을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음 iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가 하는 현상이 반복됨 파일 시스템 메타데이터를 분석한 결과,",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39159/p8594d7b82b1854575f762ce8f0f9937",
+      "img": "https://social.news.hada.io/topic/39179/p38698282c757f46a2dbb822c9ed33b4",
       "sample": false,
       "cat": "web",
       "hot": 62,
       "rise": 140,
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
+      "topics_kw": [],
+      "topics": []
     },
     {
       "id": "b_a07f8047f1",
       "title": "Slow Letter: December 17, 2026.",
       "source": "슬로우뉴스",
       "url": "https://slownews.kr/171312",
-      "time": "12시간 전",
+      "time": "16시간 전",
       "desc": "Howard Lutnick Demanded a 15% Stake in Samsung Electronics. So reports the Financial Times. Last August, just before Lee Jae-myung (President) left to meet Trump (U.S. President), ",
       "keywords": [
         "slowletter_english_version"
@@ -1690,7 +1674,7 @@
     {
       "id": "o_d319eba04d",
       "repo": "openai/plugins",
-      "stars": 10769,
+      "stars": 10946,
       "today": 1238,
       "lang": "JavaScript",
       "desc": "OpenAI Plugins",
@@ -1701,7 +1685,7 @@
     {
       "id": "o_6ef6a81d18",
       "repo": "mattpocock/skills",
-      "stars": 350338,
+      "stars": 350529,
       "today": 1341,
       "lang": "Shell",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -1712,7 +1696,7 @@
     {
       "id": "o_2ee009de68",
       "repo": "shanraisshan/claude-code-best-practice",
-      "stars": 71995,
+      "stars": 72178,
       "today": 1270,
       "lang": "HTML",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -1723,7 +1707,7 @@
     {
       "id": "o_4daf8da327",
       "repo": "google-gemini/gemini-skills",
-      "stars": 5689,
+      "stars": 5789,
       "today": 242,
       "lang": "Python",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -1734,7 +1718,7 @@
     {
       "id": "o_b3660b9c3e",
       "repo": "danieldaeschle/rusty-teams",
-      "stars": 2909,
+      "stars": 2958,
       "today": 669,
       "lang": "Rust",
       "desc": "A fast, native Microsoft Teams chat client.",
@@ -1745,7 +1729,7 @@
     {
       "id": "o_595a4a219f",
       "repo": "gofiber/fiber",
-      "stars": 40859,
+      "stars": 40888,
       "today": 388,
       "lang": "Go",
       "desc": "⚡️ Express inspired web framework written in Go",
@@ -1763,7 +1747,7 @@
       "category": "생산성",
       "publisher": "Meta Platforms, Inc.",
       "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d1/5e/31d15e86-2744-b993-b2a7-830a229d159d/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
       "sample": false
     },
     {
@@ -1822,14 +1806,14 @@
       "sample": false
     },
     {
-      "id": "a_d1f382089c",
+      "id": "a_820fd32b92",
       "platform": "앱스토어",
       "rank": 7,
-      "name": "이음큐브 - 모두의 AI",
-      "category": "생산성",
-      "publisher": "Daum Corp.",
-      "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id6824723650?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/72/de/2572deba-c69a-fc23-2955-0ed0a8c68216/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+      "name": "대한항공 My",
+      "category": "여행",
+      "publisher": "Korean Air Lines Co., Ltd",
+      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/e8/ff/d0e8ff24-7728-8925-d599-0308ec8931f1/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
       "sample": false
     },
     {
@@ -1844,14 +1828,14 @@
       "sample": false
     },
     {
-      "id": "a_820fd32b92",
+      "id": "a_d1f382089c",
       "platform": "앱스토어",
       "rank": 9,
-      "name": "대한항공 My",
-      "category": "여행",
-      "publisher": "Korean Air Lines Co., Ltd",
-      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/e8/ff/d0e8ff24-7728-8925-d599-0308ec8931f1/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+      "name": "이음큐브 - 모두의 AI",
+      "category": "생산성",
+      "publisher": "Daum Corp.",
+      "url": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%9D%8C%ED%81%90%EB%B8%8C-%EB%AA%A8%EB%91%90%EC%9D%98-ai/id6824723650?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/72/de/2572deba-c69a-fc23-2955-0ed0a8c68216/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
       "sample": false
     },
     {
@@ -1978,17 +1962,6 @@
       "sample": false
     },
     {
-      "id": "h_387c671f3d",
-      "name": "Hack4Service: AcessHack",
-      "host": "Hack4Service",
-      "prize": "$ 35",
-      "deadline": "Dec 07 - 18, 2026",
-      "dday": "D-0",
-      "url": "https://hack4service-neurohack.devpost.com/",
-      "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "sample": false
-    },
-    {
       "id": "h_f67a35090d",
       "name": "AI Agents for Founders Challenge — HETIC 2026",
       "host": "HETIC",
@@ -1998,68 +1971,29 @@
       "url": "https://ai-agents-founders-hetic-26.devpost.com/",
       "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png",
       "sample": false
+    },
+    {
+      "id": "h_387c671f3d",
+      "name": "Hack4Service: AcessHack",
+      "host": "Hack4Service",
+      "prize": "$ 35",
+      "deadline": "Dec 07 - 18, 2026",
+      "dday": "D-0",
+      "url": "https://hack4service-neurohack.devpost.com/",
+      "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "sample": false
     }
   ],
   "webtoons": [
     {
-      "id": "w_c35a37879f",
-      "title": "나노마신",
-      "author": "현절무 / 금강불괴 / 한중월야",
+      "id": "w_43fd6f4e69",
+      "title": "광마회귀",
+      "author": "JP / 이히 / 유진성",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=747271",
-      "img": "https://image-comic.pstatic.net/webtoon/747271/thumbnail/thumbnail_IMAG21_d46b4a69-6de0-41be-b368-ce5e74ab8f76.jpg",
-      "star": 9.77,
-      "day": "목요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "현절무 / 금강불괴 / 한중월야 · 목요일 연재 · 평점 9.77",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 85,
-      "rise": 206,
-      "time": "목요일"
-    },
-    {
-      "id": "w_f0d7ffdd86",
-      "title": "마흔 즈음에",
-      "author": "서쿤스",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=836052",
-      "img": "https://image-comic.pstatic.net/webtoon/836052/thumbnail/thumbnail_IMAG21_b475b1ef-5d2a-4afe-a1b4-5b3c6cc577f7.jpg",
-      "star": 9.85,
-      "day": "목요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "서쿤스 · 목요일 연재 · 평점 9.85",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 85,
-      "rise": 204,
-      "time": "목요일"
-    },
-    {
-      "id": "w_353d110d07",
-      "title": "육아일기",
-      "author": "자까",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=812354",
-      "img": "https://image-comic.pstatic.net/webtoon/812354/thumbnail/thumbnail_IMAG21_2896806f-bd3e-48af-b7e2-8e380ff702a4.jpg",
+      "url": "https://comic.naver.com/webtoon/list?titleId=776601",
+      "img": "https://image-comic.pstatic.net/webtoon/776601/thumbnail/thumbnail_IMAG21_7365135131254864183.jpg",
       "star": 9.96,
-      "day": "목요일",
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2069,22 +2003,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "자까 · 목요일 연재 · 평점 9.96",
+      "desc": "JP / 이히 / 유진성 · 금요일 연재 · 평점 9.96",
       "sample": false,
       "cat": "webtoon",
       "hot": 86,
       "rise": 206,
-      "time": "목요일"
+      "time": "금요일"
     },
     {
-      "id": "w_f897537ce5",
-      "title": "재벌집 막내아들",
-      "author": "JP / 김병관 / 산경(山景)",
+      "id": "w_df60f27dfa",
+      "title": "외모지상주의",
+      "author": "박태준",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=800770",
-      "img": "https://image-comic.pstatic.net/webtoon/800770/thumbnail/thumbnail_IMAG21_d2e1e7ee-fc83-4030-a1e7-200378bc088f.jpg",
-      "star": 9.97,
-      "day": "목요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=641253",
+      "img": "https://image-comic.pstatic.net/webtoon/641253/thumbnail/thumbnail_IMAG21_01672165-03c8-44b1-ba0e-ef82c9cfcd10.jpg",
+      "star": 9.44,
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2094,22 +2028,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "JP / 김병관 / 산경(山景) · 목요일 연재 · 평점 9.97",
+      "desc": "박태준 · 금요일 연재 · 평점 9.44",
       "sample": false,
       "cat": "webtoon",
-      "hot": 86,
-      "rise": 202,
-      "time": "목요일"
+      "hot": 83,
+      "rise": 204,
+      "time": "금요일"
     },
     {
-      "id": "w_a14d3f5b7e",
-      "title": "게임 속 바바리안으로 살아남기",
-      "author": "팀 더 지크 / MIDNIGHT STUDIO / 정윤강",
+      "id": "w_738fcd0d1a",
+      "title": "나 혼자 만렙 뉴비",
+      "author": "WAN.Z / 스윙뱃 / 메슬로우",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=808482",
-      "img": "https://image-comic.pstatic.net/webtoon/808482/thumbnail/thumbnail_IMAG21_70db4b46-15ca-4780-98c8-a7ec1668887c.jpg",
+      "url": "https://comic.naver.com/webtoon/list?titleId=773797",
+      "img": "https://image-comic.pstatic.net/webtoon/773797/thumbnail/thumbnail_IMAG21_37c6a85a-d3a6-4afc-909a-420973f63019.jpg",
       "star": 9.93,
-      "day": "목요일",
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2119,22 +2053,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "팀 더 지크 / MIDNIGHT STUDIO / 정윤강 · 목요일 연재 · 평점 9.93",
+      "desc": "WAN.Z / 스윙뱃 / 메슬로우 · 금요일 연재 · 평점 9.93",
       "sample": false,
       "cat": "webtoon",
       "hot": 86,
-      "rise": 194,
-      "time": "목요일"
+      "rise": 200,
+      "time": "금요일"
     },
     {
-      "id": "w_11f1714931",
-      "title": "무사만리행",
-      "author": "운 / 배민기",
+      "id": "w_fe35090156",
+      "title": "상남자",
+      "author": "하늘소 / 도가도 / 김태궁",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=746857",
-      "img": "https://image-comic.pstatic.net/webtoon/746857/thumbnail/thumbnail_IMAG21_9a0d4005-34a6-4fb5-a9dc-61a305cb580d.jpg",
-      "star": 9.9,
-      "day": "목요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=751168",
+      "img": "https://image-comic.pstatic.net/webtoon/751168/thumbnail/thumbnail_IMAG21_db791b21-1a43-4a47-bfe4-09f504e0c246.jpg",
+      "star": 9.97,
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2144,122 +2078,122 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "운 / 배민기 · 목요일 연재 · 평점 9.90",
+      "desc": "하늘소 / 도가도 / 김태궁 · 금요일 연재 · 평점 9.97",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 207,
+      "time": "금요일"
+    },
+    {
+      "id": "w_98427ef7ef",
+      "title": "나 혼자 탑에서 농사",
+      "author": "한치 / 이하경 / sdcknight",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=808389",
+      "img": "https://image-comic.pstatic.net/webtoon/808389/thumbnail/thumbnail_IMAG21_b429c638-a6df-470d-bbb0-7c6dce13813b.jpg",
+      "star": 9.97,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "한치 / 이하경 / sdcknight · 금요일 연재 · 평점 9.97",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 199,
+      "time": "금요일"
+    },
+    {
+      "id": "w_ada4edc7be",
+      "title": "악당들의 후원자가 되었다",
+      "author": "LICO / 조겐 / 봄한방울",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=844063",
+      "img": "https://image-comic.pstatic.net/webtoon/844063/thumbnail/thumbnail_IMAG21_35937af6-6631-4e20-9fc0-5b0efdba7838.jpg",
+      "star": 9.96,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "LICO / 조겐 / 봄한방울 · 금요일 연재 · 평점 9.96",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 197,
+      "time": "금요일"
+    },
+    {
+      "id": "w_528363ea13",
+      "title": "아카데미에서 살아남기",
+      "author": "기린그린 / 코리타",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=820097",
+      "img": "https://image-comic.pstatic.net/webtoon/820097/thumbnail/thumbnail_IMAG21_7a2a90a5-603a-4d6b-955b-1865bffcd8e0.jpg",
+      "star": 9.95,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "기린그린 / 코리타 · 금요일 연재 · 평점 9.95",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 199,
+      "time": "금요일"
+    },
+    {
+      "id": "w_75c3c145e3",
+      "title": "신마 환생",
+      "author": "더블디 / 동동이 / 요비",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=843194",
+      "img": "https://image-comic.pstatic.net/webtoon/843194/thumbnail/thumbnail_IMAG21_70d65687-a186-448b-9c8b-1d4169b68b01.jpg",
+      "star": 9.81,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "더블디 / 동동이 / 요비 · 금요일 연재 · 평점 9.81",
       "sample": false,
       "cat": "webtoon",
       "hot": 85,
       "rise": 205,
-      "time": "목요일"
+      "time": "금요일"
     },
     {
-      "id": "w_8be1fb5cf2",
-      "title": "전직지존",
-      "author": "KHJ / 손민 / 장영훈",
+      "id": "w_bf29bed3f4",
+      "title": "A.I. 닥터",
+      "author": "ZAINO / 쿠큐 / 한산이가",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=852845",
-      "img": "https://image-comic.pstatic.net/webtoon/852845/thumbnail/thumbnail_IMAG21_aece9757-12bb-4d81-aa61-48bf5064e6fe.jpg",
-      "star": 9.94,
-      "day": "목요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "KHJ / 손민 / 장영훈 · 목요일 연재 · 평점 9.94",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 206,
-      "time": "목요일"
-    },
-    {
-      "id": "w_be093ca7b2",
-      "title": "풍작이에요, 마왕님!",
-      "author": "이현민 / 여강현 / 문백경",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=837486",
-      "img": "https://image-comic.pstatic.net/webtoon/837486/thumbnail/thumbnail_IMAG21_95cd6be7-b46a-400d-9e3c-2457e71eb7b3.jpg",
-      "star": 9.98,
-      "day": "목요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "이현민 / 여강현 / 문백경 · 목요일 연재 · 평점 9.98",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 199,
-      "time": "목요일"
-    },
-    {
-      "id": "w_ef09a7ef83",
-      "title": "할배무사와 지존 손녀",
-      "author": "신의철 / 김명현 / 일향(一向)",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=817246",
-      "img": "https://image-comic.pstatic.net/webtoon/817246/thumbnail/thumbnail_IMAG21_c4c5ff01-f64b-4000-b506-5170ef817bb4.jpg",
-      "star": 9.96,
-      "day": "목요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "신의철 / 김명현 / 일향(一向) · 목요일 연재 · 평점 9.96",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 199,
-      "time": "목요일"
-    },
-    {
-      "id": "w_877147b87a",
-      "title": "인외 콤플렉스",
-      "author": "네이버웹툰 작가",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=857023",
-      "img": "https://image-comic.pstatic.net/webtoon/857023/thumbnail/thumbnail_IMAG21_172b3340-12a2-48c9-9408-7ca8a691b6d5.jpg",
-      "star": 9.67,
-      "day": "목요일",
-      "finish": false,
-      "up": false,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "네이버웹툰 작가 · 목요일 연재 · 평점 9.67",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 84,
-      "rise": 203,
-      "time": "목요일"
-    },
-    {
-      "id": "w_9a9bdf7299",
-      "title": "이세계 캠핑으로 힐링 라이프",
-      "author": "일인분 / 맹깐 / 금의행",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=823971",
-      "img": "https://image-comic.pstatic.net/webtoon/823971/thumbnail/thumbnail_IMAG21_749a7e27-b94b-4dad-a165-f7f22a2491b6.jpg",
+      "url": "https://comic.naver.com/webtoon/list?titleId=765804",
+      "img": "https://image-comic.pstatic.net/webtoon/765804/thumbnail/thumbnail_IMAG21_bca18580-e6e1-42d8-8e89-1b496c00ebf7.jpg",
       "star": 9.97,
-      "day": "목요일",
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2269,22 +2203,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "일인분 / 맹깐 / 금의행 · 목요일 연재 · 평점 9.97",
+      "desc": "ZAINO / 쿠큐 / 한산이가 · 금요일 연재 · 평점 9.97",
       "sample": false,
       "cat": "webtoon",
       "hot": 86,
-      "rise": 195,
-      "time": "목요일"
+      "rise": 203,
+      "time": "금요일"
     },
     {
-      "id": "w_6a9d049b3e",
-      "title": "송이연 50살, 이혼 한 달 차",
-      "author": "인유유",
+      "id": "w_c64c8366ee",
+      "title": "회귀수선전",
+      "author": "김무현 / 엄청난",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=835206",
-      "img": "https://image-comic.pstatic.net/webtoon/835206/thumbnail/thumbnail_IMAG21_40de3a76-6d90-4ac6-b148-64e39b350672.jpg",
-      "star": 9.86,
-      "day": "목요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=839827",
+      "img": "https://image-comic.pstatic.net/webtoon/839827/thumbnail/thumbnail_IMAG21_95b7c95e-a595-44de-9f58-482292784b18.jpg",
+      "star": 9.92,
+      "day": "금요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2294,43 +2228,107 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "인유유 · 목요일 연재 · 평점 9.86",
+      "desc": "김무현 / 엄청난 · 금요일 연재 · 평점 9.92",
       "sample": false,
       "cat": "webtoon",
-      "hot": 85,
-      "rise": 193,
-      "time": "목요일"
+      "hot": 86,
+      "rise": 205,
+      "time": "금요일"
+    },
+    {
+      "id": "w_d8e1247816",
+      "title": "천하제일 대사형",
+      "author": "YooN / 북미혼",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=802278",
+      "img": "https://image-comic.pstatic.net/webtoon/802278/thumbnail/thumbnail_IMAG21_5966f77c-52d8-4504-8bd7-e8565f623bbe.jpg",
+      "star": 9.92,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "YooN / 북미혼 · 금요일 연재 · 평점 9.92",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 202,
+      "time": "금요일"
+    },
+    {
+      "id": "w_4160a6fe87",
+      "title": "마왕인데 용사가 너무 많음",
+      "author": "윤선웅 / MIDNIGHT STUDIO / 미립",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=845002",
+      "img": "https://image-comic.pstatic.net/webtoon/845002/thumbnail/thumbnail_IMAG21_e81f32be-295e-45cb-bf83-ffbd1887b90d.jpg",
+      "star": 9.95,
+      "day": "금요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "윤선웅 / MIDNIGHT STUDIO / 미립 · 금요일 연재 · 평점 9.95",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 196,
+      "time": "금요일"
     }
   ],
   "ranks": {
     "all": [
       {
+        "k": "설운도",
+        "r": 520,
+        "url": "",
+        "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM",
+        "src": "Google Trends"
+      },
+      {
         "k": "AI",
         "r": 220,
         "url": "",
-        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+        "img": "https://cdn.aitimes.com/news/photo/202612/218569_223255_3728.png",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "가정폭력",
-        "r": 200,
+        "k": "고려대",
+        "r": 192,
         "url": "",
-        "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7VF9QH-YUj0wOXvP_cw9QpPVdhOd0LabgitAImjDPGq6Q8t9R_B39lYPyvks",
-        "src": "Google Trends"
+        "img": "https://www.chosun.com/resizer/v2/MUKOPYMADRFHZGXXJEH4ISHE6I.jpg?auth=e00a8f4eea0ada74cdb8e5eebd91c7af849f6fc45e8bd915b4aa5615d9b00244&smart=true&width=4000&height=3000",
+        "src": "트렌드픽 수집"
       },
       {
-        "k": "어린이",
-        "r": 200,
+        "k": "학생총회",
+        "r": 192,
         "url": "",
-        "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8OZ2C2r7gHbJfjmjhMzBLJSwUZJmBfNrGDn_qqP-TPemVhzefld5yM8GYBXI",
-        "src": "Google Trends"
+        "img": "https://www.chosun.com/resizer/v2/MUKOPYMADRFHZGXXJEH4ISHE6I.jpg?auth=e00a8f4eea0ada74cdb8e5eebd91c7af849f6fc45e8bd915b4aa5615d9b00244&smart=true&width=4000&height=3000",
+        "src": "트렌드픽 수집"
       },
       {
         "k": "SLL",
         "r": 177,
         "url": "",
-        "img": "https://i.ytimg.com/vi/GUTOE2YiZZk/hqdefault.jpg",
+        "img": "https://i.ytimg.com/vi/nuLEVjwp480/hqdefault.jpg",
         "src": "트렌드픽 수집"
+      },
+      {
+        "k": "연구",
+        "r": 168,
+        "url": "",
+        "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe9LCnTtYOB9_whsK8wueciGnh53MZdd6xaqq_WM5lCL-LzSqvWLvGV5Eg1bo",
+        "src": "Google Trends"
       },
       {
         "k": "생성",
@@ -2347,56 +2345,42 @@
         "src": "트렌드픽 수집"
       },
       {
-        "k": "Show",
+        "k": "게임",
         "r": 163,
         "url": "",
-        "img": "https://social.news.hada.io/topic/39163/p2016939137d75489af8a236c16fc7e0",
+        "img": "https://i.ytimg.com/vi/V0PIU2kabu8/hqdefault.jpg",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "GN",
+        "k": "2년",
         "r": 163,
         "url": "",
-        "img": "https://social.news.hada.io/topic/39163/p2016939137d75489af8a236c16fc7e0",
-        "src": "트렌드픽 수집"
-      },
-      {
-        "k": "중기부",
-        "r": 163,
-        "url": "",
-        "img": "https://cdn.byline.network/wp-content/uploads/2026/12/Yousoyeong-MSS.jpg",
-        "src": "트렌드픽 수집"
-      },
-      {
-        "k": "해킹",
-        "r": 148,
-        "url": "",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716970001300_P2.jpg",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121723940001300_P2.jpg",
         "src": "트렌드픽 수집"
       }
     ],
-    "updated_at": "2026-12-17T22:16:41+09:00"
+    "updated_at": "2026-12-18T01:30:42+09:00"
   },
   "brief": {
-    "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-    "lead": "2026-12-17 기준 기사 32건과 커뮤니티·영상·블로그 40건을 6개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+    "lead": "2026-12-18 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…’ 소식이 가장 눈에 띄고, ‘19조 선물보따리면 산타랠리 기대해도…’도 함께 올라왔습니다. IT·AI는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도…’ 보도와 ‘메타, 이미지·동영상 생성 모델 동시…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 중심이고, ‘5억 깎아드릴테니 사가주세요…송파서 급…’도 같이 볼 만합니다. 사회·생활에서는 ‘홍천 산사태 발생지서 3개월여 만에 또 굉음…’를 비롯해 ‘양이로 만나기 위해 이지헤, 100만…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘AI’, ‘가정폭력’, ‘어린이’, ‘SLL’, ‘생성’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Good night (Feat. ASH ISLAND)’ — 조회 146,133회로 가장 앞섰습니다. ‘≪어벤져스: 둠스데이≫ 스포일러 리뷰 &…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 가장 눈에 띄고, ‘오늘 코스피 왜 오른 거예요?…열흘째…’도 함께 올라왔습니다. IT·AI는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형…’ 보도와 ‘앤트로픽, 클로드 코드에 실시간 음성…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 중심이고, ‘5억 깎아드릴테니 사가주세요…송파서 급…’도 같이 볼 만합니다. 사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석…’를 비롯해 ‘[속보] 고려대, 대법원장 탄핵 규탄…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘설운도’, ‘AI’, ‘고려대’, ‘학생총회’, ‘SLL’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Good night (Feat. ASH ISLAND)’ — 조회 161,183회로 가장 앞섰습니다. ‘≪어벤져스: 둠스데이≫ 스포일러 리뷰 &…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-        "source": "연합뉴스 경제"
+        "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "url": "https://www.mk.co.kr/news/world/12237251",
+        "source": "매일경제"
       },
       {
         "label": "IT·AI",
-        "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
-        "source": "AI타임스"
+        "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "url": "https://www.mk.co.kr/news/society/12237225",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
@@ -2410,26 +2394,26 @@
         "key": "econ",
         "label": "경제·증시",
         "emoji": "📈",
-        "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "body": "경제·증시에서는 ‘HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입’, ‘금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다’도 함께 올라왔습니다. 연합뉴스 경제, 매일경제 등이 전한 소식입니다.",
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "body": "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘오늘 코스피 왜 오른 거예요?…열흘째 던진 외국인도 이긴 호재’, ‘[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％’도 함께 올라왔습니다. 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-            "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모"
-          },
-          {
-            "text": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+            "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12237120",
-            "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입"
+            "url": "https://www.mk.co.kr/news/world/12237251",
+            "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다"
           },
           {
-            "text": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217176100002",
-            "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다"
+            "text": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12237217",
+            "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재"
+          },
+          {
+            "text": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12237208",
+            "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％"
           }
         ]
       },
@@ -2437,9 +2421,15 @@
         "key": "ai",
         "label": "IT·AI",
         "emoji": "🤖",
-        "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "body": "IT·AI에서는 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로’, ‘폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정’도 함께 올라왔습니다. AI타임스, 연합뉴스 경제 등이 전한 소식입니다.",
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "body": "IT·AI에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’, ‘메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로’도 함께 올라왔습니다. 매일경제, AI타임스 등이 전한 소식입니다.",
         "points": [
+          {
+            "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12237225",
+            "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹"
+          },
           {
             "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
             "source": "AI타임스",
@@ -2451,12 +2441,6 @@
             "source": "AI타임스",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
             "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로"
-          },
-          {
-            "text": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261217174400008",
-            "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정"
           }
         ]
       },
@@ -2491,41 +2475,26 @@
         "key": "social",
         "label": "사회·생활",
         "emoji": "🧾",
-        "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-        "body": "사회·생활에서는 ‘홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘양이로 만나기 위해 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑…’, ‘고윤정x김도훈, 사적으로도 통화하는 사이라니..차승원은 사기캐(편스토랑)’도 함께 올라왔습니다. 연합뉴스 사회, 조선일보 등이 전한 소식입니다.",
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "body": "사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 나도 가고싶어’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[속보] 고려대, 대법원장 탄핵 규탄 학생총회 끝내 개회…2000명 정…’, ‘고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의’도 함께 올라왔습니다. 조선일보, 연합뉴스 정치 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261217188600062",
-            "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도"
+            "text": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
+            "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\""
           },
           {
-            "text": "\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑('관종언니')",
+            "text": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워",
             "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5RDIMBVGM3GKMRTGZSGMNDFHA/",
-            "title": "\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑('관종언니')"
+            "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/",
+            "title": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워"
           },
           {
-            "text": "고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스토랑')",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GFSTSNRTGFRTANJQGI3WCYLCMM/",
-            "title": "고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스토랑')"
-          }
-        ]
-      },
-      {
-        "key": "estate",
-        "label": "부동산·경매",
-        "emoji": "🏢",
-        "title": "41억에 낙찰된 김포 아파트",
-        "body": "더쿠에서 ‘41억에 낙찰된 김포 아파트’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "41억에 낙찰된 김포 아파트",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4438465983",
-            "title": "41억에 낙찰된 김포 아파트"
+            "text": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261218002100004",
+            "title": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의"
           }
         ]
       },
@@ -2533,40 +2502,40 @@
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "드디어 법조계가 무너진다 ai",
-        "body": "보배드림에서 ‘드디어 법조계가 무너진다 ai’ 글이 올라왔습니다.",
+        "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+        "body": "더쿠에서 ‘AI 비서로 티켓팅 가능해서 난리난 놀티켓’ 글이 올라왔습니다.",
         "points": [
           {
-            "text": "드디어 법조계가 무너진다 ai",
-            "source": "보배드림",
-            "url": "https://www.bobaedream.co.kr/view?code=best&No=1056044&vdate=",
-            "title": "드디어 법조계가 무너진다 ai"
+            "text": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4438614739",
+            "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓"
           }
         ]
       }
     ],
     "post_summaries": {},
     "engine": "rule-based",
-    "no": "No.81",
-    "date": "2026-12-17",
-    "label": "12.17",
-    "weekday": "목",
+    "no": "No.82",
+    "date": "2026-12-18",
+    "label": "12.18",
+    "weekday": "금",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261217186300017",
-        "img": "https://img.yna.co.kr/photo/cms/2026/02/23/05/PCM20260223000005990_P2.jpg"
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12237251",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/18/20261218_01170108000001_S00.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
-        "img": "https://cdn.aitimes.com/news/photo/202612/218555_223219_4727.png"
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12237225",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.8d7f26200806432e87026f8bda06e7ae_R.png"
       },
       {
         "rank": 3,
@@ -2579,18 +2548,18 @@
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261217188600062",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/04/PYH2026090404920006200_P2.jpg"
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
+        "img": "https://www.chosun.com/resizer/v2/G5RTSOJQGFRDEYJYMUYWCNDDMQ.jpg?auth=3c58ad2da36665084a223870d7e4edd4da6a7caeddee49437a75b4e4940c914b&smart=true&width=700&height=466"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+        "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12237120",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/17/rcv.NEWSIS.NEWSIS.20261217.NISI20261217_0021572045_R.jpg"
+        "url": "https://www.mk.co.kr/news/stock/12237217",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/17/rcv.NEWS1.NEWS1.20261217.2026-12-17T155417_1008269214_FINANCE-STOCK_I_R.jpg"
       }
     ],
     "metrics": {
@@ -2599,6 +2568,143 @@
       "items": 104
     },
     "past": [
+      {
+        "no": "No.81",
+        "date": "2026-12-17",
+        "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규 · 앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와  · 강남4구 집값 올해 상승분 모두 반납",
+        "lead": "IT·AI에서는 '앤트로픽, 클로드 코드에 실시간 음성 대화 도입…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '강남4구 집값 올해 상승분 모두 반납' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+        "sections": [
+          {
+            "key": "경제·증시",
+            "label": "경제·증시",
+            "emoji": "📰",
+            "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+            "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모 이어서 '19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입', '금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217186300017"
+              },
+              {
+                "text": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+                "source": "매일경제",
+                "url": "https://www.mk.co.kr/news/stock/12237120"
+              },
+              {
+                "text": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217176100002"
+              }
+            ]
+          },
+          {
+            "key": "IT·AI",
+            "label": "IT·AI",
+            "emoji": "📰",
+            "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+            "body": "AI타임스·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. 앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업 이어서 '메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로', '폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+                "source": "AI타임스",
+                "url": "https://www.aitimes.com/news/articleView.html?idxno=218555"
+              },
+              {
+                "text": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+                "source": "AI타임스",
+                "url": "https://www.aitimes.com/news/articleView.html?idxno=218551"
+              },
+              {
+                "text": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217174400008"
+              }
+            ]
+          },
+          {
+            "key": "부동산·정책",
+            "label": "부동산·정책",
+            "emoji": "📰",
+            "title": "강남4구 집값 올해 상승분 모두 반납",
+            "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 강남4구 집값 올해 상승분 모두 반납 이어서 '“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리', '힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "강남4구 집값 올해 상승분 모두 반납",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12237024"
+              },
+              {
+                "text": "“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리무중’",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12236987"
+              },
+              {
+                "text": "힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12236830"
+              }
+            ]
+          },
+          {
+            "key": "사회·생활",
+            "label": "사회·생활",
+            "emoji": "📰",
+            "title": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
+            "body": "연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도 이어서 '\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼', '고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "홍천 산사태 발생지서 3개월여 만에 또 굉음…주민 대피 유도",
+                "source": "연합뉴스 사회",
+                "url": "https://www.yna.co.kr/view/AKR20261217188600062"
+              },
+              {
+                "text": "\"양이로 만나기 위해\" 이지헤, 100만 아기 인플루언서 위해 4시간 쇼핑('관종언니')",
+                "source": "조선일보",
+                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5RDIMBVGM3GKMRTGZSGMNDFHA/"
+              },
+              {
+                "text": "고윤정x김도훈, 사적으로도 통화하는 사이라니..\"차승원은 사기캐\"('편스토랑')",
+                "source": "조선일보",
+                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GFSTSNRTGFRTANJQGI3WCYLCMM/"
+              }
+            ]
+          },
+          {
+            "key": "mom",
+            "label": "맘카페·육아",
+            "emoji": "🌿",
+            "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+            "body": "연합뉴스 경제에서 '[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달' 글이 올라왔습니다.",
+            "points": [
+              {
+                "text": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217175400002"
+              }
+            ]
+          },
+          {
+            "key": "estate",
+            "label": "부동산·경매",
+            "emoji": "🏢",
+            "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+            "body": "매일경제 부동산에서 'LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+            "points": [
+              {
+                "text": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/society/12236831"
+              },
+              {
+                "text": "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12236826"
+              }
+            ]
+          }
+        ]
+      },
       {
         "no": "No.76",
         "date": "2026-12-16",
@@ -3166,148 +3272,6 @@
             ]
           }
         ]
-      },
-      {
-        "no": "No.62",
-        "date": "2026-12-12",
-        "title": "미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연 · '이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 · “강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고",
-        "lead": "IT·AI에서는 ''이대 나온' 이현이, AI 안경 직접 사용 후…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“강남 집값 빠졌다는데 전셋값은 치솟네요”……' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
-        "sections": [
-          {
-            "key": "경제·증시",
-            "label": "경제·증시",
-            "emoji": "📰",
-            "title": "미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연승 행진→2위 도약",
-            "body": "조선일보·전자신문·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연승 행진→2위 도약 이어서 '“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'', '전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "미와 이탈, 그래도 이겼다…IBK기업은행, SOOP 잡고 2연승 행진→2위 도약",
-                "source": "조선일보",
-                "url": "https://www.chosun.com/sports/volleyball/2026/12/12/GA4TKMRXGZSDCYZQGUYTQNLEMI/"
-              },
-              {
-                "text": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
-                "source": "전자신문",
-                "url": "https://www.etnews.com/20261211000284"
-              },
-              {
-                "text": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
-                "source": "연합뉴스 경제",
-                "url": "https://www.yna.co.kr/view/AKR20261212036100055"
-              }
-            ]
-          },
-          {
-            "key": "IT·AI",
-            "label": "IT·AI",
-            "emoji": "📰",
-            "title": "'이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 어떻게 커닝을 해?\"(워킹맘)",
-            "body": "조선일보·AI타임스·연합뉴스 정치 등이 전한 IT·AI 흐름입니다. '이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 어떻게 커닝을 해?\"(워킹맘) 이어서 '영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”', '李대통령, '모두의 AI' 출시에 \"모두의 아이, 함께 키워가야\"'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "'이대 나온' 이현이, AI 안경 직접 사용 후 일침 \"이걸로 어떻게 커닝을 해?\"(워킹맘)",
-                "source": "조선일보",
-                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GI3TMYZVG42TMNRTGQ4WIZBVGA/"
-              },
-              {
-                "text": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
-                "source": "AI타임스",
-                "url": "https://www.aitimes.com/news/articleView.html?idxno=218379"
-              },
-              {
-                "text": "李대통령, '모두의 AI' 출시에 \"모두의 아이, 함께 키워가야\"",
-                "source": "연합뉴스 정치",
-                "url": "https://www.yna.co.kr/view/AKR20261212046400001"
-              }
-            ]
-          },
-          {
-            "key": "부동산·정책",
-            "label": "부동산·정책",
-            "emoji": "📰",
-            "title": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-            "body": "매일경제 부동산·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. “강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파 이어서 '“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니', '[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "“강남 집값 빠졌다는데 전셋값은 치솟네요”…서울 21개구 전고점 돌파",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12232557"
-              },
-              {
-                "text": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12232524"
-              },
-              {
-                "text": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
-                "source": "연합뉴스 경제",
-                "url": "https://www.yna.co.kr/view/AKR20261211096200056"
-              }
-            ]
-          },
-          {
-            "key": "사회·생활",
-            "label": "사회·생활",
-            "emoji": "📰",
-            "title": "“죽이겠다” 중학교 교원 협박에…방검 조끼 입고 삼단봉 든 경호원 배치",
-            "body": "매일경제·조선일보 등이 전한 사회·생활 흐름입니다. “죽이겠다” 중학교 교원 협박에…방검 조끼 입고 삼단봉 든 경호원 배치 이어서 '전현무, 이제 발뻗고 자겠네..조작논란 4개월만 순무 덕분에 시청률 상승', '“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "“죽이겠다” 중학교 교원 협박에…방검 조끼 입고 삼단봉 든 경호원 배치",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/society/12232714"
-              },
-              {
-                "text": "전현무, 이제 발뻗고 자겠네..조작논란 4개월만 순무 덕분에 시청률 상승 [핫피플]",
-                "source": "조선일보",
-                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MI4WIZRVGEZGEZRXGI2TINJUMI/"
-              },
-              {
-                "text": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/economy/12232713"
-              }
-            ]
-          },
-          {
-            "key": "estate",
-            "label": "부동산·경매",
-            "emoji": "🏢",
-            "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
-            "body": "연합뉴스 경제에서 '[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-            "points": [
-              {
-                "text": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
-                "source": "연합뉴스 경제",
-                "url": "https://www.yna.co.kr/view/AKR20261211158000003"
-              },
-              {
-                "text": "“반년 넘게 전층 공실, 월 이자 5000만원”…‘통임대’ 손예진, 반전 비결은",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12232349"
-              }
-            ]
-          },
-          {
-            "key": "ai",
-            "label": "AI·부업",
-            "emoji": "🤖",
-            "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
-            "body": "AI타임스에서 '텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어' 글이 올라왔습니다. 매일경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-            "points": [
-              {
-                "text": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
-                "source": "AI타임스",
-                "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
-              },
-              {
-                "text": "“많이 사용할수록 똑똑해져”…李대통령, 15일 ‘모두의 AI’ 출시 앞두고 이용 독려",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/politics/12232707"
-              }
-            ]
-          }
-        ]
       }
     ]
   },
@@ -3563,9 +3527,9 @@
   "summary_meta": {
     "engine": "rule-based",
     "model": "gemini-2.5-flash",
-    "at": "2026-12-17T22:17:08+09:00",
+    "at": "2026-12-18T01:31:13+09:00",
     "paragraphs": 3,
-    "sections": 6,
+    "sections": 5,
     "post_summaries": 0
   }
 }

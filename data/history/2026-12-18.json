@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-18",
+  "issue": {
+    "no": 82,
+    "label": "No.82 (12.18)",
+    "date": "2026-12-18"
+  },
+  "generated_at": "2026-12-18T01:30:42+09:00",
+  "brief": {
+    "no": "No.82",
+    "date": "2026-12-18",
+    "label": "12.18",
+    "weekday": "금",
+    "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다 · 美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹 · 강남4구 집값 올해 상승분 모두 반납",
+    "lead": "IT·AI에서는 '美 교도소서 2인실에 스마트폰?…‘테라’ 권도형…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '강남4구 집값 올해 상승분 모두 반납' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12237251",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/18/20261218_01170108000001_S00.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12237225",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.8d7f26200806432e87026f8bda06e7ae_R.png"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "강남4구 집값 올해 상승분 모두 반납",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12237024",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
+        "img": "https://www.chosun.com/resizer/v2/G5RTSOJQGFRDEYJYMUYWCNDDMQ.jpg?auth=3c58ad2da36665084a223870d7e4edd4da6a7caeddee49437a75b4e4940c914b&smart=true&width=700&height=466"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/stock/12237217",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/17/rcv.NEWS1.NEWS1.20261217.2026-12-17T155417_1008269214_FINANCE-STOCK_I_R.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+        "body": "매일경제 등이 전한 경제·증시 흐름입니다. 미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다 이어서 '“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재', '[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12237251"
+          },
+          {
+            "text": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12237217"
+          },
+          {
+            "text": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12237208"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "body": "매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. 美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹 이어서 '앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업', '메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12237225"
+          },
+          {
+            "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218555"
+          },
+          {
+            "text": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218551"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "강남4구 집값 올해 상승분 모두 반납",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 강남4구 집값 올해 상승분 모두 반납 이어서 '“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리', '힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "강남4구 집값 올해 상승분 모두 반납",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12237024"
+          },
+          {
+            "text": "“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리무중’",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12236987"
+          },
+          {
+            "text": "힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12236830"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+        "body": "조선일보·연합뉴스 정치 등이 전한 사회·생활 흐름입니다. 이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\" 이어서 '[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 ', '고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/"
+          },
+          {
+            "text": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/"
+          },
+          {
+            "text": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261218002100004"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+        "body": "연합뉴스 경제에서 '[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261217175400002"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+        "body": "매일경제 부동산에서 'LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/society/12236831"
+          },
+          {
+            "text": "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12236826"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 37.4
+  },
+  "ranks": [
+    {
+      "k": "설운도",
+      "r": 520,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 220,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218569_223255_3728.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "고려대",
+      "r": 192,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/MUKOPYMADRFHZGXXJEH4ISHE6I.jpg?auth=e00a8f4eea0ada74cdb8e5eebd91c7af849f6fc45e8bd915b4aa5615d9b00244&smart=true&width=4000&height=3000",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "학생총회",
+      "r": 192,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/MUKOPYMADRFHZGXXJEH4ISHE6I.jpg?auth=e00a8f4eea0ada74cdb8e5eebd91c7af849f6fc45e8bd915b4aa5615d9b00244&smart=true&width=4000&height=3000",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "SLL",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/nuLEVjwp480/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "연구",
+      "r": 168,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe9LCnTtYOB9_whsK8wueciGnh53MZdd6xaqq_WM5lCL-LzSqvWLvGV5Eg1bo",
+      "src": "Google Trends"
+    },
+    {
+      "k": "생성",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218551_223213_5351.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "모델",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218551_223213_5351.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "게임",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/V0PIU2kabu8/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "2년",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121723940001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
