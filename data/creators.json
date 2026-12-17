@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-17T04:54:58+09:00",
+  "generated_at": "2026-12-17T10:20:03+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 78,
-    "label": "No.78 (12.17)",
+    "no": 79,
+    "label": "No.79 (12.17)",
     "date": "2026-12-17"
   },
   "schedule": {
@@ -21,103 +21,103 @@
     {
       "rank": 1,
       "keyword": "AI",
-      "rise": 278,
+      "rise": 264,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "psg 대 마멜로디 선다운즈",
-      "rise": 240,
-      "source": "Google Trends",
+      "keyword": "최근",
+      "rise": 220,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "SLL",
-      "rise": 177,
+      "keyword": "3년",
+      "rise": 220,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "1원",
-      "rise": 177,
+      "keyword": "MAI부동산",
+      "rise": 220,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "뉴스 모음",
+      "keyword": "노원구",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "뉴스&트렌드",
+      "keyword": "뉴스 모음",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "뉴스콘텐츠",
+      "keyword": "뉴스&트렌드",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "대학",
-      "rise": 160,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 9,
-      "keyword": "주식",
-      "rise": 148,
+      "keyword": "뉴스콘텐츠",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 9,
+      "keyword": "정청래",
+      "rise": 168,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
       "rank": 10,
-      "keyword": "서울대",
+      "keyword": "경제스냅",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.78",
+    "no": "No.79",
     "date": "2026-12-17",
     "label": "12.17",
-    "title": "경제 부실징후기업 증가와 AI 에이전트 확산",
-    "lead": "부실징후기업이 1년 새 크게 늘어난 가운데, 구글과 메타 등 글로벌 빅테크의 인공지능 에이전트 서비스가 속속 등장하며 시장의 주목을 받고 있습니다.",
+    "title": "국내펀드 설정액 증가와 AI·부동산 주요 동향",
+    "lead": "오늘 트렌드픽은 국내펀드 설정액 20% 증가와 대세 ETF 45조원 순유입, 그리고 IT·AI와 부동산 시장의 최신 소식을 전합니다. 수집된 104건의 목록을 바탕으로 각 분야별 핵심 내용을 정리했습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 경제와 산업계 전반에서는 부실징후기업의 증가와 인공지능 기술의 급격한 확산이 동시에 시선을 모으고 있습니다. 연합뉴스 경제 보도에 따르면 부실징후기업이 1년 새 40퍼센트 급증하여 금융위기 이후 17년 만에 최다를 기록했습니다. 이와 함께 IT와 인공지능 분야에서는 메타가 개인용 인공지능 에이전트 뮤즈를 윈도우 앱으로 출시하고 구글이 맥용 제미나이 컴퓨터 유즈를 무료로 제공하는 등 사용자 환경을 직접 조작하는 에이전트 모델들이 활발히 공개되고 있습니다.",
-      "분야별 주요 현안을 보면 경제와 증시 부문에서는 부실징후기업 증가와 함께 한은의 지방 이전 움직임에 대한 저지 태세 및 기업들의 자금 취득 소식이 이어지고 있습니다. IT와 AI 부문에서는 메타와 구글의 인공지능 에이전트 출시와 함께 테슬라의 자율주행에 대한 국내 안전성 검증 입장이 나왔습니다. 부동산과 정책 부문에서는 재건축조합의 재초환 문제 제기와 LH 노조의 총궐기 및 총파업 예고가 이어졌으며, 사회와 생활 부문에서는 조희대 탄핵심판 논의를 위한 헌재 전원재판부 평의 개최 소식이 전해졌습니다.",
-      "실용적인 포인트로는 급상승 키워드로 AI와 SLL 등이 꼽혔으며, 커뮤니티 인기글에서는 네이버페이 포인트 적립 관련 정보와 상체를 푸는 1분짜리 루틴이 관심을 받았습니다. 앱스토어 생산성 부문에서는 1위에 오른 Meta Muse와 피클, 버드 등이 상위권을 형성하며 인공지능 관련 애플리케이션의 인기를 반영하고 있습니다."
+      "오늘 경제 및 IT 분야에서는 국내펀드 설정액과 AI 관련 기술 도입이 눈에 띕니다. 국내펀드 설정액은 연초 이후 20% 증가했으며 대세 ETF에 45조원이 순유입되었습니다. 또한 IT·AI 분야에서는 자율주행 안전성 평가기술 개발 참여와 AI를 활용한 재난 CCTV 분석, 구독서비스 출시 등이 이어지며 다양한 산업군으로 AI가 확산되는 모습을 보이고 있습니다.",
+      "경제·증시 분야에서는 BNK금융이 MSCI 2026년 ESG 평가서 최고등급인 AAA를 획득한 소식을 먼저 확인해야 합니다. IT·AI 분야에서는 카카오와 네이버가 AI 비서에 결제를 심는 시도를 주목할 필요가 있습니다. 부동산·정책 분야에서는 노원구 월계주공2단지와 양천구 목동 현대 등 최근 3년 신고가 거래 내역을 살펴봐야 합니다. 사회·생활 분야에서는 BMW 샵 온라인이 누적 1000만 방문자를 돌파한 한정판 완판 소식을 확인할 수 있습니다.",
+      "실용 포인트로는 급상승 키워드로 꼽힌 AI, 최근, 3년, MAI부동산, 노원구, 뉴스 모음, 뉴스&트렌드, 뉴스콘텐츠를 점검해 볼 수 있습니다. 앱스토어 생산성 부문에서는 Meta Muse와 피클, 버드가 상위권을 기록했습니다. 유튜브 인기 영상으로는 어벤져스 둠스데이 스포일러 리뷰와 범죄도시5 런칭 예고편 등이 주목받고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "부실징후기업이 1년 새 40퍼센트 급증하며 금융위기 이후 17년 만에 최다를 기록했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261216070651002",
+        "text": "국내펀드 설정액이 연초 이후 20% 증가하고 대세 ETF에 45조원이 순유입되었습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261217062900008",
         "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "메타가 개인용 인공지능 에이전트 뮤즈 윈도우 앱을 출시하고 구글이 컴퓨터 유즈를 무료로 제공합니다.",
-        "url": "",
-        "source": "AI타임스"
+        "text": "카카오와 네이버가 AI 비서에 결제를 심는 기능을 추진하고 있습니다.",
+        "url": "https://www.mk.co.kr/news/economy/12236460",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "재건축조합이 재초환 문제로 거리에 나섰으며 LH 노조는 정부 외면 시 총파업을 예고했습니다.",
-        "url": "",
+        "text": "노원구와 양천구 등 서울 주요 단지에서 최근 3년 신고가 거래가 이어졌습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12236335",
         "source": "매일경제 부동산"
       }
     ],
@@ -125,129 +125,129 @@
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "한국에 갈 생각은 없나, 일본판 역수출 신화였는데…은퇴 위기에 파격 승부수 \"너클볼 안 통하면 그만두겠다\"",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/world-baseball/2026/12/17/MU3DEMJWMU2GENDGGFRWMNBUME/"
+        "title": "[경제스냅] 수달 로드킬 방지시설 설치하는 신한은행",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261217064100002"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "서울대 경제 나와 10대 개발자와 게임 업체 창업, 연매출 140억 대박",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/startup_story/2026/12/17/MQ34WFKR3JBYTLGTCCIQUGKX64/"
+        "title": "오토노머스에이투지, 자율주행 안전성 평가기술 개발 참여",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/it/12236464"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/"
+        "title": "호반건설, 인천 검단 가현구역 사업 참여 공식화…“새 집행부와 신속 추진”",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12236438"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "“LA보다 억만장자가 많은 회사” … 역대 최대 IPO가 만든 앤트로픽 ‘개미’들 [앤트로픽 100]",
+        "title": "“한정판 9종 1분 만에 완판”…BMW 샵 온라인, 누적 1000만 방문자 돌파",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12235652"
+        "url": "https://www.mk.co.kr/news/business/12236466"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+        "title": "국내펀드 설정액 연초 이후 20%↑…'대세' ETF에 45조원 순유입",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261216170500008"
+        "url": "https://www.yna.co.kr/view/AKR20261217062900008"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "부실징후기업 1년 새 40% 급증…금융위기후 17년만 최다(종합)",
-        "body": "금융위기 이후 17년 만에 부실징후기업이 가장 많이 늘어난 것으로 나타났습니다. 한편 한국은행은 지방 이전 움직임에 대해 총력 저지 태세를 보이고 있습니다. 기업들의 주식 취득과 창업 인재 투자 움직임도 함께 나타났습니다.",
+        "title": "국내펀드 설정액 연초 이후 20%↑…'대세' ETF에 45조원 순유입",
+        "body": "국내펀드 설정액이 연초 이후 20% 증가했으며 대세로 자리 잡은 ETF에 45조원이 순유입되었습니다. BNK금융은 MSCI 2026년 ESG 평가서 최고등급인 AAA를 획득했습니다. 산업장관은 美상무장관에게 관세 관련 기존 합의 수준 존중을 요구했습니다.",
         "points": [
           {
-            "text": "부실징후기업 증가 추이 확인",
+            "text": "국내펀드 설정액 및 ETF 순유입 규모 확인",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261216070651002"
+            "url": "https://www.yna.co.kr/view/AKR20261217062900008"
           },
           {
-            "text": "한은의 지방 이전 관련 동향 파악",
+            "text": "BNK금융 ESG 평가서 최고등급 획득 내역",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261216178200002"
+            "url": "https://www.yna.co.kr/view/AKR20261217061800051"
           },
           {
-            "text": "기업별 주식 취득 공시 내역 점검",
+            "text": "산업장관의 대미 관세 협의 입장",
             "source": "연합뉴스 경제",
-            "url": ""
+            "url": "https://www.yna.co.kr/view/AKR20261217058000003"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
-        "body": "메타가 개인용 인공지능 에이전트 뮤즈의 윈도우 앱을 출시하며 컴퓨터 직접 조작 기능을 선보였습니다. 구글 또한 맥용 제미나이 컴퓨터 유즈를 한국을 포함해 무료로 제공하기 시작했습니다. 테슬라의 자율주행이 유럽에서 길을 열었으나 국토부는 안전성 검증이 필요하다는 입장을 밝혔습니다.",
+        "title": "“AI야 이거 사줘”…카카오·네이버, AI 비서에 결제 심는다",
+        "body": "카카오와 네이버가 AI 비서에 결제 기능을 도입하는 작업을 진행 중입니다. 오토노머스에이투지는 자율주행 안전성 평가기술 개발에 참여하며 기술력을 넓히고 있습니다. 또한 AI를 활용해 경남 재난 CCTV 4천503대를 분석하고 맞춤형 대책을 제공하는 시스템이 도입되었습니다.",
         "points": [
           {
-            "text": "메타 인공지능 에이전트 기능 확인",
-            "source": "AI타임스",
-            "url": ""
-          },
-          {
-            "text": "구글 컴퓨터 유즈 무료 제공 확인",
-            "source": "AI타임스",
-            "url": ""
-          },
-          {
-            "text": "자율주행 관련 국내 검증 입장 점검",
+            "text": "카카오와 네이버의 AI 비서 결제 도입",
             "source": "매일경제",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/economy/12236460"
+          },
+          {
+            "text": "오토노머스에이투지 자율주행 안전성 평가 참여",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12236464"
+          },
+          {
+            "text": "AI 기반 경남 재난 CCTV 분석 시스템",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261217059900052"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "\"재초환에 착공못해\" 거리 나온 재건축조합",
-        "body": "재건축조합이 재초환 문제로 거리에 나섰으며 LH 노조는 총궐기를 열고 정부가 외면할 경우 총파업에 나서겠다고 예고했습니다. 내년 5월부터는 서울 토허구역 실거주 확인이 휴대전화로 가능해집니다. 경북도와 포항시는 영일만대교 노선에 합의했습니다.",
+        "title": "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가`",
+        "body": "노원구 월계주공2단지와 월계동 한진한화그랑빌, 하계동 미성 등에서 최근 3년 신고가 거래가 보고되었습니다. 양천구 목동 현대와 강서구 방화동 마곡중앙하이츠아파트도 신고가를 기록했습니다. 호반건설은 인천 검단 가현구역 사업 참여를 공식화했습니다.",
         "points": [
           {
-            "text": "재건축조합의 재초환 관련 입장 확인",
+            "text": "노원구 및 양천구 주요 아파트 신고가 거래",
             "source": "매일경제 부동산",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/realestate/12236335"
           },
           {
-            "text": "LH 노조 총파업 예고 동향 점검",
+            "text": "금천구 및 강서구 지역 거래 내역",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235645"
+            "url": "https://www.mk.co.kr/news/realestate/12236340"
           },
           {
-            "text": "토허구역 실거주 확인 방식 변경 확인",
+            "text": "호반건설 인천 검단 가현구역 사업 참여",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12235792"
+            "url": "https://www.mk.co.kr/news/realestate/12236438"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최",
-        "body": "조희대 탄핵심판 논의가 본격화되면서 헌법재판소가 전원재판부 평의를 개최했습니다. 엔트로픽의 역대 최대 기업공개 소식과 함께 앤트로픽 관련 소식도 주목받았습니다. 사회 전반의 주요 현안과 정치적 사안들이 함께 다뤄지고 있습니다.",
+        "title": "“한정판 9종 1분 만에 완판”…BMW 샵 온라인, 누적 1000만 방문자 돌파",
+        "body": "BMW 샵 온라인이 한정판 9종을 1분 만에 완판시키며 누적 1000만 방문자를 돌파했습니다. 손목치기 수법으로 금품을 가로챈 60대 남성이 구속되었습니다. 다양한 커뮤니티와 플랫폼을 둘러싼 사회적 논의도 이어지고 있습니다.",
         "points": [
           {
-            "text": "탄핵심판 관련 헌재 평의 일정 확인",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261216172200004"
-          },
-          {
-            "text": "기업공개 관련 주요 기업 동향 파악",
+            "text": "BMW 샵 온라인 누적 방문자 및 완판 기록",
             "source": "매일경제",
-            "url": ""
+            "url": "https://www.mk.co.kr/news/business/12236466"
           },
           {
-            "text": "사회적 주요 이슈 기사 내용 점검",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261216172200004"
+            "text": "손목치기 상습범 구속 사건",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/incident/2026/12/17/MTHT7N4GVNDVRKQ4X47KLNBS4I/"
+          },
+          {
+            "text": "주 4.5일제 관련 직장인 인식 조사",
+            "source": "더쿠",
+            "url": "https://theqoo.net/hot/4438036408"
           }
         ]
       }
@@ -259,97 +259,106 @@
       "count": 13,
       "items": [
         {
-          "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”",
+          "title": "오토노머스에이투지, 자율주행 안전성 평가기술 개발 참여",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12236105",
+          "url": "https://www.mk.co.kr/news/it/12236464",
           "kind": "news",
-          "time": "6시간 전",
+          "time": "4분 전",
+          "hot": 80
+        },
+        {
+          "title": "[경제스냅] 관세청 'AI챔피언' 최고 등급 2명 배출",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261217060200002",
+          "kind": "news",
+          "time": "5분 전",
           "hot": 79
         },
         {
-          "title": "EU 테슬라 자율주행 허용에도 한국은 \"안전성 확보해야\"(종합)",
+          "title": "AI가 경남 재난 CCTV 4천503대 분석해 맞춤형 대책 제공",
           "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261216186400003",
+          "url": "https://www.yna.co.kr/view/AKR20261217059900052",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "6분 전",
           "hot": 78
         },
         {
-          "title": "“미토스처럼 갑자기 막히면 어쩌나”…이 대통령, ‘모두의 AI’ 비판에 정면 반박",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12236058",
+          "title": "AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261217048900017",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "9분 전",
           "hot": 77
         },
         {
-          "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+          "title": "“AI야 이거 사줘”…카카오·네이버, AI 비서에 결제 심는다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/economy/12236460",
           "kind": "news",
-          "time": "10시간 전",
+          "time": "12분 전",
           "hot": 76
-        },
-        {
-          "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
-          "kind": "news",
-          "time": "11시간 전",
-          "hot": 75
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 10,
+      "count": 8,
       "items": [
         {
-          "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12236105",
+          "title": "호반건설, 인천 검단 가현구역 사업 참여 공식화…“새 집행부와 신속 추진”",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12236438",
           "kind": "news",
-          "time": "6시간 전",
-          "hot": 79
-        },
-        {
-          "title": "세금·규제 걷어내면 집값·월세 잡힌다… 영·미·핀란드가 증명한 공식",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/",
-          "kind": "news",
-          "time": "1시간 전",
+          "time": "43분 전",
           "hot": 72
         },
         {
-          "title": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261216175800053",
+          "title": "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가` [MAI부동산]",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12236335",
           "kind": "news",
-          "time": "10시간 전",
+          "time": "1시간 전",
           "hot": 71
         },
         {
-          "title": "호반산업 건설안전관리 최고 등급",
+          "title": "노원구 월계동 한진한화그랑빌 59.94㎡ 11억 9천만원 최근 3년 신고가 [MAI부동산]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12235796",
+          "url": "https://www.mk.co.kr/news/realestate/12236336",
           "kind": "news",
-          "time": "11시간 전",
+          "time": "1시간 전",
           "hot": 70
         },
         {
-          "title": "총파업 예고한 LH노조… 공공주도 '닥공'도 암초",
+          "title": "노원구 하계동 미성 84.94㎡ 10억 5천만원… 최근 3년 신고가 [MAI부동산]",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12235794",
+          "url": "https://www.mk.co.kr/news/realestate/12236337",
           "kind": "news",
-          "time": "11시간 전",
+          "time": "1시간 전",
           "hot": 69
+        },
+        {
+          "title": "양천구 목동 현대 83.16㎡, 18억 1천만원 최근 3년 신고가 [MAI부동산]",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12236338",
+          "kind": "news",
+          "time": "1시간 전",
+          "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "권익위 \"국적취득 늦어진 다문화자녀, 아동수당 소급 거부 부당\"",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261217059600001",
+          "kind": "news",
+          "time": "6분 전",
+          "hot": 60
+        }
+      ]
     },
     "apptech": {
       "label": "앱테크·핫딜",
