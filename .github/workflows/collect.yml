@@ -3,11 +3,19 @@ name: collect
 # 트렌드픽 TrendPick v3 · 하루 2회 자동 수집 (07:17 / 19:17 KST)
 # GitHub Actions cron 은 UTC 기준입니다 → 22:17 UTC = 07:17 KST, 10:17 UTC = 19:17 KST
 # (정각은 GitHub 대기열이 몰려 수십 분씩 밀리므로 17분으로 어긋나게 잡았습니다.)
+#
+# 2026-12-01 보강: GitHub 예약 실행은 부하가 크면 몇 시간 밀리거나 아예 빠질 수 있습니다.
+# (11-30 19:17 KST 수집이 통째로 빠져 12-01 08:22 까지 20시간 비었습니다.)
+# 그래서 본 수집 2회 + 예비 2회(09:47 / 21:47 KST)를 걸고,
+# 예비 실행은 data.json 이 6시간 이상 묵었을 때만 실제로 수집합니다.
+# → 정상일 때는 하루 2회 그대로, 본 실행이 빠지면 예비가 대신 채웁니다.
 on:
   schedule:
-    - cron: '17 22 * * *'   # 07:17 KST
-    - cron: '17 10 * * *'   # 19:17 KST
-  workflow_dispatch:        # 수동 실행 버튼
+    - cron: '17 22 * * *'   # 07:17 KST · 본 수집
+    - cron: '17 10 * * *'   # 19:17 KST · 본 수집
+    - cron: '47 0 * * *'    # 09:47 KST · 예비(6시간 이상 묵었을 때만)
+    - cron: '47 12 * * *'   # 21:47 KST · 예비(6시간 이상 묵었을 때만)
+  workflow_dispatch:        # 수동 실행 버튼 (항상 실행)
 
 permissions:
   contents: write           # data.json · index.html 자동 커밋
@@ -34,7 +42,34 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: 신선도 확인 (예비 실행용 · 6시간 이상 묵었을 때만 수집)
+        id: guard
+        run: |
+          python - <<'PY'
+          import datetime, json, os, pathlib
+
+          p = pathlib.Path("data.json")
+          stale = True
+          if not p.exists():
+              print("data.json 없음 → 수집 진행")
+          else:
+              try:
+                  d = json.loads(p.read_text(encoding="utf-8"))
+                  t = datetime.datetime.fromisoformat(d["generated_at"])
+                  if t.tzinfo is None:
+                      t = t.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=9)))
+                  age = (datetime.datetime.now(datetime.timezone.utc) - t).total_seconds() / 3600
+                  stale = age >= 6
+                  print(f"마지막 수집 {d['generated_at']} · {age:.1f}시간 전 → "
+                        f"{'수집 진행' if stale else '최신 상태 · 건너뜀'}")
+              except Exception as e:
+                  print(f"data.json 해석 실패({e}) → 수집 진행")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"stale={'true' if stale else 'false'}\n")
+          PY
+
       - name: 수집 (collector.py)
+        if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.stale == 'true'
         env:
           # 필요한 키만 Settings → Secrets 에 넣으면 자동 사용되고,
           # 없으면 해당 소스만 안전하게 건너뜁니다.
@@ -46,15 +81,18 @@ jobs:
         run: python collector.py
 
       - name: AI 요약 (summarize.py · 키 없으면 규칙 기반 유지)
+        if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.stale == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-2.5-flash
         run: python summarize.py
 
       - name: 화면 재빌드 (build.py)
+        if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.stale == 'true'
         run: python build.py
 
       - name: data.json · index.html · 고정 페이지 자동 커밋
+        if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.stale == 'true'
         run: |
           git config user.name  "trendpick[bot]"
           git config user.email "actions@users.noreply.github.com"
