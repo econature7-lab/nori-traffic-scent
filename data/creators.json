@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-18T01:30:42+09:00",
+  "generated_at": "2026-12-18T10:14:50+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 82,
-    "label": "No.82 (12.18)",
+    "no": 83,
+    "label": "No.83 (12.18)",
     "date": "2026-12-18"
   },
   "schedule": {
@@ -20,247 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "설운도",
-      "rise": 520,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 235,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "rise": 220,
+      "keyword": "지원",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "고려대",
-      "rise": 192,
+      "keyword": "시대",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "학생총회",
-      "rise": 192,
+      "keyword": "SLL",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "SLL",
-      "rise": 177,
-      "source": "트렌드픽 수집",
+      "keyword": "분리수거",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "연구",
-      "rise": 168,
+      "keyword": "김연경",
+      "rise": 160,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "생성",
-      "rise": 163,
-      "source": "트렌드픽 수집",
+      "keyword": "노소영",
+      "rise": 160,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "모델",
-      "rise": 163,
+      "keyword": "최대",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "게임",
-      "rise": 163,
+      "keyword": "현대건설",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "2년",
-      "rise": 163,
+      "keyword": "수주",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.82",
+    "no": "No.83",
     "date": "2026-12-18",
     "label": "12.18",
-    "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
-    "lead": "2026-12-18 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "title": "현대건설 수주와 압구정 재건축 및 AI 연구 개발 동향",
+    "lead": "오늘 트렌드픽은 현대건설의 도시정비 수주와 압구정3구역 등 재건축 통합심의 통과 소식, 그리고 LG전자와 딥엑스 등의 AI 연구개발 동향을 중심으로 전해드립니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 세 번째 축으로 잡혔습니다. 출처 25곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 소식이 가장 눈에 띄고, ‘오늘 코스피 왜 오른 거예요?…열흘째…’도 함께 올라왔습니다. IT·AI는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형…’ 보도와 ‘앤트로픽, 클로드 코드에 실시간 음성…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘강남4구 집값 올해 상승분 모두 반납’ 소식이 중심이고, ‘5억 깎아드릴테니 사가주세요…송파서 급…’도 같이 볼 만합니다. 사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석…’를 비롯해 ‘[속보] 고려대, 대법원장 탄핵 규탄…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘설운도’, ‘AI’, ‘고려대’, ‘학생총회’, ‘SLL’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Good night (Feat. ASH ISLAND)’ — 조회 161,183회로 가장 앞섰습니다. ‘≪어벤져스: 둠스데이≫ 스포일러 리뷰 &…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "오늘 경제·증시와 부동산 분야에서는 대형 건설사의 실적과 주요 정비사업 진척이 눈에 띕니다. 현대건설은 올해 도시정비 수주 1조원을 돌파하며 역대 최대 실적을 기록했고, 부천 중동역 도심복합 사업도 수주했습니다. 부동산 시장에서는 압구정3구역과 목동 8·10단지의 통합심의가 통과되며 1만 3천 가구 규모의 재건축 사업이 속도를 내고 있습니다. 반면 5대 은행의 주택담보대출은 보름 새 1조 4천억 원 늘어나는 등 자금 흐름과 규제 관련 동향도 함께 이어지고 있습니다.",
+      "경제·증시 분야에서는 농협은행을 비롯한 은행들의 예적금 금리 인상과 내년 청년 4만 2천 명을 대상으로 하는 인턴 신설 지원 정책을 살펴봐야 합니다. IT·AI 분야에서는 LG전자의 서울대 피지컬AI 공동연구센터 설립과 딥엑스의 CES 토론회 개최, 그리고 앤트로픽의 클로드 코드 실시간 음성 대화 도입 등을 주목할 만합니다. 부동산·정책 분야에서는 압구정3구역과 목동 8·10단지 통합심의 통과에 따른 재건축 속도와 함께 내년 2월 말 전국 기상가뭄 해소 전망을 확인해야 합니다. 사회·생활 분야에서는 포항 동빈내항 차량 추락 사고와 젠큐릭스의 폐암 진단 제품 식약처 첫 허가 소식을 살펴볼 수 있습니다.",
+      "실용 포인트를 살펴보면 급상승 키워드로 AI, 지원, 시대, SLL, 분리수거, 김연경, 노소영, 최대 등이 떠올랐습니다. 유튜브 인기 순위에서는 영화 ≪어벤져스: 둠스데이≫ 스포일러 리뷰와 [범죄도시5] 런칭 예고편 등이 높은 조회수를 기록했습니다. 앱스토어 생산성 부문에서는 Meta Muse와 피클, 버드에 이어 Claude by Anthropic이 상위권을 유지하고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
-        "url": "https://www.mk.co.kr/news/world/12237251",
-        "source": "매일경제"
-      },
-      {
-        "label": "IT·AI",
-        "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
-        "url": "https://www.mk.co.kr/news/society/12237225",
+        "text": "현대건설이 올해 도시정비 수주 15조원을 돌파하며 역대 최대 실적을 기록했습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12237540",
         "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "강남4구 집값 올해 상승분 모두 반납",
-        "url": "https://www.mk.co.kr/news/realestate/12237024",
-        "source": "매일경제 부동산"
+        "text": "압구정3구역과 목동 8·10단지의 통합심의가 통과되면서 1.3만가구 재건축이 속도를 냅니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12237250",
+        "source": "매일경제"
+      },
+      {
+        "label": "IT·AI",
+        "text": "LG전자가 서울대와 피지컬AI 공동연구센터를 설립하고 상용화 연구에 나섭니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261218031100003",
+        "source": "연합뉴스 산업"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12237251"
+        "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261218053600005"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
+        "title": "SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12237225"
+        "url": "https://www.mk.co.kr/news/stock/12237546"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "강남4구 집값 올해 상승분 모두 반납",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12237024"
+        "title": "5대銀 주담대 보름새 1.4조↑…총량규제 밖 집단대출이 끌어올려",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12237549"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/"
+        "title": "포항 동빈내항에 달리던 차량 빠져…1명 심정지 이송",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261218054000053"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12237217"
+        "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261218052900002"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
-        "body": "경제·증시에서는 ‘미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘오늘 코스피 왜 오른 거예요?…열흘째 던진 외국인도 이긴 호재’, ‘[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％’도 함께 올라왔습니다. 매일경제 등이 전한 소식입니다.",
+        "title": "현대건설, 올해 도시정비 수주 15조원 돌파…역대 최대 실적",
+        "body": "현대건설이 올해 도시정비 수주 15조원을 돌파하며 역대 최대 실적을 달성했습니다. 아울러 부천 중동역 도심복합 사업도 함께 수주하며 주택 부문 경쟁력을 입증했습니다. 이와 함께 농협은행이 예적금 금리를 0.15%p 인상하는 등 시중 은행의 금리 조정도 이어지고 있습니다.",
         "points": [
           {
-            "text": "미국 이어 유럽도 금리 인상 … 긴축 고삐 죈다",
+            "text": "현대건설의 도시정비 수주 규모 확인",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12237251"
+            "url": "https://www.mk.co.kr/news/realestate/12237540"
           },
           {
-            "text": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12237217"
+            "text": "농협은행 등 예적금 금리 인상 내역",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261218052900002"
           },
           {
-            "text": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12237208"
+            "text": "내년 청년 인턴 신설 지원 규모",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261217174000530"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
-        "body": "IT·AI에서는 ‘美 교도소서 2인실에 스마트폰?…테라 권도형, 특혜 의혹’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업’, ‘메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로’도 함께 올라왔습니다. 매일경제, AI타임스 등이 전한 소식입니다.",
+        "title": "LG전자, 서울대와 피지컬AI 공동연구센터 설립",
+        "body": "LG전자가 서울대와 손잡고 피지컬AI 공동연구센터를 설립해 기술 협력에 나섭니다. 딥엑스는 CES에서 AWS 및 에릭슨 등과 피지컬 AI 상용화 토론회를 개최했습니다. 한편 앤트로픽은 클로드 코드에 실시간 음성 대화를 도입해 개발자와의 협업 기능을 강화했습니다.",
         "points": [
           {
-            "text": "美 교도소서 2인실에 스마트폰?…‘테라’ 권도형, 특혜 의혹",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12237225"
+            "text": "LG전자와 서울대의 피지컬AI 연구 내용",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261218031100003"
           },
           {
-            "text": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+            "text": "딥엑스의 CES 상용화 토론회 참여",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261218050900017"
+          },
+          {
+            "text": "앤트로픽 클로드 코드 음성 대화 도입",
             "source": "AI타임스",
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218555"
-          },
-          {
-            "text": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218551"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "강남4구 집값 올해 상승분 모두 반납",
-        "body": "부동산·정책에서는 ‘강남4구 집값 올해 상승분 모두 반납’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘5억 깎아드릴테니 사가주세요…송파서 급매 나오는데 동탄 하락은 오리무중’, ‘힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구’도 함께 올라왔습니다. 매일경제 부동산 등이 전한 소식입니다.",
+        "title": "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도",
+        "body": "압구정3구역과 목동 8·10단지의 통합심의가 통과되며 1만 3천 가구 규모의 재건축 사업이 속도를 내고 있습니다. 5대 은행의 주담대 잔액은 보름 새 1조 4천억 원 증가했습니다. 또한 '겨울 장마'의 영향으로 내년 2월 말에는 전국 기상가뭄이 해소될 것으로 전망됩니다.",
         "points": [
           {
-            "text": "강남4구 집값 올해 상승분 모두 반납",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12237024"
+            "text": "압구정 및 목동 재건축 통합심의 결과",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12237250"
           },
           {
-            "text": "“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리무중’",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12236987"
+            "text": "5대 은행 주담대 증가 추이",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12237549"
           },
           {
-            "text": "힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12236830"
+            "text": "기상가뭄 해소 전망 시점",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261217135300530"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
-        "body": "사회·생활에서는 ‘이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 나도 가고싶어’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[속보] 고려대, 대법원장 탄핵 규탄 학생총회 끝내 개회…2000명 정…’, ‘고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의’도 함께 올라왔습니다. 조선일보, 연합뉴스 정치 등이 전한 소식입니다.",
+        "title": "젠큐릭스, 폐암 ‘MET 엑손 14 스키핑’ 진단 제품 식약처 첫 허가",
+        "body": "젠큐릭스의 폐암 진단 제품이 식약처의 첫 허가를 받았습니다. 포항 동빈내항에서는 달리던 차량이 바다로 추락해 1명이 심정지 상태로 이송되는 사고가 발생했습니다. 사회 각 분야의 안전과 제도 변화에 대한 관심이 요구되는 시점입니다.",
         "points": [
           {
-            "text": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/"
+            "text": "젠큐릭스 폐암 진단 제품 허가 내용",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12237552"
           },
           {
-            "text": "[속보] 고려대, ‘대법원장 탄핵 규탄’ 학생총회 끝내 개회…2000명 정족수 채워",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/"
+            "text": "포항 동빈내항 차량 추락 사고 발생",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261218054000053"
           },
           {
-            "text": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261218002100004"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-        "body": "더쿠에서 ‘AI 비서로 티켓팅 가능해서 난리난 놀티켓’ 글이 올라왔습니다.",
-        "points": [
-          {
-            "text": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4438614739"
+            "text": "관련 사회 안전 대책 점검",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261218054000053"
           }
         ]
       }
@@ -269,46 +256,46 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 10,
+      "count": 8,
       "items": [
         {
-          "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+          "title": "LG전자, 서울대와 피지컬AI 공동연구센터 설립",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261218031100003",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "14분 전",
           "hot": 79
         },
         {
-          "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+          "title": "딥엑스, CES서 AWS·에릭슨 등과 피지컬 AI 상용화 토론회",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261218050900017",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "18분 전",
           "hot": 78
         },
         {
-          "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+          "title": "[AI리더의 서가] AI 네이티브",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "1시간 전",
           "hot": 77
         },
         {
-          "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261217174400008",
+          "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "3시간 전",
           "hot": 76
         },
         {
-          "title": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
+          "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "4시간 전",
           "hot": 75
         }
       ]
@@ -318,65 +305,65 @@
       "count": 9,
       "items": [
         {
-          "title": "강남4구 집값 올해 상승분 모두 반납",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12237024",
+          "title": "5대銀 주담대 보름새 1.4조↑…총량규제 밖 집단대출이 끌어올려",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/economy/12237549",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "6분 전",
           "hot": 72
         },
         {
-          "title": "“5억 깎아드릴테니 사가주세요”…송파서 급매 나오는데 동탄 하락은 ‘오리무중’",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12236987",
+          "title": "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12237250",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "14분 전",
           "hot": 71
         },
         {
-          "title": "힐스테이트 울산역리버포레 … 아파트·오피스텔 734가구",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12236830",
+          "title": "'겨울 장마'에 가뭄 완화…내년 2월 말 전국 기상가뭄 해소 전망",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261217135300530",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "14분 전",
           "hot": 70
         },
         {
-          "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/society/12236831",
+          "title": "[매경부동산 단신] 강남대로 이면 상업지역 병의원·사옥 용지 急매 95억",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12237538",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "19분 전",
           "hot": 69
         },
         {
-          "title": "광진 자양7구역, 45층·1065가구로",
+          "title": "전국 부동산 등기 신청 감소 속 서울은 ‘역주행’…거래 흐름 엇갈려",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12236829",
+          "url": "https://www.mk.co.kr/news/realestate/12237524",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "23분 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261217175400002",
-          "kind": "news",
-          "time": "7시간 전",
-          "hot": 83
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "새벽에 난리났던 신한 sol 포인트 이벤트",
+          "source": "더쿠",
+          "url": "https://theqoo.net/hot/4438679411",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        }
+      ]
     },
     "webtoon": {
       "label": "웹툰·엔터",
