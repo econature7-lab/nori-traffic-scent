@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-21",
+  "issue": {
+    "no": 88,
+    "label": "No.88 (12.21)",
+    "date": "2026-12-21"
+  },
+  "generated_at": "2026-12-21T00:41:08+09:00",
+  "brief": {
+    "no": "No.88",
+    "date": "2026-12-21",
+    "label": "12.21",
+    "weekday": "월",
+    "title": "기초부터 실전 활용까지 배당주 투자 심층 정리 · 中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다 · 공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+    "lead": "IT·AI에서는 '中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '공시가 30억 비거주 1주택, 2028년 종…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "기초부터 실전 활용까지 배당주 투자 심층 정리",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/TJD4BIF3CFHN3CJ74MLBMB3K3E/",
+        "img": "https://www.chosun.com/resizer/v2/AA6EYSUCFFAA5IP6MNKGPSCQF4.jpg?auth=6e3b20f0a53fe9d74653762866feb2ddf6cb5f22a1d01b83b300241deb68720b&width=580&height=304&smart=true"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/",
+        "img": "https://www.chosun.com/resizer/v2/MQ2WGMZXMVSWKMJZMFRWCMLEGA.jpg?auth=d3ef92b1c0e6b44b7dc0edc761c05c053044bf3353bf5730773f6add0e7a42bd&smart=true&width=2262&height=1508"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/",
+        "img": "https://www.chosun.com/resizer/v2/PO2HGLEAMFGB7H5H37ZZCYSIMU.png?auth=0a3fbdae8dfbd5973b0e6dd724f325218069cbc639f20e278cd7cdf153108584&width=1200&height=630&smart=true"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/RBNEBJJRSBFEVAQTYIIRPNYGJM/",
+        "img": "https://image.chosun.com/thumb_meta.png"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261220000108",
+        "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.694ad175f48b4cd6b8ebb0bee1e6e544_P1.png"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "기초부터 실전 활용까지 배당주 투자 심층 정리",
+        "body": "조선일보·전자신문·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 기초부터 실전 활용까지 배당주 투자 심층 정리 이어서 '외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까', '14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "기초부터 실전 활용까지 배당주 투자 심층 정리",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/21/TJD4BIF3CFHN3CJ74MLBMB3K3E/"
+          },
+          {
+            "text": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261220000108"
+          },
+          {
+            "text": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261220048300002"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+        "body": "조선일보 등이 전한 IT·AI 흐름입니다. 中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다 이어서 '美 항공청, AI에 항공관제 맡기는 방안 추진', '“올해의 혁신, AI가 가져온 수학 연구 혁명”'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/"
+          },
+          {
+            "text": "美 항공청, AI에 항공관제 맡기는 방안 추진",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/21/UQRBH2CNUFFDPFUNIHZ5R55SPE/"
+          },
+          {
+            "text": "“올해의 혁신, AI가 가져온 수학 연구 혁명”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/science/2026/12/21/CA4QAUUVCZH3VIV7GGDAJJLFBU/"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+        "body": "조선일보·매일경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다 이어서 '재건축·재개발, 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들', '은퇴자도 지식산업센터 투자 된서리 … 경매서도 찬바람'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/"
+          },
+          {
+            "text": "재건축·재개발, 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12238838"
+          },
+          {
+            "text": "은퇴자도 지식산업센터 투자 된서리 … 경매서도 찬바람",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12238773"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. ‘항공기 230대’ 통합 대한항공 출항… 표값 오를까? 이어서 '보건·웰니스 분야 특성화로 미래 교육 100년 연다', '환자마다 성분 다른 맞춤형 암 백신… 英, 세계 최초로 개발·허가 지침 '도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/21/RBNEBJJRSBFEVAQTYIIRPNYGJM/"
+          },
+          {
+            "text": "보건·웰니스 분야 특성화로 미래 교육 100년 연다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/special/special_section/2026/12/21/V5WALCXM4RHGDO2H5C6LZUNF7Q/"
+          },
+          {
+            "text": "환자마다 성분 다른 맞춤형 암 백신… 英, 세계 최초로 개발·허가 지침 마련",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/science/2026/12/21/RDWVC75NLVCYTP5PBZUJNV354Y/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "“학원가 가까운 곳도 있네” … 서울 중계 백사마을·이문뉴타운 4구역 분양 ‘주목’",
+        "body": "매일경제 부동산에서 '“학원가 가까운 곳도 있네” … 서울 중계 백사마을·이문뉴타운 4구역 분양 ‘주목’' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "“학원가 가까운 곳도 있네” … 서울 중계 백사마을·이문뉴타운 4구역 분양 ‘주목’",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12237855"
+          },
+          {
+            "text": "건설사 역대급 수주에도 … 지방 정비사업은 찬바람",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12238697"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "폰 가리고 눌러도 AI앞에선 무용지물...엄지만 보고 비밀번호 ‘거의’ 맞혀",
+        "body": "매일경제에서 '폰 가리고 눌러도 AI앞에선 무용지물...엄지만 보고 비밀번호 ‘거의’ 맞혀' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "폰 가리고 눌러도 AI앞에선 무용지물...엄지만 보고 비밀번호 ‘거의’ 맞혀",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12238834"
+          },
+          {
+            "text": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218666"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 24,
+    "skipped_sources": 2,
+    "elapsed_sec": 40.4
+  },
+  "ranks": [
+    {
+      "k": "hd현대",
+      "r": 320,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI",
+      "src": "Google Trends"
+    },
+    {
+      "k": "셀타 비고 대 아틀레티코",
+      "r": 240,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 192,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/MQ2WGMZXMVSWKMJZMFRWCMLEGA.jpg?auth=d3ef92b1c0e6b44b7dc0edc761c05c053044bf3353bf5730773f6add0e7a42bd&smart=true&width=2262&height=1508",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "해법.",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "영끌족",
+      "r": 163,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.98edb88380d147a4addd06f46075f2fa_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "이병태",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI",
+      "src": "Google Trends"
+    },
+    {
+      "k": "피의자",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI",
+      "src": "Google Trends"
+    },
+    {
+      "k": "투자",
+      "r": 148,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/AA6EYSUCFFAA5IP6MNKGPSCQF4.jpg?auth=6e3b20f0a53fe9d74653762866feb2ddf6cb5f22a1d01b83b300241deb68720b&width=580&height=304&smart=true",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "세종",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101318620001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "5년",
+      "r": 148,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.98edb88380d147a4addd06f46075f2fa_R.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}

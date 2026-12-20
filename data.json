@@ -1,48 +1,48 @@
 {
   "schema": "trendpick/3",
-  "generated_at": "2026-12-20T09:58:59+09:00",
+  "generated_at": "2026-12-21T00:41:08+09:00",
   "issue": {
-    "no": 87,
-    "label": "No.87 (12.20)",
-    "date": "2026-12-20"
+    "no": 88,
+    "label": "No.88 (12.21)",
+    "date": "2026-12-21"
   },
   "stats": {
     "sources": 33,
-    "collected": 111,
-    "live_sources": 25,
-    "skipped_sources": 1,
-    "elapsed_sec": 32.0
+    "collected": 112,
+    "live_sources": 24,
+    "skipped_sources": 2,
+    "elapsed_sec": 40.4
   },
   "sources": [
+    "1jehuang",
+    "82cook",
     "AI타임스",
     "AnythingBecomeMoe",
-    "BE'O - Topic",
     "CLIFF STUDIO",
     "Chan - Topic",
     "GeekNews",
     "HiveForensics-AI",
     "Leonxlnx",
-    "commaai",
+    "MAPPA CHANNEL",
+    "MY:RAKL - Topic",
+    "ag-ui-protocol",
+    "antirez",
     "google",
-    "mattpocock",
-    "sickn33",
-    "slowly - Topic",
     "괴물쥐 유튜브",
     "네이버 블로그",
     "네이트판",
     "더쿠",
     "랄로",
-    "로스트아크 LOST ARK",
     "매일경제",
     "매일경제 부동산",
-    "메탈킴",
+    "멜로우TV",
+    "명조:워더링 웨이브",
     "무비띵크_Movie Think",
     "바이라인네트워크",
     "벤처스퀘어",
-    "보배드림",
     "슬로우뉴스",
     "연합뉴스 경제",
-    "연합뉴스 산업",
+    "연합뉴스 정치",
     "전자신문",
     "정 점 - Topic",
     "조선일보",
@@ -55,15 +55,15 @@
   },
   "posts": [
     {
-      "id": "c_2863285f4b",
+      "id": "c_05dcfba6da",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "궁금한 이야기 Y 808회 '식물인간이 된 아빠'의 딸입...",
-      "url": "https://pann.nate.com/talk/375780746",
+      "title": "오늘자 역대급으로 텅텅된 르세라핌 콘서트.jpg",
+      "url": "https://pann.nate.com/talk/375781794",
       "published": "",
       "time": "최근",
-      "img": "https://thumb.pann.com/tc_240x152/https://fimg6.pann.com/new/download.jsp?FileID=69726304",
+      "img": "https://thumb.pann.com/tc_240x152/https://fimg6.pann.com/new/download.jsp?FileID=69726669",
       "keywords": [
         "네이트판"
       ],
@@ -72,55 +72,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "식물인간이 된 아빠의 사연"
+      "summary": "르세라핌 콘서트 관람석 텅 빈 모습 포착"
     },
     {
-      "id": "c_80a139fef2",
+      "id": "c_24b026b20e",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "안녕하세요.12월 18일 금요일, SBS 궁금한 이야기 Y 방송을 통해 저희 아버지가 하...",
-      "url": "https://pann.nate.com/talk/375780746",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "네이트판"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227,
-      "summary": "궁금한 이야기 Y 아빠 사연"
-    },
-    {
-      "id": "c_fa5ca4ce58",
-      "cat": "comm",
-      "source": "네이트판",
-      "source_key": "natepann",
-      "title": "2026년 대한민국 요약",
-      "url": "https://pann.nate.com/talk/375781580",
-      "published": "",
-      "time": "최근",
-      "img": "https://thumb.pann.com/tc_240x152/https://fimg6.pann.com/new/download.jsp?FileID=69726636",
-      "keywords": [
-        "네이트판"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227,
-      "summary": "2026년 대한민국 요약 글"
-    },
-    {
-      "id": "c_d31be02fa5",
-      "cat": "comm",
-      "source": "네이트판",
-      "source_key": "natepann",
-      "title": "1월 2월 3월 4월 5월 6월 7월 8월 9월 10월 11월 12월",
-      "url": "https://pann.nate.com/talk/375781580",
+      "title": "진짜 눈썹,피부,눈,코,입,얼굴형 게다가 글래머이기까지... 안 예쁜데가 없네 정말 타고난 미녀...",
+      "url": "https://pann.nate.com/talk/375781810",
       "published": "",
       "time": "최근",
       "img": "",
@@ -132,15 +92,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "1월부터 12월까지의 기록"
+      "summary": "타고난 미모를 자랑하는 연예인 외모 화제"
     },
     {
-      "id": "c_1ddf4efb91",
+      "id": "c_62f85e162f",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "사고 났다고 전화했는데 와이프 첫마디가 차는 괜찮냐...",
-      "url": "https://pann.nate.com/talk/375780286",
+      "title": "여자들이 부러워 하는 여자 살면서 시기질투 얼마나 받았을지 모르겠다",
+      "url": "https://pann.nate.com/talk/375782192",
       "published": "",
       "time": "최근",
       "img": "",
@@ -152,15 +112,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "사고 후 와이프의 반응"
+      "summary": "시기질투를 많이 받았을 것 같은 미모의 여성"
     },
     {
-      "id": "c_d88a33d3bb",
+      "id": "c_5d034d2453",
       "cat": "comm",
       "source": "네이트판",
       "source_key": "natepann",
-      "title": "지난주 화요일 아침에 출근하다가 접촉사고가 났어요 신호 대기하는데 뒤에서 승합차가 박았고 ...",
-      "url": "https://pann.nate.com/talk/375780286",
+      "title": "친정 용돈 줄이자는 남편 때문에 사흘째 냉전이에요",
+      "url": "https://pann.nate.com/talk/375782252",
       "published": "",
       "time": "최근",
       "img": "",
@@ -172,15 +132,55 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "출근길 후방 추돌 접촉사고"
+      "summary": "친정 용돈 문제로 남편과 사흘째 냉전 중"
     },
     {
-      "id": "c_3f0bd4812c",
+      "id": "c_141dfe3d2e",
+      "cat": "comm",
+      "source": "네이트판",
+      "source_key": "natepann",
+      "title": "남편이랑 용돈 문제로 사흘째 냉전중이에요저희 결혼 9년차고 저는 애 낳고 일 그만둔지 5년 됐...",
+      "url": "https://pann.nate.com/talk/375782252",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "네이트판"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227,
+      "summary": "결혼 9년차 부부의 용돈 갈등과 냉전 사연"
+    },
+    {
+      "id": "c_7db3c4f891",
+      "cat": "comm",
+      "source": "네이트판",
+      "source_key": "natepann",
+      "title": "현실적인 나인데",
+      "url": "https://pann.nate.com/talk/375781771",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "네이트판"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227,
+      "summary": "자신의 현실적인 성향에 대한 커뮤니티 글"
+    },
+    {
+      "id": "c_1c313892bc",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "“쓸 돈이 없다… 새 옷도, 커피도 사치” 중산층 비명이 번진다",
-      "url": "https://theqoo.net/hot/4439918442",
+      "title": "장기휴방 공지에 리센느 안원잘부 채널 댓글 현황",
+      "url": "https://theqoo.net/hot/4440408485",
       "published": "",
       "time": "최근",
       "img": "",
@@ -192,15 +192,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "중산층의 소비 위축 비명"
+      "summary": "리센느 안원잘부 채널 장기휴방 공지 댓글"
     },
     {
-      "id": "c_34f20687da",
+      "id": "c_5fe1d20b33",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "사람마다 다른 라면에 계란 넣는 방법",
-      "url": "https://theqoo.net/hot/4439905693",
+      "title": "회의 기록에 박제된 국민연금 운용역 퇴사 이유를 알아보자",
+      "url": "https://theqoo.net/hot/4440349737",
       "published": "",
       "time": "최근",
       "img": "",
@@ -212,15 +212,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "사람마다 다른 라면 계란 넣기"
+      "summary": "국민연금 운용역 퇴사 이유가 담긴 회의 기록"
     },
     {
-      "id": "c_992a12e576",
+      "id": "c_f7198b52d3",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "tvN 20주년 행사에서 황민현 혼자 팬서비스하고 뒤돌아봤더니 다른 배우들:어머아이돌...",
-      "url": "https://theqoo.net/hot/4439882463",
+      "title": "사회가 나이가 들면 맛집이 많이 사라질것같아 걱정된다는 아이돌",
+      "url": "https://theqoo.net/hot/4440332742",
       "published": "",
       "time": "최근",
       "img": "",
@@ -232,15 +232,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "tvN 행사의 황민현 팬서비스"
+      "summary": "나이가 들면 맛집이 사라질까 걱정하는 아이돌"
     },
     {
-      "id": "c_1b47f67557",
+      "id": "c_f35c8b293d",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "이광수 버블 새로운 프사 후보들ㅋㅋㅋㄱㅋ",
-      "url": "https://theqoo.net/hot/4439860576",
+      "title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
+      "url": "https://theqoo.net/hot/4440263898",
       "published": "",
       "time": "최근",
       "img": "",
@@ -252,34 +252,15 @@
       "topics": [],
       "hot": 63,
       "rise": 227,
-      "summary": "이광수 버블 프사 후보들"
+      "summary": "롯데리아 탈의실 불법촬영 및 은폐 의혹 논란"
     },
     {
-      "id": "c_ffa927ac33",
+      "id": "c_dabce2bf56",
       "cat": "comm",
       "source": "더쿠",
       "source_key": "theqoo",
-      "title": "이 사진 지금 다섯명째 동치미 같다고 하는데...",
-      "url": "https://theqoo.net/hot/4439855514",
-      "published": "",
-      "time": "최근",
-      "img": "",
-      "keywords": [
-        "더쿠"
-      ],
-      "sample": false,
-      "topics_kw": [],
-      "topics": [],
-      "hot": 63,
-      "rise": 227
-    },
-    {
-      "id": "c_4dc35856d5",
-      "cat": "comm",
-      "source": "더쿠",
-      "source_key": "theqoo",
-      "title": "네이버페이12원+10원+10원+5원+5원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고8원받기",
-      "url": "https://theqoo.net/hot/4439805088",
+      "title": "인플루언서 공구&마켓에 대한 근본적인 의문.x",
+      "url": "https://theqoo.net/hot/4440255315",
       "published": "",
       "time": "최근",
       "img": "",
@@ -293,17 +274,17 @@
       "rise": 227
     },
     {
-      "id": "c_d2689d8596",
+      "id": "c_6c9f2754af",
       "cat": "comm",
-      "source": "보배드림",
-      "source_key": "bobaedream",
-      "title": "교회에서 은근히 흔하다는 모습들",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056648&vdate=",
+      "source": "더쿠",
+      "source_key": "theqoo",
+      "title": "좋은 복지가 많았다가 사라지는 회사",
+      "url": "https://theqoo.net/hot/4440246337",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/20/08/AwAW1797723255_91363887.png",
+      "img": "",
       "keywords": [
-        "보배드림"
+        "더쿠"
       ],
       "sample": false,
       "topics_kw": [],
@@ -312,17 +293,17 @@
       "rise": 227
     },
     {
-      "id": "c_ef011bc2d9",
+      "id": "c_a53739ae1d",
       "cat": "comm",
-      "source": "보배드림",
-      "source_key": "bobaedream",
-      "title": "장인 장모가 나빼고 킹크랩 먹음",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056650&vdate=",
+      "source": "82cook",
+      "source_key": "82cook",
+      "title": "공유 송혜교 러브씬 역대급이네요",
+      "url": "https://www.82cook.com/entiz/read.php?num=4271329",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/20/08/Dg0M1797723245_1372050458.jpg",
+      "img": "",
       "keywords": [
-        "보배드림"
+        "82cook"
       ],
       "sample": false,
       "topics_kw": [],
@@ -331,17 +312,17 @@
       "rise": 227
     },
     {
-      "id": "c_13ed65ffd0",
+      "id": "c_c1cad442b4",
       "cat": "comm",
-      "source": "보배드림",
-      "source_key": "bobaedream",
-      "title": "유당불내증을 극복해 낸 친구",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056646&vdate=",
+      "source": "82cook",
+      "source_key": "82cook",
+      "title": "그알 보셨나요 리트냥이요",
+      "url": "https://www.82cook.com/entiz/read.php?num=4271200",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/20/07/AwAW1797719887_466472394.png",
+      "img": "",
       "keywords": [
-        "보배드림"
+        "82cook"
       ],
       "sample": false,
       "topics_kw": [],
@@ -350,17 +331,36 @@
       "rise": 227
     },
     {
-      "id": "c_78ce548d7d",
+      "id": "c_423ee19a16",
       "cat": "comm",
-      "source": "보배드림",
-      "source_key": "bobaedream",
-      "title": "65세 이상 검머외들 한국 국적회복 신청 이유",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1056647&vdate=",
+      "source": "82cook",
+      "source_key": "82cook",
+      "title": "은행에 10억이상 현금 넣어 두신 분들..",
+      "url": "https://www.82cook.com/entiz/read.php?num=4271315",
       "published": "",
       "time": "최근",
-      "img": "https://file1.bobaedream.co.kr/humor/2026/12/20/07/Dg0M1797719981_520224111.jpg",
+      "img": "",
       "keywords": [
-        "보배드림"
+        "82cook"
+      ],
+      "sample": false,
+      "topics_kw": [],
+      "topics": [],
+      "hot": 63,
+      "rise": 227
+    },
+    {
+      "id": "c_d06ad609dc",
+      "cat": "comm",
+      "source": "82cook",
+      "source_key": "82cook",
+      "title": "제 사촌오빠는 제결혼식에 아무것도 안해놓고",
+      "url": "https://www.82cook.com/entiz/read.php?num=4271345",
+      "published": "",
+      "time": "최근",
+      "img": "",
+      "keywords": [
+        "82cook"
       ],
       "sample": false,
       "topics_kw": [],
@@ -371,18 +371,18 @@
   ],
   "news": [
     {
-      "id": "n_c24fcfe76f",
+      "id": "n_ede9b4f50b",
       "section": "경제·증시",
-      "feed_section": "경제·증시",
-      "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261217001100002",
-      "published": "2026-12-20T09:00:11+09:00",
-      "time": "58분 전",
-      "fresh": 0.976,
+      "feed_section": "사회·생활",
+      "title": "기초부터 실전 활용까지 배당주 투자 심층 정리",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/money/2026/12/21/TJD4BIF3CFHN3CJ74MLBMB3K3E/",
+      "published": "2026-12-20T15:36:00+00:00",
+      "time": "4분 전",
+      "fresh": 0.998,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217001100002_02_i_P2.jpg",
+      "img": "https://www.chosun.com/resizer/v2/AA6EYSUCFFAA5IP6MNKGPSCQF4.jpg?auth=6e3b20f0a53fe9d74653762866feb2ddf6cb5f22a1d01b83b300241deb68720b&width=580&height=304&smart=true",
       "sample": false,
       "cat": "news",
       "hot": 88,
@@ -393,18 +393,18 @@
       "topics": []
     },
     {
-      "id": "n_aa37b7e58b",
+      "id": "n_eb0e504b37",
       "section": "경제·증시",
-      "feed_section": "경제·증시",
-      "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261217000500002",
-      "published": "2026-12-20T09:00:11+09:00",
-      "time": "58분 전",
-      "fresh": 0.976,
+      "feed_section": "IT·AI",
+      "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261220000108",
+      "published": "2026-12-20T19:18:50+09:00",
+      "time": "5시간 전",
+      "fresh": 0.866,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217000500002_01_i_P2.jpg",
+      "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.694ad175f48b4cd6b8ebb0bee1e6e544_P1.png",
       "sample": false,
       "cat": "news",
       "hot": 87,
@@ -415,18 +415,18 @@
       "topics": []
     },
     {
-      "id": "n_6f592f79bc",
+      "id": "n_dc017bf56e",
       "section": "경제·증시",
       "feed_section": "경제·증시",
-      "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+      "title": "14년 만에 캄코시티 2천132억 회수…저축은행 피해구제 길 열려",
       "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261218174000002",
-      "published": "2026-12-20T09:00:04+09:00",
-      "time": "58분 전",
-      "fresh": 0.976,
+      "url": "https://www.yna.co.kr/view/AKR20261220048300002",
+      "published": "2026-12-20T18:53:33+09:00",
+      "time": "5시간 전",
+      "fresh": 0.855,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121904130001300_P2.jpg",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048300002_01_i_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 86,
@@ -437,18 +437,18 @@
       "topics": []
     },
     {
-      "id": "n_18a1866870",
+      "id": "n_21fb6594f6",
       "section": "경제·증시",
       "feed_section": "경제·증시",
-      "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
+      "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
       "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261219058600546",
-      "published": "2026-12-20T08:08:01+09:00",
-      "time": "1시간 전",
-      "fresh": 0.954,
+      "url": "https://www.yna.co.kr/view/AKR20261220045900063",
+      "published": "2026-12-20T17:54:52+09:00",
+      "time": "6시간 전",
+      "fresh": 0.831,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704790001300_P2.jpg",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101318620001300_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 85,
@@ -459,18 +459,20 @@
       "topics": []
     },
     {
-      "id": "n_3a05d1cf39",
+      "id": "n_58c712a151",
       "section": "경제·증시",
-      "feed_section": "경제·증시",
-      "title": "롯데하이마트, 공정위 '공정 거래 자율 준수' A등급 획득",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261218151700030",
-      "published": "2026-12-20T08:00:01+09:00",
-      "time": "1시간 전",
-      "fresh": 0.951,
-      "keywords": [],
+      "feed_section": "부동산·정책",
+      "title": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
+      "source": "매일경제 부동산",
+      "url": "https://www.mk.co.kr/news/realestate/12238787",
+      "published": "2026-12-20T17:43:15+09:00",
+      "time": "6시간 전",
+      "fresh": 0.826,
+      "keywords": [
+        "부동산"
+      ],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218151700030_01_i_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.98edb88380d147a4addd06f46075f2fa_R.jpg",
       "sample": false,
       "cat": "news",
       "hot": 84,
@@ -478,21 +480,25 @@
       "comments": 0,
       "views": 0,
       "topics_kw": [],
-      "topics": []
+      "topics": [
+        "estate"
+      ]
     },
     {
-      "id": "n_989a1bcda4",
+      "id": "n_08054b9e4f",
       "section": "경제·증시",
-      "feed_section": "경제·증시",
-      "title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261219036100002",
-      "published": "2026-12-20T07:13:01+09:00",
-      "time": "2시간 전",
-      "fresh": 0.931,
-      "keywords": [],
+      "feed_section": "부동산·정책",
+      "title": "저금리 대출로 산 집 … 다시 토해낸 영끌족",
+      "source": "매일경제 부동산",
+      "url": "https://www.mk.co.kr/news/realestate/12238777",
+      "published": "2026-12-20T17:39:51+09:00",
+      "time": "7시간 전",
+      "fresh": 0.825,
+      "keywords": [
+        "부동산"
+      ],
       "noise": false,
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121306170001300_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160101000003_S00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 83,
@@ -500,21 +506,25 @@
       "comments": 0,
       "views": 0,
       "topics_kw": [],
-      "topics": []
+      "topics": [
+        "estate"
+      ]
     },
     {
-      "id": "n_c3e67fe66a",
+      "id": "n_a85dbc7eea",
       "section": "경제·증시",
-      "feed_section": "경제·증시",
-      "title": "맥쿼리 \"韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건\"",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261218163200008",
-      "published": "2026-12-20T07:01:07+09:00",
-      "time": "2시간 전",
-      "fresh": 0.926,
-      "keywords": [],
+      "feed_section": "부동산·정책",
+      "title": "대출금리 '2% → 5%'… 영끌족 몰렸던 노도강서 매물 속출",
+      "source": "매일경제 부동산",
+      "url": "https://www.mk.co.kr/news/realestate/12238774",
+      "published": "2026-12-20T17:39:50+09:00",
+      "time": "7시간 전",
+      "fresh": 0.825,
+      "keywords": [
+        "부동산"
+      ],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218163200008_02_i_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160103000001_L00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 82,
@@ -522,25 +532,49 @@
       "comments": 0,
       "views": 0,
       "topics_kw": [],
-      "topics": []
+      "topics": [
+        "estate"
+      ]
     },
     {
-      "id": "n_b3b7162a6b",
-      "section": "IT·AI",
-      "feed_section": "IT·AI",
-      "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
-      "published": "2026-12-20T09:56:07+09:00",
-      "time": "2분 전",
-      "fresh": 0.999,
+      "id": "n_bf611fa5aa",
+      "section": "경제·증시",
+      "feed_section": "경제·증시",
+      "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+      "source": "연합뉴스 경제",
+      "url": "https://www.yna.co.kr/view/AKR20261220043200001",
+      "published": "2026-12-20T17:26:28+09:00",
+      "time": "7시간 전",
+      "fresh": 0.819,
       "keywords": [],
       "noise": false,
-      "img": "https://cdn.aitimes.com/news/photo/202612/218654_223349_5026.png",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122008470001300_P2.jpg",
       "sample": false,
       "cat": "news",
       "hot": 81,
       "rise": 218,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "n_a7f61003bf",
+      "section": "IT·AI",
+      "feed_section": "사회·생활",
+      "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
+      "keywords": [],
+      "noise": false,
+      "img": "https://www.chosun.com/resizer/v2/MQ2WGMZXMVSWKMJZMFRWCMLEGA.jpg?auth=d3ef92b1c0e6b44b7dc0edc761c05c053044bf3353bf5730773f6add0e7a42bd&smart=true&width=2262&height=1508",
+      "sample": false,
+      "cat": "news",
+      "hot": 80,
+      "rise": 212,
       "comments": 0,
       "views": 0,
       "topics_kw": [
@@ -551,42 +585,18 @@
       ]
     },
     {
-      "id": "n_96f006cd0c",
-      "section": "IT·AI",
-      "feed_section": "경제·증시",
-      "title": "3800만뷰 터진 ‘토스트 알바’ 영상…이번엔 게임까지 나왔다",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/society/12238497",
-      "published": "2026-12-20T09:53:26+09:00",
-      "time": "5분 전",
-      "fresh": 0.998,
-      "keywords": [
-        "헤드라인"
-      ],
-      "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.146952ca463243408ddd6a8fd76797bb_R.jpeg",
-      "sample": false,
-      "cat": "news",
-      "hot": 80,
-      "rise": 212,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "n_c33948de72",
+      "id": "n_5a74c0232b",
       "section": "IT·AI",
       "feed_section": "사회·생활",
-      "title": "맥쿼리 “삼전·하이닉스, 이익 40% 줄어도 PER 3.3배…무조건 AI 투자할 때는 아냐”",
+      "title": "美 항공청, AI에 항공관제 맡기는 방안 추진",
       "source": "조선일보",
-      "url": "https://www.chosun.com/economy/stock-finance/2026/12/20/GRSDQYJYHE4DMMDBMJRWIZLGHA/",
-      "published": "2026-12-20T00:47:31+00:00",
-      "time": "11분 전",
-      "fresh": 0.995,
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/21/UQRBH2CNUFFDPFUNIHZ5R55SPE/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/G4YTGZDGME3GMMRRMI2WKNBUMQ.jpg?auth=925e5c2cab198cd0aa597c4da42d43e7f92083660e40b3822da8e06b76ea3d29&smart=true&width=3558&height=2154",
+      "img": "https://www.chosun.com/resizer/v2/AHTZETVEPNOKXOFMQUBABPUSFU.jpg?auth=39d9024477b8db06789b8dc9a6214fdfb94d6cf38de9fa72a8c32b621227797a&smart=true&width=7236&height=4824",
       "sample": false,
       "cat": "news",
       "hot": 79,
@@ -601,18 +611,18 @@
       ]
     },
     {
-      "id": "n_6ddf43f519",
+      "id": "n_aa8f8e440b",
       "section": "IT·AI",
-      "feed_section": "IT·AI",
-      "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
-      "published": "2026-12-20T09:25:00+09:00",
-      "time": "33분 전",
-      "fresh": 0.986,
+      "feed_section": "사회·생활",
+      "title": "“올해의 혁신, AI가 가져온 수학 연구 혁명”",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/science/2026/12/21/CA4QAUUVCZH3VIV7GGDAJJLFBU/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
       "noise": false,
-      "img": "https://cdn.aitimes.com/news/photo/202612/218588_223264_2351.jpg",
+      "img": "https://www.chosun.com/resizer/v2/2YVMJEWADFEJVLJ4GYMPMYUY5A.jpg?auth=359741b3d2bd4cce9ce3c8b519acc7823c164c0e9985ca9ada42c42ab7b8b21e&smart=true&width=1250&height=1591",
       "sample": false,
       "cat": "news",
       "hot": 78,
@@ -627,116 +637,154 @@
       ]
     },
     {
-      "id": "n_eae79d974d",
+      "id": "n_5223d47df0",
       "section": "IT·AI",
-      "feed_section": "IT·AI",
-      "title": "일본, 폐태양광 패널 재활용 실증 비용 최대 50% 지원",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218595",
-      "published": "2026-12-20T09:15:00+09:00",
-      "time": "43분 전",
-      "fresh": 0.982,
-      "keywords": [],
+      "feed_section": "경제·증시",
+      "title": "폰 가리고 눌러도 AI앞에선 무용지물...엄지만 보고 비밀번호 ‘거의’ 맞혀",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/it/12238834",
+      "published": "2026-12-20T21:38:15+09:00",
+      "time": "3시간 전",
+      "fresh": 0.924,
+      "keywords": [
+        "헤드라인"
+      ],
       "noise": false,
-      "img": "https://cdn.aitimes.com/news/photo/202612/218595_223271_472.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.afa5311fe1b243cbb0de0b39b3c33e08_R.png",
       "sample": false,
       "cat": "news",
       "hot": 77,
       "rise": 194,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
+      "topics_kw": [
+        "ai"
+      ],
       "topics": [
         "ai"
       ]
     },
     {
-      "id": "n_23b6ba967e",
+      "id": "n_b3e65d5de8",
       "section": "IT·AI",
-      "feed_section": "경제·증시",
-      "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
-      "source": "연합뉴스 경제",
-      "url": "https://www.yna.co.kr/view/AKR20261217001400002",
-      "published": "2026-12-20T09:00:12+09:00",
-      "time": "58분 전",
-      "fresh": 0.976,
+      "feed_section": "IT·AI",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "published": "2026-12-20T19:57:17+09:00",
+      "time": "4시간 전",
+      "fresh": 0.882,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217001400002_01_i_P2.jpg",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218666_223372_5425.png",
       "sample": false,
       "cat": "news",
       "hot": 76,
       "rise": 188,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
-      "topics": []
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
     },
     {
-      "id": "n_9dc0c844ab",
+      "id": "n_5ca21a9c75",
       "section": "IT·AI",
       "feed_section": "IT·AI",
-      "title": "카카오페이, 스미싱·악성앱까지 잡는다…생활 보안 확대",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261218000287",
-      "published": "2026-12-20T09:00:00+09:00",
-      "time": "58분 전",
-      "fresh": 0.976,
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "published": "2026-12-20T19:36:04+09:00",
+      "time": "5시간 전",
+      "fresh": 0.873,
       "keywords": [],
       "noise": false,
-      "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.bec69a4fc316437d81d728f62deb4795_P1.png",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218665_223370_639.png",
       "sample": false,
       "cat": "news",
       "hot": 75,
       "rise": 182,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
-      "topics": []
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
     },
     {
-      "id": "n_d5ad765dca",
+      "id": "n_ce765ef4db",
       "section": "IT·AI",
-      "feed_section": "경제·증시",
-      "title": "‘삼성전자 부장’ 남편보다 더 번다는 이현이, 수입 대체 얼마길래",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/society/12238484",
-      "published": "2026-12-20T08:41:52+09:00",
-      "time": "1시간 전",
-      "fresh": 0.968,
-      "keywords": [
-        "헤드라인"
-      ],
+      "feed_section": "IT·AI",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "published": "2026-12-20T19:33:17+09:00",
+      "time": "5시간 전",
+      "fresh": 0.872,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.c2fceda97ae44f37a3c9fe781721a7ca_R.jpg",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218664_223369_4927.jpg",
       "sample": false,
       "cat": "news",
       "hot": 74,
       "rise": 176,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
-      "topics": []
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
     },
     {
-      "id": "n_63ce4f1cee",
-      "section": "부동산·정책",
-      "feed_section": "경제·증시",
-      "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/realestate/12238488",
-      "published": "2026-12-20T09:08:16+09:00",
-      "time": "50분 전",
-      "fresh": 0.979,
-      "keywords": [
-        "헤드라인"
-      ],
+      "id": "n_7baa16f24c",
+      "section": "IT·AI",
+      "feed_section": "IT·AI",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "published": "2026-12-20T18:40:38+09:00",
+      "time": "6시간 전",
+      "fresh": 0.85,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261203.14d735a32a124b18a5f1f8145f142978_R.jpg",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218663_223367_393.png",
       "sample": false,
       "cat": "news",
       "hot": 73,
       "rise": 170,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "n_dd1d041fbc",
+      "section": "부동산·정책",
+      "feed_section": "사회·생활",
+      "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/",
+      "published": "2026-12-20T15:36:00+00:00",
+      "time": "4분 전",
+      "fresh": 0.998,
+      "keywords": [],
+      "noise": false,
+      "img": "https://www.chosun.com/resizer/v2/PO2HGLEAMFGB7H5H37ZZCYSIMU.png?auth=0a3fbdae8dfbd5973b0e6dd724f325218069cbc639f20e278cd7cdf153108584&width=1200&height=630&smart=true",
+      "sample": false,
+      "cat": "news",
+      "hot": 72,
+      "rise": 164,
       "comments": 0,
       "views": 0,
       "topics_kw": [
@@ -747,46 +795,20 @@
       ]
     },
     {
-      "id": "n_498de5af4a",
+      "id": "n_4cb8833878",
       "section": "부동산·정책",
-      "feed_section": "부동산·정책",
-      "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-      "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/realestate/12238442",
-      "published": "2026-12-19T20:40:31+09:00",
-      "time": "13시간 전",
-      "fresh": 0.667,
+      "feed_section": "경제·증시",
+      "title": "재건축·재개발, 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12238838",
+      "published": "2026-12-20T21:50:08+09:00",
+      "time": "2시간 전",
+      "fresh": 0.929,
       "keywords": [
-        "부동산"
+        "헤드라인"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/19/news-a.v1.20261218.46898926fa4048a6859382a82e80d18a_R.jpg",
-      "sample": false,
-      "cat": "news",
-      "hot": 72,
-      "rise": 164,
-      "comments": 0,
-      "views": 0,
-      "topics_kw": [],
-      "topics": [
-        "estate"
-      ]
-    },
-    {
-      "id": "n_75afde5006",
-      "section": "부동산·정책",
-      "feed_section": "부동산·정책",
-      "title": "“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출",
-      "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/realestate/12238430",
-      "published": "2026-12-19T19:56:01+09:00",
-      "time": "14시간 전",
-      "fresh": 0.649,
-      "keywords": [
-        "부동산"
-      ],
-      "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/19/news-p.v1.20261012.3e50a2e013b643d58c21f20f26acc728_R.png",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261218.038d6414ac894debbc2c72162575ed36_R.jpg",
       "sample": false,
       "cat": "news",
       "hot": 71,
@@ -801,20 +823,20 @@
       ]
     },
     {
-      "id": "n_cb633ff096",
+      "id": "n_6d6e32a1f9",
       "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+      "title": "은퇴자도 지식산업센터 투자 된서리 … 경매서도 찬바람",
       "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/economy/12238348",
-      "published": "2026-12-19T13:36:36+09:00",
-      "time": "20시간 전",
-      "fresh": 0.491,
+      "url": "https://www.mk.co.kr/news/realestate/12238773",
+      "published": "2026-12-20T17:39:49+09:00",
+      "time": "7시간 전",
+      "fresh": 0.825,
       "keywords": [
         "부동산"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/19/news-p.v1.20261218.688c8ae2416b4814b3b60034854cac89_R.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110103000002_S00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 70,
@@ -829,20 +851,20 @@
       ]
     },
     {
-      "id": "n_5bad63a837",
+      "id": "n_ebe48cb98e",
       "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "대학 캠퍼스에 들어선 언덕 위의 아파트…한국 부촌 역사를 바꿨다 [슈퍼리치의 아파트]",
+      "title": "“학원가 가까운 곳도 있네” … 서울 중계 백사마을·이문뉴타운 4구역 분양 ‘주목’",
       "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/realestate/12238060",
-      "published": "2026-12-18T18:12:57+09:00",
-      "time": "1일 전",
-      "fresh": 0.2,
+      "url": "https://www.mk.co.kr/news/realestate/12237855",
+      "published": "2026-12-20T17:30:00+09:00",
+      "time": "7시간 전",
+      "fresh": 0.82,
       "keywords": [
         "부동산"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261216.c551cd02b8b24ede92475817079f5654_R.png",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-a.v1.20261220.977701ae802c4c609efb7498d57c7f6d_R.jpg",
       "sample": false,
       "cat": "news",
       "hot": 69,
@@ -857,15 +879,15 @@
       ]
     },
     {
-      "id": "n_876389bc1a",
+      "id": "n_8efeace0de",
       "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "서울·분당·과천 등 12곳 … 토허제 내년6월까지 연장",
+      "title": "파리 날리던 신촌기차역, 결국 사무실로",
       "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/realestate/12238037",
-      "published": "2026-12-18T17:54:17+09:00",
-      "time": "1일 전",
-      "fresh": 0.2,
+      "url": "https://www.mk.co.kr/news/realestate/12238699",
+      "published": "2026-12-20T17:24:30+09:00",
+      "time": "7시간 전",
+      "fresh": 0.818,
       "keywords": [
         "부동산"
       ],
@@ -883,46 +905,48 @@
       ]
     },
     {
-      "id": "n_42bee46d06",
+      "id": "n_dfaca82846",
       "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
+      "title": "건설사 역대급 수주에도 … 지방 정비사업은 찬바람",
       "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/society/12238022",
-      "published": "2026-12-18T17:42:32+09:00",
-      "time": "1일 전",
-      "fresh": 0.2,
+      "url": "https://www.mk.co.kr/news/realestate/12238697",
+      "published": "2026-12-20T17:24:29+09:00",
+      "time": "7시간 전",
+      "fresh": 0.818,
       "keywords": [
         "부동산"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.3bbfc124040641af816084df2751914f_R.jpeg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110125000003_S00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 67,
       "rise": 134,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
+      "topics_kw": [
+        "estate"
+      ],
       "topics": [
         "estate"
       ]
     },
     {
-      "id": "n_1b20dd2547",
+      "id": "n_64136a9a21",
       "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "고 강수연 ‘175억 건물’ 사들인 이준호, 철거 후 신축 추진",
+      "title": "장위13구역 5971가구로 탈바꿈",
       "source": "매일경제 부동산",
-      "url": "https://www.mk.co.kr/news/realestate/12237900",
-      "published": "2026-12-18T16:57:57+09:00",
-      "time": "1일 전",
-      "fresh": 0.2,
+      "url": "https://www.mk.co.kr/news/realestate/12238698",
+      "published": "2026-12-20T17:24:29+09:00",
+      "time": "7시간 전",
+      "fresh": 0.818,
       "keywords": [
         "부동산"
       ],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.7b75434536bc4f14ad7689b25f547795_R.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160125000001_M00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 66,
@@ -935,40 +959,46 @@
       ]
     },
     {
-      "id": "n_b42fa48e0d",
-      "section": "사회·생활",
+      "id": "n_94947bd48d",
+      "section": "부동산·정책",
       "feed_section": "부동산·정책",
-      "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-      "source": "연합뉴스 산업",
-      "url": "https://www.yna.co.kr/view/AKR20261220017700003",
-      "published": "2026-12-20T09:52:05+09:00",
-      "time": "6분 전",
-      "fresh": 0.997,
-      "keywords": [],
+      "title": "평택 '반세권' 공공분양 … 8호선 역세권 성남도 청약",
+      "source": "매일경제 부동산",
+      "url": "https://www.mk.co.kr/news/realestate/12238695",
+      "published": "2026-12-20T17:24:28+09:00",
+      "time": "7시간 전",
+      "fresh": 0.818,
+      "keywords": [
+        "부동산"
+      ],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220017700003_01_i_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160125000003_L00.jpg",
       "sample": false,
       "cat": "news",
       "hot": 65,
       "rise": 122,
       "comments": 0,
       "views": 0,
-      "topics_kw": [],
-      "topics": []
+      "topics_kw": [
+        "estate"
+      ],
+      "topics": [
+        "estate"
+      ]
     },
     {
-      "id": "n_f2e547204c",
+      "id": "n_4a11854f11",
       "section": "사회·생활",
-      "feed_section": "부동산·정책",
-      "title": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
-      "source": "연합뉴스 산업",
-      "url": "https://www.yna.co.kr/view/AKR20261220017500030",
-      "published": "2026-12-20T09:49:16+09:00",
-      "time": "9분 전",
-      "fresh": 0.996,
+      "feed_section": "사회·생활",
+      "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/economy/money/2026/12/21/RBNEBJJRSBFEVAQTYIIRPNYGJM/",
+      "published": "2026-12-20T15:36:00+00:00",
+      "time": "4분 전",
+      "fresh": 0.998,
       "keywords": [],
       "noise": false,
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220017500030_01_i_P2.jpg",
+      "img": "https://image.chosun.com/thumb_meta.png",
       "sample": false,
       "cat": "news",
       "hot": 64,
@@ -979,18 +1009,18 @@
       "topics": []
     },
     {
-      "id": "n_2e00928855",
+      "id": "n_123d4bd8d3",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
+      "title": "보건·웰니스 분야 특성화로 미래 교육 100년 연다",
       "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GI2DOMDBG44TKMJUMVSTIYZZHA/",
-      "published": "2026-12-20T00:48:00+00:00",
-      "time": "10분 전",
-      "fresh": 0.996,
+      "url": "https://www.chosun.com/special/special_section/2026/12/21/V5WALCXM4RHGDO2H5C6LZUNF7Q/",
+      "published": "2026-12-20T15:35:00+00:00",
+      "time": "5분 전",
+      "fresh": 0.998,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/MUZDIN3BG5RTEYZSMU2DGZBVME.jpg?auth=97bae187fe7c3ccdfb51b3cf7188ebfdbe5e76591ab7993e831df904457754fb&smart=true&width=530&height=596",
+      "img": "https://www.chosun.com/resizer/v2/AR7SEC4LU5A3XPFEW4CLWZ2A6Y.jpg?auth=7d1f86d5d626d275d972295d8ad0b77e9e3b6db4727666537e0c84b800b3c27a&smart=true&width=2639&height=1941",
       "sample": false,
       "cat": "news",
       "hot": 63,
@@ -1001,18 +1031,18 @@
       "topics": []
     },
     {
-      "id": "n_42668543ef",
+      "id": "n_57e243c2b6",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "국내 소비자 10명 중 7명 “전기차는 테슬라”",
+      "title": "환자마다 성분 다른 맞춤형 암 백신… 英, 세계 최초로 개발·허가 지침 마련",
       "source": "조선일보",
-      "url": "https://www.chosun.com/economy/industry-company/2026/12/20/GNSTOMTEMIZDINZZGY3GINJRGY/",
-      "published": "2026-12-20T00:46:27+00:00",
-      "time": "12분 전",
-      "fresh": 0.995,
+      "url": "https://www.chosun.com/economy/science/2026/12/21/RDWVC75NLVCYTP5PBZUJNV354Y/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GMZTAYRRMEYDAOBQHE2TCZDBGM.jpg?auth=f85e573365b442c35120cb65b2866cb714619010cfe7dcbb7b6a01476e6ad9e4&smart=true&width=934&height=459",
+      "img": "https://www.chosun.com/resizer/v2/3LQN4YABSRDEXFUPD7RC2XK3DE.jpg?auth=d46c91079df2f2c56082f6e6dae64afff54fb3342b28ff2ce5cf0a7406217bb7&smart=true&width=1600&height=900",
       "sample": false,
       "cat": "news",
       "hot": 62,
@@ -1023,18 +1053,18 @@
       "topics": []
     },
     {
-      "id": "n_54c83ac0bf",
+      "id": "n_93c4cd5e13",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "\"13년째 도망여주\"…지드래곤, ♥정형돈 번호삭제에 또 반했네",
+      "title": "[스피킹이 강해지는 영어] fly under the radar",
       "source": "조선일보",
-      "url": "https://www.chosun.com/entertainments/enter_general/2026/12/20/MQ3TEOBVHAYDINBSGUZWCOLFGU/",
-      "published": "2026-12-20T00:46:27+00:00",
-      "time": "12분 전",
-      "fresh": 0.995,
+      "url": "https://www.chosun.com/national/nie/english/2026/12/21/KOIAQIZR75DTBIDGHPTIXZD5TY/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/MFTGEMZSMI2WEM3EHFTDAZTDHA.jpg?auth=169611a96c993dae49e363ac548cf80f0987184eba0b1e35f840507dce5083a0&smart=true&width=700&height=1381",
+      "img": "https://www.chosun.com/resizer/v2/CQO2JZNPYZHV3GHSLMGNBCLBVM.jpg?auth=de5156b7cd144f24e1ac19e0f86884b420dfc4c1dfcb6fc6ea044ec8fb937feb&smart=true&width=650&height=1435",
       "sample": false,
       "cat": "news",
       "hot": 61,
@@ -1045,18 +1075,18 @@
       "topics": []
     },
     {
-      "id": "n_55f93ac434",
+      "id": "n_c8d5b0db99",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "진중권 “고대생들 강남 부르주아 자녀라 그렇다는 진보 지식인들, 웃지 못할 코미디”",
+      "title": "[신문으로 배우는 실용한자] 총괄(總括)",
       "source": "조선일보",
-      "url": "https://www.chosun.com/economy/economy_general/2026/12/20/GA3TGMTFG43DIN3GGVSWCZBYGQ/",
-      "published": "2026-12-20T00:46:09+00:00",
-      "time": "12분 전",
-      "fresh": 0.995,
+      "url": "https://www.chosun.com/national/nie/chinese_character/2026/12/21/UNGXHRTE25C5NKQWSLXR72WZCE/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
-      "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GAZGGOBSGFQTENJSGRTDAMJQHE.jpg?auth=fac8d7c6dd2a126db575f2e5200f98ad8ad05ceaeacf4bd2becdf48b089c3e17&smart=true&width=452&height=411",
+      "noise": true,
+      "img": "https://www.chosun.com/resizer/v2/37QAZZAO3NBDZFE5ILMP7QRVJA.jpg?auth=f27f79bc882e5d21cfef8708a18fa0c94434779a79481c4dc96989c26ad9b728&smart=true&width=650&height=1439",
       "sample": false,
       "cat": "news",
       "hot": 60,
@@ -1067,20 +1097,18 @@
       "topics": []
     },
     {
-      "id": "n_7558cd31da",
+      "id": "n_057740ea2a",
       "section": "사회·생활",
-      "feed_section": "경제·증시",
-      "title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/society/12238495",
-      "published": "2026-12-20T09:38:34+09:00",
-      "time": "20분 전",
-      "fresh": 0.992,
-      "keywords": [
-        "헤드라인"
-      ],
+      "feed_section": "사회·생활",
+      "title": "[매일매일 중국어 한마디] 주차 자리, 주차 공간",
+      "source": "조선일보",
+      "url": "https://www.chosun.com/national/nie/chinese/2026/12/21/YWRFDJLLQZCH3KJUPKQLHRPTAY/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
+      "keywords": [],
       "noise": false,
-      "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.d682af46c5554d0685a2de59753f5047_R.jpg",
+      "img": "https://www.chosun.com/resizer/v2/OSIIHQ4KBBFGLMOJQTQ4XCL2RU.jpg?auth=72b915c5c129cbac4f4ddf474f6519d5aa0bc8607c062353e8859e14f2e8d6a7&smart=true&width=650&height=1432",
       "sample": false,
       "cat": "news",
       "hot": 59,
@@ -1091,21 +1119,43 @@
       "topics": []
     },
     {
-      "id": "n_34859ed039",
+      "id": "n_c5c3ec98f6",
       "section": "사회·생활",
       "feed_section": "사회·생활",
-      "title": "삼성 1차 지명에 AG 금메달까지 땄던 그 투수, 은퇴 후 뭐 하나 했더니…인천서 지도자 변신",
+      "title": "[입에 착착 붙는 일본어] 한 발 앞서 방어하다",
       "source": "조선일보",
-      "url": "https://www.chosun.com/sports/baseball/2026/12/20/GMZWEZBRGVTGKYZQGQ4TOMRZMI/",
-      "published": "2026-12-20T00:40:00+00:00",
-      "time": "18분 전",
-      "fresh": 0.992,
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/21/Q43NIG2W3JHRRC5GHXR5WHKMC4/",
+      "published": "2026-12-20T15:34:00+00:00",
+      "time": "6분 전",
+      "fresh": 0.997,
       "keywords": [],
       "noise": false,
-      "img": "https://www.chosun.com/resizer/v2/GZQTAYTCMJRDGYZWMRQTMZBUGE.jpg?auth=f1ffa629a6bb014ea95c5882f02b555b15945286eb2ca9d08536ed3f593992f0&smart=true&width=650&height=464",
+      "img": "https://www.chosun.com/resizer/v2/I2O2C47LHZE6HE6GY4ANPEW454.jpg?auth=00279c4133bf43bf09a146701cf5371897b72a8b796ef409fc3a55658ca39d5b&smart=true&width=650&height=1435",
       "sample": false,
       "cat": "news",
       "hot": 58,
+      "rise": 90,
+      "comments": 0,
+      "views": 0,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "n_19084050f5",
+      "section": "사회·생활",
+      "feed_section": "부동산·정책",
+      "title": "대학가 '曺탄핵 규탄' 확산…학생총회·공동집회 후 국회행진(종합2보)",
+      "source": "연합뉴스 정치",
+      "url": "https://www.yna.co.kr/view/AKR20261220017952004",
+      "published": "2026-12-20T23:39:32+09:00",
+      "time": "1시간 전",
+      "fresh": 0.974,
+      "keywords": [],
+      "noise": false,
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220017952004_02_i_P2.jpg",
+      "sample": false,
+      "cat": "news",
+      "hot": 57,
       "rise": 90,
       "comments": 0,
       "views": 0,
@@ -1120,9 +1170,9 @@
       "kind": "long",
       "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
       "channel": "AnythingBecomeMoe",
-      "views": 2434645,
+      "views": 3166227,
       "published": "2026-12-18T09:00:08Z",
-      "time": "1일 전",
+      "time": "2일 전",
       "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E",
       "img": "https://i.ytimg.com/vi/cCpBqHKPh-E/hqdefault.jpg",
       "sample": false,
@@ -1144,9 +1194,9 @@
       "kind": "long",
       "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
       "channel": "무비띵크_Movie Think",
-      "views": 1990429,
+      "views": 2114529,
       "published": "2026-12-16T12:23:12Z",
-      "time": "3일 전",
+      "time": "4일 전",
       "url": "https://www.youtube.com/watch?v=4dSnwp8xnGs",
       "img": "https://i.ytimg.com/vi/4dSnwp8xnGs/hqdefault.jpg",
       "sample": false,
@@ -1168,9 +1218,9 @@
       "kind": "long",
       "title": "증스데이",
       "channel": "랄로",
-      "views": 647755,
+      "views": 1009832,
       "published": "2026-12-19T11:07:49Z",
-      "time": "13시간 전",
+      "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=9NdvK3yKKL0",
       "img": "https://i.ytimg.com/vi/9NdvK3yKKL0/hqdefault.jpg",
       "sample": false,
@@ -1192,9 +1242,9 @@
       "kind": "long",
       "title": "영원을 너와 함께",
       "channel": "정 점 - Topic",
-      "views": 89119,
+      "views": 129176,
       "published": "2026-12-15T03:05:12Z",
-      "time": "4일 전",
+      "time": "5일 전",
       "url": "https://www.youtube.com/watch?v=M3ubvEQqq-o",
       "img": "https://i.ytimg.com/vi/M3ubvEQqq-o/hqdefault.jpg",
       "sample": false,
@@ -1211,19 +1261,19 @@
       "topics": []
     },
     {
-      "id": "y_59b005b0d7",
+      "id": "y_d82e80b5cb",
       "rank": 5,
       "kind": "long",
-      "title": "《OUT OF LINE》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama",
-      "channel": "CLIFF STUDIO",
-      "views": 115412,
-      "published": "2026-12-19T09:00:05Z",
-      "time": "15시간 전",
-      "url": "https://www.youtube.com/watch?v=zJy5nkxC-nM",
-      "img": "https://i.ytimg.com/vi/zJy5nkxC-nM/hqdefault.jpg",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man – Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "views": 3557453,
+      "published": "2026-12-20T03:29:35Z",
+      "time": "12시간 전",
+      "url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
+      "img": "https://i.ytimg.com/vi/FN42T38Ok4k/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "CLIFF STUDIO",
+      "source": "MAPPA CHANNEL",
       "hot": 73,
       "rise": 225,
       "comments": 0,
@@ -1231,12 +1281,8 @@
         "유튜브",
         "long"
       ],
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
+      "topics_kw": [],
+      "topics": []
     },
     {
       "id": "y_f2a9c485d9",
@@ -1244,9 +1290,9 @@
       "kind": "long",
       "title": "승자전에서 보여준 쇼메이커의 자연재해 경기력 ｜SLL EP.15",
       "channel": "튜브김민교",
-      "views": 527996,
+      "views": 618866,
       "published": "2026-12-19T01:57:13Z",
-      "time": "23시간 전",
+      "time": "1일 전",
       "url": "https://www.youtube.com/watch?v=gwysFDIasdQ",
       "img": "https://i.ytimg.com/vi/gwysFDIasdQ/hqdefault.jpg",
       "sample": false,
@@ -1267,19 +1313,19 @@
       ]
     },
     {
-      "id": "y_64586dff5d",
+      "id": "y_2ccbefae82",
       "rank": 7,
       "kind": "long",
-      "title": "Baby, can’t you see?",
-      "channel": "Chan - Topic",
-      "views": 72358,
-      "published": "2026-12-18T03:01:36Z",
+      "title": "White Wishes",
+      "channel": "MY:RAKL - Topic",
+      "views": 49176,
+      "published": "2026-12-19T09:03:27Z",
       "time": "1일 전",
-      "url": "https://www.youtube.com/watch?v=vzs2oZKzUAQ",
-      "img": "https://i.ytimg.com/vi/vzs2oZKzUAQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wL5UXryWg4Q",
+      "img": "https://i.ytimg.com/vi/wL5UXryWg4Q/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "Chan - Topic",
+      "source": "MY:RAKL - Topic",
       "hot": 71,
       "rise": 215,
       "comments": 0,
@@ -1291,19 +1337,19 @@
       "topics": []
     },
     {
-      "id": "y_369bfdc7ba",
+      "id": "y_531ed2f87f",
       "rank": 8,
       "kind": "long",
-      "title": "✔️ 진짜 끝났다. 어벤져스 : 둠스데이 리뷰 | 메피셜 트레일러",
-      "channel": "메탈킴",
-      "views": 227814,
-      "published": "2026-12-18T09:00:10Z",
-      "time": "1일 전",
-      "url": "https://www.youtube.com/watch?v=6V2t69fq_Uk",
-      "img": "https://i.ytimg.com/vi/6V2t69fq_Uk/hqdefault.jpg",
+      "title": "『명조:워더링 웨이브』「안나」 캐릭터 트레일러 | 판돈",
+      "channel": "명조:워더링 웨이브",
+      "views": 57226,
+      "published": "2026-12-20T03:00:34Z",
+      "time": "12시간 전",
+      "url": "https://www.youtube.com/watch?v=GRsT64gha6s",
+      "img": "https://i.ytimg.com/vi/GRsT64gha6s/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "메탈킴",
+      "source": "명조:워더링 웨이브",
       "hot": 70,
       "rise": 210,
       "comments": 0,
@@ -1315,19 +1361,19 @@
       "topics": []
     },
     {
-      "id": "y_44d8314ee5",
+      "id": "y_a34fe465d1",
       "rank": 9,
       "kind": "long",
-      "title": "[공식Live] 2026 로스트아크 윈터 쇼케이스 / LOST ARK WINTER SHOWCASE",
-      "channel": "로스트아크 LOST ARK",
-      "views": 1420054,
-      "published": "2026-12-19T11:41:30Z",
-      "time": "13시간 전",
-      "url": "https://www.youtube.com/watch?v=Ym1tt0X5fyI",
-      "img": "https://i.ytimg.com/vi/Ym1tt0X5fyI/hqdefault.jpg",
+      "title": "괴물컵 개최합니다",
+      "channel": "괴물쥐 유튜브",
+      "views": 682649,
+      "published": "2026-12-19T13:00:12Z",
+      "time": "1일 전",
+      "url": "https://www.youtube.com/watch?v=ivGaPemJeYw",
+      "img": "https://i.ytimg.com/vi/ivGaPemJeYw/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "로스트아크 LOST ARK",
+      "source": "괴물쥐 유튜브",
       "hot": 69,
       "rise": 205,
       "comments": 0,
@@ -1339,19 +1385,19 @@
       "topics": []
     },
     {
-      "id": "y_7d73aaedc0",
+      "id": "y_64586dff5d",
       "rank": 10,
       "kind": "long",
-      "title": "A Beautiful Farewell",
-      "channel": "slowly - Topic",
-      "views": 457707,
-      "published": "2026-12-15T09:03:04Z",
-      "time": "4일 전",
-      "url": "https://www.youtube.com/watch?v=GloRdus61bw",
-      "img": "https://i.ytimg.com/vi/GloRdus61bw/hqdefault.jpg",
+      "title": "Baby, can’t you see?",
+      "channel": "Chan - Topic",
+      "views": 101752,
+      "published": "2026-12-18T03:01:36Z",
+      "time": "2일 전",
+      "url": "https://www.youtube.com/watch?v=vzs2oZKzUAQ",
+      "img": "https://i.ytimg.com/vi/vzs2oZKzUAQ/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "slowly - Topic",
+      "source": "Chan - Topic",
       "hot": 68,
       "rise": 200,
       "comments": 0,
@@ -1363,19 +1409,19 @@
       "topics": []
     },
     {
-      "id": "y_a34fe465d1",
+      "id": "y_59b005b0d7",
       "rank": 11,
       "kind": "long",
-      "title": "괴물컵 개최합니다",
-      "channel": "괴물쥐 유튜브",
-      "views": 401950,
-      "published": "2026-12-19T13:00:12Z",
-      "time": "11시간 전",
-      "url": "https://www.youtube.com/watch?v=ivGaPemJeYw",
-      "img": "https://i.ytimg.com/vi/ivGaPemJeYw/hqdefault.jpg",
+      "title": "《OUT OF LINE》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama",
+      "channel": "CLIFF STUDIO",
+      "views": 147456,
+      "published": "2026-12-19T09:00:05Z",
+      "time": "1일 전",
+      "url": "https://www.youtube.com/watch?v=zJy5nkxC-nM",
+      "img": "https://i.ytimg.com/vi/zJy5nkxC-nM/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "괴물쥐 유튜브",
+      "source": "CLIFF STUDIO",
       "hot": 67,
       "rise": 195,
       "comments": 0,
@@ -1383,23 +1429,27 @@
         "유튜브",
         "long"
       ],
-      "topics_kw": [],
-      "topics": []
+      "topics_kw": [
+        "ai"
+      ],
+      "topics": [
+        "ai"
+      ]
     },
     {
-      "id": "y_e5ed385f48",
+      "id": "y_78205000d6",
       "rank": 12,
       "kind": "long",
-      "title": "Good night (Feat. ASH ISLAND)",
-      "channel": "BE'O - Topic",
-      "views": 392053,
-      "published": "2026-12-16T09:04:16Z",
-      "time": "3일 전",
-      "url": "https://www.youtube.com/watch?v=R7cHKQ2rw7w",
-      "img": "https://i.ytimg.com/vi/R7cHKQ2rw7w/hqdefault.jpg",
+      "title": "이 병원에서 우리가 살아남을 수 있을까? (나빠 종합병원 마지막화 + 통합본)",
+      "channel": "멜로우TV",
+      "views": 204563,
+      "published": "2026-12-20T02:30:10Z",
+      "time": "13시간 전",
+      "url": "https://www.youtube.com/watch?v=zpncs4G5y-M",
+      "img": "https://i.ytimg.com/vi/zpncs4G5y-M/hqdefault.jpg",
       "sample": false,
       "cat": "youtube",
-      "source": "BE'O - Topic",
+      "source": "멜로우TV",
       "hot": 66,
       "rise": 190,
       "comments": 0,
@@ -1413,73 +1463,14 @@
   ],
   "blogs": [
     {
-      "id": "b_613431bad7",
-      "title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
+      "id": "b_009a0c7efe",
+      "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39329&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "time": "1시간 전",
-      "desc": "뉴포트비치 경찰관 Erik Geoffroy가 경찰서의 Flock 자동 차량번호판 인식 시스템 으로 이혼 절차 중인 아내와 10대 딸을 추적한 혐의로 기소됨 검찰에 따르면 2024년 6월부터 2026년 6월까지 두 사람이 운전한 차량의 번호판 4개를 1,000회 이상 조회 함 Flock에서는 조회할 때마다 수사와 관련된 사",
+      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "time": "21분 전",
+      "desc": "요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다. Claude Code, Cursor, Copilot, Codex, Gemini CLI 등 8개 에이전트를 Git 트레일러로 자동 감지 AI 코드와 사람 코드의",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39329/p7f8f89cf6fb996fd2e4f67a6e880af4",
-      "sample": false,
-      "cat": "web",
-      "hot": 62,
-      "rise": 140,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "b_e1f8a939cc",
-      "title": "탕감이 아니라 투자다: 숫자로 본 ‘다시 일어서기 3법’.",
-      "source": "슬로우뉴스",
-      "url": "https://slownews.kr/171429",
-      "time": "1일 전",
-      "desc": "아홉 살 아이의 마지막 결석계. 지난 12월 7일, 제주의 한 아파트에서 부부와 아홉 살 아들이 숨진 채 발견되었다. 사흘 전 아이 엄마는 학교에 “아이가 감기에 걸려 당분간 등교하지 못한다”라고 알렸다. 그것이 이 가족이 세상에 남긴 마지막 인사였다. 경찰이 파악한 원인은 빚이었다. 채무 때문에 괴로워했다고 한다. 국무",
-      "keywords": [
-        "경제",
-        "해법."
-      ],
-      "img": "https://slownews.kr/wp-content/uploads/2026/12/01_개인회생_증가_light.png",
-      "sample": false,
-      "cat": "web",
-      "hot": 62,
-      "rise": 140,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "b_66633f4738",
-      "title": "[인터뷰] 시즌 바뀌어도 장비 가치 지킨다…21년 차 던파의 약속",
-      "source": "바이라인네트워크",
-      "url": "https://byline.network/2026/12/19-697/",
-      "time": "11시간 전",
-      "desc": "서비스 21주년을 맞은 넥슨 장수 게임 ‘던전앤파이터’가 본연의 재미를 되살리기 위해 대대적인 변화에 나선다. 파밍·경제 시스템을 개편해 아이템 획득 재미를 높이고 이용자가 게임에 투자한 시간과 노력의 가치를 지킨다는 구상이다. 콘텐츠 공급 주기를 재정비하고 개발진과 이용자 간 소통도 강화한다.",
-      "keywords": [
-        "기사",
-        "콘텐츠·게임",
-        "게임"
-      ],
-      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/DJI_20261219154208_0018_D.jpg",
-      "sample": false,
-      "cat": "web",
-      "hot": 62,
-      "rise": 140,
-      "topics_kw": [],
-      "topics": []
-    },
-    {
-      "id": "b_fd75d9cc1a",
-      "title": "[리포트+] AI를 배우는 시대에서 AI로 일하는 시대로…2027년 기업교육은 무엇을 가르쳐야 할까",
-      "source": "벤처스퀘어",
-      "url": "https://www.venturesquare.net/1138650/",
-      "time": "2시간 전",
-      "desc": "휴넷이 2024~2026년 연간 1000만건 규모의 학습 데이터와 기업교육 담당자 633명의 설문을 분석한 '2027 L&D 트렌드' 리포트를 발간했다. AI 관련 과정 수강 건수가 약 6배, 직무 적용 과정은 26.4배 증가했으며 기업의 교육예산도 AI 직무교육에 집... The post [리포트+] AI를 배우는 시대",
-      "keywords": [
-        "Special Post",
-        "스타트업 가이드",
-        "2027트렌드"
-      ],
-      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-20-074251-789x509.png",
+      "img": "https://social.news.hada.io/topic/39359/pf50aa64e7e52512e200f4d6f9f0a2de",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1490,6 +1481,66 @@
       "topics": [
         "ai"
       ]
+    },
+    {
+      "id": "b_002676cb2d",
+      "title": "“서울로 뻗은 철도, 나무가 아니라 그물로, 풍차 환승으로 전국을 연결해 보자.”",
+      "source": "슬로우뉴스",
+      "url": "https://slownews.kr/171421",
+      "time": "1시간 전",
+      "desc": "앞으로 10년, 한국 철도 지도의 밑그림이 나왔다. 국토교통부는 4일 ‘제5차 국가철도망 구축계획(2026~2035)’을 발표했다. 지난 2년간 국정 과제를 포함한 정부 기획 사업과 지방 정부 건의 사업 등 300여개 사업 가운데 경제성과 정책 효과를 반영해 추진 대상 사업을 골랐다. 75개 신규 사업비만 103조 6,0",
+      "keywords": [
+        "경제",
+        "김도연 인터뷰.",
+        "해법."
+      ],
+      "img": "https://slownews.kr/wp-content/uploads/2026/12/DSC09122.jpg",
+      "sample": false,
+      "cat": "web",
+      "hot": 62,
+      "rise": 140,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "b_4140804ce1",
+      "title": "[커머스BN] 네이버 물류는 왜 ‘배민1’의 길을 가나",
+      "source": "바이라인네트워크",
+      "url": "https://byline.network/2026/12/20_naver/",
+      "time": "9시간 전",
+      "desc": "2021년 쿠팡이츠의 공세에 배달의민족은 자체 배달 서비스를 강화하는 선택을 했습니다. 최근 네이버의 행보에서도 그 시절 배민의 모습이 겹쳐 보입니다. 쿠팡에 맞서 거래 중개를 넘어 상품이 소비자에게 전달되는 과정에 대한 통제력을 높이고 있기 때문입니다. 공교롭게도 당시 배민을 이끌었던 김범준 대표가 이제 네이버의 물류 ",
+      "keywords": [
+        "기사",
+        "플랫폼·커머스",
+        "네이버"
+      ],
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/20261220_29182.jpg",
+      "sample": false,
+      "cat": "web",
+      "hot": 62,
+      "rise": 140,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "b_e57b8564cb",
+      "title": "제주오름젓갈, 전통 젓갈을 발효 조미료로 재해석…국무총리상 이어 중기부 장관상 수상",
+      "source": "벤처스퀘어",
+      "url": "https://www.venturesquare.net/1138666/",
+      "time": "3시간 전",
+      "desc": "제주창조경제혁신센터 보육기업 제주오름젓갈이 ‘2026 대한민국 소상공인대상’에서 중소벤처기업부 장관상을 수상했다. 수상 제품인 ‘제주다시 꽃멜젓 분말’은 비양도 꽃멸치를 1년 이상 숙성한 뒤 동결건조해 만든 발효 조미료로, 지난 11월 대한민국 관광공모전에서도 국무총리... The post 제주오름젓갈, 전통 젓갈을 발효",
+      "keywords": [
+        "뉴스 모음",
+        "뉴스&트렌드",
+        "뉴스콘텐츠"
+      ],
+      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/jeju-12-418x522.jpg",
+      "sample": false,
+      "cat": "web",
+      "hot": 62,
+      "rise": 140,
+      "topics_kw": [],
+      "topics": []
     },
     {
       "id": "b_3d99b07bae",
@@ -1510,14 +1561,14 @@
       "topics": []
     },
     {
-      "id": "b_9a2af2fdea",
-      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+      "id": "b_bcfe0c8dc1",
+      "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "time": "1시간 전",
-      "desc": "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임 캠페인에 따르면 차기 Opus 는 대규모 언어 모델(LLM) 사전 학습 작업을 차단할 예정이지만, Anthropic의 내부 연구용 모델 에는 이 제한이 적용되지 않음 Ant",
+      "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "time": "43분 전",
+      "desc": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개인 프로젝트에서 코딩 에이전트와 함께 제품을 만들고 운영한 경험이 바탕 모델과 도구가 바뀌면 해당 내용을 고쳐 계속 개정함. 모델명이나 가격처럼 빨리 낡는 정보는 \"기준 시점\" ",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39328/p3c6696f7c5a5e5804a82090e00eb77f",
+      "img": "https://social.news.hada.io/topic/39358/pb877e28eb99616039b7c9115ad15f76",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1530,16 +1581,17 @@
       ]
     },
     {
-      "id": "b_8ef571e9a9",
-      "title": "쇼츠 국감: ‘엑셀방’ 닮아가는 국회",
+      "id": "b_e1f8a939cc",
+      "title": "탕감이 아니라 투자다: 숫자로 본 ‘다시 일어서기 3법’.",
       "source": "슬로우뉴스",
-      "url": "https://slownews.kr/171424",
-      "time": "1일 전",
-      "desc": "22대 국회가 개원했습니다. 유권자에게 소중한 한 표를 호소해 당선된 국회의원 300명이 과연 유권자를 위해 제대로 일하는지 지켜보고 감시해야 할 때입니다. 이들이 어떤 일을 하고, 마땅히 해야 할 일 가운데 무엇을 하지 않는지에 따라 우리의 삶이 달라지니까요. 참여연대 의정감시센터는 칼럼을 통해 유권자의 시각에서 22대",
+      "url": "https://slownews.kr/171429",
+      "time": "2일 전",
+      "desc": "아홉 살 아이의 마지막 결석계. 지난 12월 7일, 제주의 한 아파트에서 부부와 아홉 살 아들이 숨진 채 발견되었다. 사흘 전 아이 엄마는 학교에 “아이가 감기에 걸려 당분간 등교하지 못한다”라고 알렸다. 그것이 이 가족이 세상에 남긴 마지막 인사였다. 경찰이 파악한 원인은 빚이었다. 채무 때문에 괴로워했다고 한다. 국무",
       "keywords": [
-        "정치"
+        "경제",
+        "해법."
       ],
-      "img": "https://slownews.kr/wp-content/uploads/2026/12/GettyImages-a13225191-1.jpg",
+      "img": "https://slownews.kr/wp-content/uploads/2026/12/01_개인회생_증가_light.png",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1548,62 +1600,54 @@
       "topics": []
     },
     {
-      "id": "b_742c1e9b66",
-      "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
+      "id": "b_66633f4738",
+      "title": "[인터뷰] 시즌 바뀌어도 장비 가치 지킨다…21년 차 던파의 약속",
       "source": "바이라인네트워크",
-      "url": "https://byline.network/2026/12/19_kakao-2/",
-      "time": "14시간 전",
-      "desc": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다. AI가 이용자를 대신해 할 수 있는 일을 늘리려면 다양한 서비스를 연결해야 하기 때문이다. 거꾸로 특정 업무에 특화된 에이전트나 AI 도구를 만들어 놓고도 이를 어디에 공급해야 할지 고민하는 개발",
-      "keywords": [
-        "AI",
-        "기사",
-        "에이전트"
-      ],
-      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/kakao-platform.jpg",
-      "sample": false,
-      "cat": "web",
-      "hot": 62,
-      "rise": 140,
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "b_31fe547ef9",
-      "title": "스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축",
-      "source": "벤처스퀘어",
-      "url": "https://www.venturesquare.net/1138641/",
-      "time": "15시간 전",
-      "desc": "스페이스뱅크가 한국장애인고용공단 대전직업능력개발원에 AI 휴먼케어 안전관제 솔루션을 구축했다. 카메라 영상에 의존하지 않는 레이더 센싱 기술을 활용해 호흡과 심박, 움직임, 자세 변화 등을 비접촉 방식으로 감지한다. 낙상이나 장시간 움직임이 없는 상황을 모니터링하고 시... The post 스페이스뱅크, 카메라 없이 생체",
-      "keywords": [
-        "뉴스 모음",
-        "뉴스&트렌드",
-        "뉴스콘텐츠"
-      ],
-      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/sb-2-789x445.png",
-      "sample": false,
-      "cat": "web",
-      "hot": 62,
-      "rise": 140,
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "b_d9699b0057",
-      "title": "다이소 또 일냈네요! 살림 이 편해지는 아이디어 주방용품 2가지 그....",
-      "source": "네이버 블로그",
-      "url": "https://blog.naver.com/c_light_/224522181538",
+      "url": "https://byline.network/2026/12/19-697/",
       "time": "1일 전",
-      "desc": "매일 사용하는 주방용품도 작은 아이디어 하나만 더해지면 살림 이 훨씬 편해지는데요. 가격 부담은 적으면서 실용성까지 챙길 수 있는 다이소 주방 꿀템 2가지를 소개할게요. 1. 고기 손질할 때 이거...",
+      "desc": "서비스 21주년을 맞은 넥슨 장수 게임 ‘던전앤파이터’가 본연의 재미를 되살리기 위해 대대적인 변화에 나선다. 파밍·경제 시스템을 개편해 아이템 획득 재미를 높이고 이용자가 게임에 투자한 시간과 노력의 가치를 지킨다는 구상이다. 콘텐츠 공급 주기를 재정비하고 개발진과 이용자 간 소통도 강화한다.",
       "keywords": [
-        "잘먹고잘삼"
+        "기사",
+        "콘텐츠·게임",
+        "게임"
+      ],
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/DJI_20261219154208_0018_D.jpg",
+      "sample": false,
+      "cat": "web",
+      "hot": 62,
+      "rise": 140,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "b_a255141841",
+      "title": "[VS 기획] 현미경에서 슈퍼컴퓨터로…생명과학은 어떻게 컴퓨팅 산업이 되어가는가",
+      "source": "벤처스퀘어",
+      "url": "https://www.venturesquare.net/1138679/",
+      "time": "6시간 전",
+      "desc": "포트래이가 발간한 『2027 테크바이오가 온다』는 데이터·메모리·AI를 중심으로 재편되는 바이오산업의 경쟁 구조를 분석했다. 공간생물학의 발전으로 바이오 데이터가 폭발적으로 증가하면서 메모리 반도체와 컴퓨팅 인프라, 소프트웨어 최적화 기술이 신약 개발의 주요 경쟁 요소... The post [VS 기획] 현미경에서 슈퍼컴",
+      "keywords": [
+        "Special Post",
+        "VS 스타일",
+        "스타트업 가이드"
+      ],
+      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/KakaoTalk_20261215_110105258-1-369x522.jpg",
+      "sample": false,
+      "cat": "web",
+      "hot": 62,
+      "rise": 140,
+      "topics_kw": [],
+      "topics": []
+    },
+    {
+      "id": "b_4b42c084b9",
+      "title": "다이소 진짜 이런 것까지 따로 만들어놨다고요..? 1,500원짜리 아이디....",
+      "source": "네이버 블로그",
+      "url": "https://blog.naver.com/kongal1122/224523399042",
+      "time": "15시간 전",
+      "desc": "하나씩 해결해 주는 아이디어 가 참 재미있더라고요. 다이소에 방문한다면 일본제 생활용품 코너도 한번 둘러보세요~ #다이소 #다이소추천템 #다이소 살림 템 #다이소주방용품 #다이소일본제품 함께 보면 좋은 글",
+      "keywords": [
+        "게으른 콩알맘의 현실리빙"
       ],
       "img": "",
       "sample": false,
@@ -1614,37 +1658,32 @@
       "topics": []
     },
     {
-      "id": "b_61cb2fa0fb",
-      "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+      "id": "b_edb4bce862",
+      "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
       "source": "GeekNews",
-      "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "url": "https://news.hada.io/topic?id=39357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "time": "1시간 전",
-      "desc": "알리바바가 기존 Wan과 HappyHorse를 기반으로 개발한 차세대 AI 영상 생성 모델 HappyWan 을 공개 한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음 을 함께 생성하며, 여러 장면에 걸쳐 등장인물과 소품의 일관성을 유지 이미지 50장, 동영상 10개, 오디오 10개 등 최대 70개의 참",
+      "desc": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
       "keywords": [],
-      "img": "https://social.news.hada.io/topic/39327/pa4d2434c9b6b3eede60207790620626",
+      "img": "https://social.news.hada.io/topic/39357/pe21e418f001b20f6010c69e33e19814",
       "sample": false,
       "cat": "web",
       "hot": 62,
       "rise": 140,
-      "topics_kw": [
-        "ai"
-      ],
-      "topics": [
-        "ai"
-      ]
+      "topics_kw": [],
+      "topics": []
     },
     {
-      "id": "b_016d73e0c0",
-      "title": "보도국장이 모두 남성이었을 때는 왜 뉴스가 되지 않았을까",
+      "id": "b_8ef571e9a9",
+      "title": "쇼츠 국감: ‘엑셀방’ 닮아가는 국회",
       "source": "슬로우뉴스",
-      "url": "https://slownews.kr/171410",
-      "time": "1일 전",
-      "desc": "송현정 KBS 보도국장, 이언주 MBC 보도국장, 정호선 SBS 보도국장. 세 사람 모두 각 방송사 최초의 여성 보도국장이다. 1927년 경성방송국이 첫 전파를 내보낸 이래 한국 방송 100주년을 한 해 앞두고 벌어진 일이다. KBS는 공사 창립 53년, MBC는 창사 65년, SBS는 창사 36년 만이다. 축하할 일이다",
+      "url": "https://slownews.kr/171424",
+      "time": "2일 전",
+      "desc": "22대 국회가 개원했습니다. 유권자에게 소중한 한 표를 호소해 당선된 국회의원 300명이 과연 유권자를 위해 제대로 일하는지 지켜보고 감시해야 할 때입니다. 이들이 어떤 일을 하고, 마땅히 해야 할 일 가운데 무엇을 하지 않는지에 따라 우리의 삶이 달라지니까요. 참여연대 의정감시센터는 칼럼을 통해 유권자의 시각에서 22대",
       "keywords": [
-        "미디어",
-        "사회"
+        "정치"
       ],
-      "img": "https://slownews.kr/wp-content/uploads/2026/12/GettyImages-2300885130.jpg",
+      "img": "https://slownews.kr/wp-content/uploads/2026/12/GettyImages-a13225191-1.jpg",
       "sample": false,
       "cat": "web",
       "hot": 62,
@@ -1658,8 +1697,8 @@
     {
       "id": "o_e004fcd40b",
       "repo": "google/GNM",
-      "stars": 2956,
-      "today": 351,
+      "stars": 3733,
+      "today": 1241,
       "lang": "Python",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "url": "https://github.com/google/GNM",
@@ -1667,32 +1706,10 @@
       "sample": false
     },
     {
-      "id": "o_9e63294192",
-      "repo": "Leonxlnx/cinetic",
-      "stars": 5326,
-      "today": 1319,
-      "lang": "TypeScript",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "img": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
-      "sample": false
-    },
-    {
-      "id": "o_4393492ece",
-      "repo": "sickn33/agentic-awesome-skills",
-      "stars": 52161,
-      "today": 91,
-      "lang": "Python",
-      "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "img": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
-      "sample": false
-    },
-    {
       "id": "o_c36ba7790c",
       "repo": "HiveForensics-AI/knolo-core",
-      "stars": 462,
-      "today": 21,
+      "stars": 652,
+      "today": 326,
       "lang": "JavaScript",
       "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. ",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
@@ -1700,25 +1717,47 @@
       "sample": false
     },
     {
-      "id": "o_6ef6a81d18",
-      "repo": "mattpocock/skills",
-      "stars": 353069,
-      "today": 1170,
-      "lang": "Shell",
-      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "img": "https://opengraph.githubassets.com/1/mattpocock/skills",
+      "id": "o_9e63294192",
+      "repo": "Leonxlnx/cinetic",
+      "stars": 6301,
+      "today": 1368,
+      "lang": "TypeScript",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "img": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
       "sample": false
     },
     {
-      "id": "o_75e4c49657",
-      "repo": "commaai/openpilot",
-      "stars": 66203,
-      "today": 382,
-      "lang": "Python",
-      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "url": "https://github.com/commaai/openpilot",
-      "img": "https://opengraph.githubassets.com/1/commaai/openpilot",
+      "id": "o_d403550117",
+      "repo": "ag-ui-protocol/ag-ui",
+      "stars": 23196,
+      "today": 94,
+      "lang": "TypeScript",
+      "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "img": "https://opengraph.githubassets.com/1/ag-ui-protocol/ag-ui",
+      "sample": false
+    },
+    {
+      "id": "o_43dde3e280",
+      "repo": "1jehuang/jcode",
+      "stars": 22906,
+      "today": 180,
+      "lang": "Rust",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "url": "https://github.com/1jehuang/jcode",
+      "img": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+      "sample": false
+    },
+    {
+      "id": "o_b1b453468c",
+      "repo": "antirez/ds4",
+      "stars": 24977,
+      "today": 202,
+      "lang": "C",
+      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "url": "https://github.com/antirez/ds4",
+      "img": "https://opengraph.githubassets.com/1/antirez/ds4",
       "sample": false
     }
   ],
@@ -1731,7 +1770,7 @@
       "category": "생산성",
       "publisher": "Meta Platforms, Inc.",
       "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
       "sample": false
     },
     {
@@ -1742,7 +1781,7 @@
       "category": "생산성",
       "publisher": "Pickle Company",
       "url": "https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/e0/f5/24e0f552-f763-742b-d840-9d37c1b77564/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/d1/58/09d1584d-c239-ac2c-3457-d1e129230a61/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/200x200bb.png",
       "sample": false
     },
     {
@@ -1757,20 +1796,9 @@
       "sample": false
     },
     {
-      "id": "a_60b69e5d74",
-      "platform": "앱스토어",
-      "rank": 4,
-      "name": "Claude by Anthropic",
-      "category": "생산성",
-      "publisher": "Anthropic PBC",
-      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
-      "sample": false
-    },
-    {
       "id": "a_edd1a9b414",
       "platform": "앱스토어",
-      "rank": 5,
+      "rank": 4,
       "name": "NetShort - 인기 드라마 및 TV 프로그램",
       "category": "엔터테인먼트",
       "publisher": "NETSTORY PTE. LTD.",
@@ -1779,31 +1807,20 @@
       "sample": false
     },
     {
-      "id": "a_c32c924227",
+      "id": "a_60b69e5d74",
       "platform": "앱스토어",
-      "rank": 6,
-      "name": "버드 - AI 얼리버드",
+      "rank": 5,
+      "name": "Claude by Anthropic",
       "category": "생산성",
-      "publisher": "NAVER Corp.",
-      "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/a6/ef/d7a6ef5b-f8d3-de31-8e91-a62480430071/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-      "sample": false
-    },
-    {
-      "id": "a_820fd32b92",
-      "platform": "앱스토어",
-      "rank": 7,
-      "name": "대한항공 My",
-      "category": "여행",
-      "publisher": "Korean Air Lines Co., Ltd",
-      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/53/6b/ee536b78-95bc-6055-1073-ff987f07ebd9/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+      "publisher": "Anthropic PBC",
+      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
       "sample": false
     },
     {
       "id": "a_f6461b28f4",
       "platform": "앱스토어",
-      "rank": 8,
+      "rank": 6,
       "name": "캐치테이블",
       "category": "음식 및 음료",
       "publisher": "WADcorp",
@@ -1812,9 +1829,42 @@
       "sample": false
     },
     {
-      "id": "a_e8f8cdfe57",
+      "id": "a_28bbd28ff9",
+      "platform": "앱스토어",
+      "rank": 7,
+      "name": "머니차곡 - 똑똑한 공유 가계부",
+      "category": "금융",
+      "publisher": "Egg Toast Lab",
+      "url": "https://apps.apple.com/kr/app/%EB%A8%B8%EB%8B%88%EC%B0%A8%EA%B3%A1-%EB%98%91%EB%98%91%ED%95%9C-%EA%B3%B5%EC%9C%A0-%EA%B0%80%EA%B3%84%EB%B6%80/id6787290101?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/40/60/5d4060fc-181d-b973-71cc-d48832adfaaa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+      "sample": false
+    },
+    {
+      "id": "a_820fd32b92",
+      "platform": "앱스토어",
+      "rank": 8,
+      "name": "대한항공 My",
+      "category": "여행",
+      "publisher": "Korean Air Lines Co., Ltd",
+      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/53/6b/ee536b78-95bc-6055-1073-ff987f07ebd9/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+      "sample": false
+    },
+    {
+      "id": "a_4ee528277e",
       "platform": "앱스토어",
       "rank": 9,
+      "name": "ICN SMARTPASS (인천공항 스마트패스)",
+      "category": "유틸리티",
+      "publisher": "인천국제공항공사",
+      "url": "https://apps.apple.com/kr/app/icn-smartpass-%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A8%EC%8A%A4/id6443837919?uo=2",
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/0e/bd/a30ebd1a-0661-99fc-7edc-bfc609a66c47/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/200x200bb.png",
+      "sample": false
+    },
+    {
+      "id": "a_e8f8cdfe57",
+      "platform": "앱스토어",
+      "rank": 10,
       "name": "Google Gemini",
       "category": "생산성",
       "publisher": "Google",
@@ -1823,47 +1873,36 @@
       "sample": false
     },
     {
-      "id": "a_dc13331640",
-      "platform": "앱스토어",
-      "rank": 10,
-      "name": "Claude Duet by Anthropic",
-      "category": "생산성",
-      "publisher": "Anthropic PBC",
-      "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000?uo=2",
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/00/e2/1b00e236-b7b9-b51c-86a8-b19ebd5bcb81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-      "sample": false
-    },
-    {
       "id": "g_16a9efea48",
       "platform": "스팀 게임",
       "rank": 1,
       "name": "Counter-Strike 2",
       "category": "게임",
-      "publisher": "동시접속 1,263,672",
+      "publisher": "동시접속 1,320,202",
       "url": "https://store.steampowered.com/app/730",
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
       "sample": false
     },
     {
-      "id": "g_4260e7eabc",
+      "id": "g_fcfc8b7784",
       "platform": "스팀 게임",
       "rank": 2,
-      "name": "Dota 2",
+      "name": "PUBG: BATTLEGROUNDS",
       "category": "게임",
-      "publisher": "동시접속 808,060",
-      "url": "https://store.steampowered.com/app/570",
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
+      "publisher": "동시접속 842,443",
+      "url": "https://store.steampowered.com/app/578080",
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
       "sample": false
     },
     {
-      "id": "g_fcfc8b7784",
+      "id": "g_4260e7eabc",
       "platform": "스팀 게임",
       "rank": 3,
-      "name": "PUBG: BATTLEGROUNDS",
+      "name": "Dota 2",
       "category": "게임",
-      "publisher": "동시접속 831,914",
-      "url": "https://store.steampowered.com/app/578080",
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
+      "publisher": "동시접속 867,155",
+      "url": "https://store.steampowered.com/app/570",
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
       "sample": false
     },
     {
@@ -1872,7 +1911,7 @@
       "rank": 4,
       "name": "Wallpaper Engine",
       "category": "게임",
-      "publisher": "동시접속 116,168",
+      "publisher": "동시접속 123,917",
       "url": "https://store.steampowered.com/app/431960",
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg",
       "sample": false
@@ -1883,7 +1922,7 @@
       "rank": 5,
       "name": "Steam App 2694490",
       "category": "게임",
-      "publisher": "동시접속 529,770",
+      "publisher": "동시접속 571,484",
       "url": "https://store.steampowered.com/app/2694490",
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2694490/header.jpg",
       "sample": false
@@ -1894,57 +1933,13 @@
       "rank": 6,
       "name": "Steam App 4262460",
       "category": "게임",
-      "publisher": "동시접속 391,228",
+      "publisher": "동시접속 410,341",
       "url": "https://store.steampowered.com/app/4262460",
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/4262460/header.jpg",
       "sample": false
     }
   ],
   "hackathons": [
-    {
-      "id": "h_0596b8b5dc",
-      "name": "Global Perceive Drawing Challenge",
-      "host": "Perceive",
-      "prize": "$ 50",
-      "deadline": "Nov 23 - Dec 20, 2026",
-      "dday": "D-0",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/987/844/datas/medium_square.jpeg",
-      "sample": false
-    },
-    {
-      "id": "h_234381d3c6",
-      "name": "STEM For Tomorrow",
-      "host": "GlobalInnovationLeague",
-      "prize": "$ 100",
-      "deadline": "Nov 30 - Dec 20, 2026",
-      "dday": "D-0",
-      "url": "https://stem-for-tomorrow.devpost.com/",
-      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/016/115/datas/medium_square.png",
-      "sample": false
-    },
-    {
-      "id": "h_e2b06fb850",
-      "name": "OVO Hack 48",
-      "host": "Ovo Talent",
-      "prize": "$ 0",
-      "deadline": "Dec 18 - 20, 2026",
-      "dday": "D-0",
-      "url": "https://ovo-hack-48.devpost.com/",
-      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/901/622/datas/medium_square.png",
-      "sample": false
-    },
-    {
-      "id": "h_841f0023e3",
-      "name": "STEM2Connect AI Hackathon",
-      "host": "STEM2Connect",
-      "prize": "$ 0",
-      "deadline": "Oct 17 - Dec 20, 2026",
-      "dday": "D-0",
-      "url": "https://stem2connect-online-hackathon.devpost.com/",
-      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
-      "sample": false
-    },
     {
       "id": "h_e86f8bd749",
       "name": "Christmas Build Cafe – Kiro Build Challenge",
@@ -1957,6 +1952,17 @@
       "sample": false
     },
     {
+      "id": "h_69d2f47956",
+      "name": "Creators AI Winter Challenge",
+      "host": "Creators AI",
+      "prize": "$ 0",
+      "deadline": "Nov 19 - Dec 20, 2026",
+      "dday": "D-0",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+      "sample": false
+    },
+    {
       "id": "h_a57283fab8",
       "name": "Dev Winter of Creativity",
       "host": "Hackspire AI",
@@ -1966,18 +1972,51 @@
       "url": "https://devwoc.devpost.com/",
       "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
       "sample": false
+    },
+    {
+      "id": "h_934cfcd2a5",
+      "name": "Hackstead: Winterfest",
+      "host": "Hackstead",
+      "prize": "$ 2,930",
+      "deadline": "Dec 06 - 20, 2026",
+      "dday": "D-0",
+      "url": "https://hackstead.devpost.com/",
+      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/970/903/datas/medium_square.png",
+      "sample": false
+    },
+    {
+      "id": "h_fe29d8d676",
+      "name": "AccessED Hacks",
+      "host": "AccessEDnpo",
+      "prize": "$ 225",
+      "deadline": "Oct 17 - Dec 20, 2026",
+      "dday": "D-0",
+      "url": "https://accessed-hacks.devpost.com/",
+      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/268/datas/medium_square.png",
+      "sample": false
+    },
+    {
+      "id": "h_c80b6e0aa1",
+      "name": "Arbiter Hacks V1",
+      "host": "Arbiter",
+      "prize": "$ 7,800",
+      "deadline": "Oct 20 - Dec 21, 2026",
+      "dday": "D-0",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
+      "sample": false
     }
   ],
   "webtoons": [
     {
-      "id": "w_353d110d07",
-      "title": "육아일기",
-      "author": "자까",
+      "id": "w_a1c4bf9b7d",
+      "title": "환생천마",
+      "author": "JP / 부겸 / 장영훈",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=812354",
-      "img": "https://image-comic.pstatic.net/webtoon/812354/thumbnail/thumbnail_IMAG21_2896806f-bd3e-48af-b7e2-8e380ff702a4.jpg",
-      "star": 9.96,
-      "day": "일요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=822657",
+      "img": "https://image-comic.pstatic.net/webtoon/822657/thumbnail/thumbnail_IMAG21_99e49512-e05d-48c3-846d-d898f78523df.jpg",
+      "star": 9.94,
+      "day": "월요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -1987,22 +2026,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "자까 · 일요일 연재 · 평점 9.96",
+      "desc": "JP / 부겸 / 장영훈 · 월요일 연재 · 평점 9.94",
       "sample": false,
       "cat": "webtoon",
       "hot": 86,
       "rise": 206,
-      "time": "일요일"
+      "time": "월요일"
     },
     {
-      "id": "w_8320a82894",
-      "title": "별이삼샵",
-      "author": "혀노",
+      "id": "w_5b111b7ec1",
+      "title": "시한부 천재가 살아남는 법",
+      "author": "JP / 윤승기 / 청시소",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=737628",
-      "img": "https://image-comic.pstatic.net/webtoon/737628/thumbnail/thumbnail_IMAG21_9e108875-36b5-4872-8ace-53a6e492376b.jpg",
-      "star": 9.95,
-      "day": "일요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=832703",
+      "img": "https://image-comic.pstatic.net/webtoon/832703/thumbnail/thumbnail_IMAG21_1dab240b-fafb-472a-8b42-966f40f8fdc0.jpg",
+      "star": 9.78,
+      "day": "월요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2012,197 +2051,22 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "혀노 · 일요일 연재 · 평점 9.95",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 206,
-      "time": "일요일"
-    },
-    {
-      "id": "w_0b9149bc57",
-      "title": "범죄도시0",
-      "author": "박태준 / 정종택",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=848000",
-      "img": "https://image-comic.pstatic.net/webtoon/848000/thumbnail/thumbnail_IMAG21_761c9bb6-b986-4d1d-987d-6f47604e8c71.jpg",
-      "star": 9.85,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "박태준 / 정종택 · 일요일 연재 · 평점 9.85",
+      "desc": "JP / 윤승기 / 청시소 · 월요일 연재 · 평점 9.78",
       "sample": false,
       "cat": "webtoon",
       "hot": 85,
-      "rise": 205,
-      "time": "일요일"
+      "rise": 196,
+      "time": "월요일"
     },
     {
-      "id": "w_835983e3b5",
-      "title": "태존비록",
-      "author": "김꿀빨 / 레드훅 / 비가",
+      "id": "w_127e3f6e9c",
+      "title": "참교육",
+      "author": "채용택 / 한가람",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=840687",
-      "img": "https://image-comic.pstatic.net/webtoon/840687/thumbnail/thumbnail_IMAG21_4c9b8466-ebd8-417b-89bd-3ea46c86ed00.jpg",
-      "star": 9.72,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "김꿀빨 / 레드훅 / 비가 · 일요일 연재 · 평점 9.72",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 84,
-      "rise": 206,
-      "time": "일요일"
-    },
-    {
-      "id": "w_499fdc71b0",
-      "title": "천화서고 대공자",
-      "author": "128 / MIDNIGHT STUDIO / 김현영",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=805193",
-      "img": "https://image-comic.pstatic.net/webtoon/805193/thumbnail/thumbnail_IMAG21_ee51cd1d-2283-4d64-a0b4-8e5221d83536.jpg",
-      "star": 9.94,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "128 / MIDNIGHT STUDIO / 김현영 · 일요일 연재 · 평점 9.94",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 202,
-      "time": "일요일"
-    },
-    {
-      "id": "w_3c78e0e1cb",
-      "title": "권왕환생",
-      "author": "최진형 / 도나스 / 유진성",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=839568",
-      "img": "https://image-comic.pstatic.net/webtoon/839568/thumbnail/thumbnail_IMAG21_ff56d3d1-6831-4376-90a4-1b8ec5d05006.jpg",
-      "star": 9.95,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "최진형 / 도나스 / 유진성 · 일요일 연재 · 평점 9.95",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 206,
-      "time": "일요일"
-    },
-    {
-      "id": "w_dd4b73cae2",
-      "title": "모든걸 기억하는 천재무사",
-      "author": "Omin / 모기향 / 적설목",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=849611",
-      "img": "https://image-comic.pstatic.net/webtoon/849611/thumbnail/thumbnail_IMAG21_46ca822d-c549-4b5f-8e67-0a2b3973b457.jpg",
-      "star": 9.73,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "Omin / 모기향 / 적설목 · 일요일 연재 · 평점 9.73",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 84,
-      "rise": 197,
-      "time": "일요일"
-    },
-    {
-      "id": "w_792705ae22",
-      "title": "하남자의 탑 공략법",
-      "author": "표표 / 플랜에이 / 꾸찌꾸찌",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=845508",
-      "img": "https://image-comic.pstatic.net/webtoon/845508/thumbnail/thumbnail_IMAG21_b61c003c-5a22-43ef-a4a2-5e2e445aee7a.jpg",
-      "star": 9.94,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "표표 / 플랜에이 / 꾸찌꾸찌 · 일요일 연재 · 평점 9.94",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 200,
-      "time": "일요일"
-    },
-    {
-      "id": "w_6ab6fd870b",
-      "title": "프롤로그에서 30년이 흘렀다",
-      "author": "기린그린 / 맠엘라하",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=852765",
-      "img": "https://image-comic.pstatic.net/webtoon/852765/thumbnail/thumbnail_IMAG21_11899754-4464-48e8-9c6a-f26a39cf225c.jpg",
-      "star": 9.95,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "기린그린 / 맠엘라하 · 일요일 연재 · 평점 9.95",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 86,
-      "rise": 195,
-      "time": "일요일"
-    },
-    {
-      "id": "w_4f06f62f25",
-      "title": "여자사람친구",
-      "author": "이상돌",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=835693",
-      "img": "https://image-comic.pstatic.net/webtoon/835693/thumbnail/thumbnail_IMAG21_b465cd91-737d-44a1-9eea-03e3b8b2ceb6.jpg",
+      "url": "https://comic.naver.com/webtoon/list?titleId=758037",
+      "img": "https://image-comic.pstatic.net/webtoon/758037/thumbnail/thumbnail_IMAG21_6323d62f-2b2d-4668-9373-156f16487568.jpg",
       "star": 9.9,
-      "day": "일요일",
+      "day": "월요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2212,22 +2076,222 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "이상돌 · 일요일 연재 · 평점 9.90",
+      "desc": "채용택 / 한가람 · 월요일 연재 · 평점 9.90",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 85,
+      "rise": 207,
+      "time": "월요일"
+    },
+    {
+      "id": "w_6b06f53f35",
+      "title": "절대검감",
+      "author": "김두루미 / 티아이 / 한중월야",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=796075",
+      "img": "https://image-comic.pstatic.net/webtoon/796075/thumbnail/thumbnail_IMAG21_7e6fbc86-43fb-4afa-8ba9-92bcda2eb639.jpg",
+      "star": 9.94,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "김두루미 / 티아이 / 한중월야 · 월요일 연재 · 평점 9.94",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 206,
+      "time": "월요일"
+    },
+    {
+      "id": "w_9a0506ea10",
+      "title": "백수세끼",
+      "author": "치즈",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=733074",
+      "img": "https://image-comic.pstatic.net/webtoon/733074/thumbnail/thumbnail_IMAG21_80df3e76-47af-4007-b57c-e8f2830835e5.jpg",
+      "star": 9.86,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "치즈 · 월요일 연재 · 평점 9.86",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 85,
+      "rise": 206,
+      "time": "월요일"
+    },
+    {
+      "id": "w_484291cc09",
+      "title": "귀촌리",
+      "author": "황양 / 이대한",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=822573",
+      "img": "https://image-comic.pstatic.net/webtoon/822573/thumbnail/thumbnail_IMAG21_d5b20239-59d8-4274-85ef-3d096420738c.jpg",
+      "star": 9.94,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "황양 / 이대한 · 월요일 연재 · 평점 9.94",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 207,
+      "time": "월요일"
+    },
+    {
+      "id": "w_9a79f9ed47",
+      "title": "계속 써도 돈이 쌓임",
+      "author": "나들이 / 포스스튜디오 / 운좋은놈",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=851687",
+      "img": "https://image-comic.pstatic.net/webtoon/851687/thumbnail/thumbnail_IMAG21_220e2f3a-e618-48e3-9ff5-a3adba3d30ec.jpg",
+      "star": 9.93,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "나들이 / 포스스튜디오 / 운좋은놈 · 월요일 연재 · 평점 9.93",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 199,
+      "time": "월요일"
+    },
+    {
+      "id": "w_dc7a0f45d1",
+      "title": "청부입학",
+      "author": "강필 / 지뚱",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=851688",
+      "img": "https://image-comic.pstatic.net/webtoon/851688/thumbnail/thumbnail_IMAG21_bf66886b-1588-4f31-bf12-aac30a388416.jpg",
+      "star": 9.83,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "강필 / 지뚱 · 월요일 연재 · 평점 9.83",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 85,
+      "rise": 206,
+      "time": "월요일"
+    },
+    {
+      "id": "w_80fda1c86c",
+      "title": "파브르 in 사천당가",
+      "author": "지대공마법소년 / 크라켄 / 에르훗",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=833702",
+      "img": "https://image-comic.pstatic.net/webtoon/833702/thumbnail/thumbnail_IMAG21_aad66c46-90fc-4d2d-8cb9-46fc0ff0abc2.jpg",
+      "star": 9.96,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "지대공마법소년 / 크라켄 / 에르훗 · 월요일 연재 · 평점 9.96",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 199,
+      "time": "월요일"
+    },
+    {
+      "id": "w_508bce4f12",
+      "title": "똑 닮은 딸",
+      "author": "이담",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=774866",
+      "img": "https://image-comic.pstatic.net/webtoon/774866/thumbnail/thumbnail_IMAG21_b03cd4bd-bc74-4469-a501-20896bcc887f.jpg",
+      "star": 9.98,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "이담 · 월요일 연재 · 평점 9.98",
+      "sample": false,
+      "cat": "webtoon",
+      "hot": 86,
+      "rise": 204,
+      "time": "월요일"
+    },
+    {
+      "id": "w_56d8a7e7ee",
+      "title": "생존지상주의",
+      "author": "토이 / 싱싱",
+      "source": "네이버웹툰",
+      "url": "https://comic.naver.com/webtoon/list?titleId=853709",
+      "img": "https://image-comic.pstatic.net/webtoon/853709/thumbnail/thumbnail_IMAG21_2e00534f-4fc3-42aa-a18d-999fbc00b1e2.jpg",
+      "star": 9.87,
+      "day": "월요일",
+      "finish": false,
+      "up": true,
+      "tags": [],
+      "topics": [
+        "webtoon"
+      ],
+      "topics_kw": [
+        "webtoon"
+      ],
+      "desc": "토이 / 싱싱 · 월요일 연재 · 평점 9.87",
       "sample": false,
       "cat": "webtoon",
       "hot": 85,
       "rise": 204,
-      "time": "일요일"
+      "time": "월요일"
     },
     {
-      "id": "w_5470bd55f3",
-      "title": "일타강사 백사부",
-      "author": "사내, 오름 / 드로우웨이즈 / 간짜장",
+      "id": "w_87b4d9a4cc",
+      "title": "무무 무적",
+      "author": "584 / 양경일 / 한중월야",
       "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=779632",
-      "img": "https://image-comic.pstatic.net/webtoon/779632/thumbnail/thumbnail_IMAG21_e406832a-0dea-4f02-b8ad-2cf8de8963aa.jpg",
-      "star": 9.9,
-      "day": "일요일",
+      "url": "https://comic.naver.com/webtoon/list?titleId=857487",
+      "img": "https://image-comic.pstatic.net/webtoon/857487/thumbnail/thumbnail_IMAG21_23ecc37e-637c-48f2-aa8d-1927e967c2dc.jpg",
+      "star": 9.91,
+      "day": "월요일",
       "finish": false,
       "up": true,
       "tags": [],
@@ -2237,317 +2301,461 @@
       "topics_kw": [
         "webtoon"
       ],
-      "desc": "사내, 오름 / 드로우웨이즈 / 간짜장 · 일요일 연재 · 평점 9.90",
+      "desc": "584 / 양경일 / 한중월야 · 월요일 연재 · 평점 9.91",
       "sample": false,
       "cat": "webtoon",
       "hot": 85,
-      "rise": 202,
-      "time": "일요일"
-    },
-    {
-      "id": "w_9cad7f7e86",
-      "title": "아카데미의 천재칼잡이",
-      "author": "시치 / 서관도",
-      "source": "네이버웹툰",
-      "url": "https://comic.naver.com/webtoon/list?titleId=813564",
-      "img": "https://image-comic.pstatic.net/webtoon/813564/thumbnail/thumbnail_IMAG21_32591f65-ea29-4163-92c5-d773f52d02a4.jpg",
-      "star": 9.89,
-      "day": "일요일",
-      "finish": false,
-      "up": true,
-      "tags": [],
-      "topics": [
-        "webtoon"
-      ],
-      "topics_kw": [
-        "webtoon"
-      ],
-      "desc": "시치 / 서관도 · 일요일 연재 · 평점 9.89",
-      "sample": false,
-      "cat": "webtoon",
-      "hot": 85,
-      "rise": 199,
-      "time": "일요일"
+      "rise": 205,
+      "time": "월요일"
     }
   ],
   "ranks": {
     "all": [
       {
-        "k": "AI",
-        "r": 235,
+        "k": "hd현대",
+        "r": 320,
         "url": "",
-        "img": "https://cdn.aitimes.com/news/photo/202612/218654_223349_5026.png",
-        "src": "트렌드픽 수집"
-      },
-      {
-        "k": "키움 히어로즈",
-        "r": 200,
-        "url": "",
-        "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI",
         "src": "Google Trends"
       },
       {
-        "k": "호주",
-        "r": 177,
+        "k": "셀타 비고 대 아틀레티코",
+        "r": 240,
         "url": "",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217001100002_02_i_P2.jpg",
+        "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg",
+        "src": "Google Trends"
+      },
+      {
+        "k": "AI",
+        "r": 192,
+        "url": "",
+        "img": "https://www.chosun.com/resizer/v2/MQ2WGMZXMVSWKMJZMFRWCMLEGA.jpg?auth=d3ef92b1c0e6b44b7dc0edc761c05c053044bf3353bf5730773f6add0e7a42bd&smart=true&width=2262&height=1508",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "에너지전환",
-        "r": 177,
-        "url": "",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217001100002_02_i_P2.jpg",
-        "src": "트렌드픽 수집"
-      },
-      {
-        "k": "1원",
+        "k": "해법.",
         "r": 177,
         "url": "",
         "img": "",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "최대",
+        "k": "영끌족",
         "r": 163,
         "url": "",
-        "img": "https://cdn.aitimes.com/news/photo/202612/218595_223271_472.jpg",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.98edb88380d147a4addd06f46075f2fa_R.jpg",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "서울",
-        "r": 163,
+        "k": "이병태",
+        "r": 160,
         "url": "",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261203.14d735a32a124b18a5f1f8145f142978_R.jpg",
-        "src": "트렌드픽 수집"
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI",
+        "src": "Google Trends"
       },
       {
-        "k": "10원",
-        "r": 163,
+        "k": "피의자",
+        "r": 160,
         "url": "",
-        "img": "",
-        "src": "트렌드픽 수집"
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI",
+        "src": "Google Trends"
       },
       {
-        "k": "맥쿼리",
+        "k": "투자",
         "r": 148,
         "url": "",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218163200008_02_i_P2.jpg",
+        "img": "https://www.chosun.com/resizer/v2/AA6EYSUCFFAA5IP6MNKGPSCQF4.jpg?auth=6e3b20f0a53fe9d74653762866feb2ddf6cb5f22a1d01b83b300241deb68720b&width=580&height=304&smart=true",
         "src": "트렌드픽 수집"
       },
       {
-        "k": "이익",
+        "k": "세종",
         "r": 148,
         "url": "",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218163200008_02_i_P2.jpg",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101318620001300_P2.jpg",
+        "src": "트렌드픽 수집"
+      },
+      {
+        "k": "5년",
+        "r": 148,
+        "url": "",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.98edb88380d147a4addd06f46075f2fa_R.jpg",
         "src": "트렌드픽 수집"
       }
     ],
-    "updated_at": "2026-12-20T09:58:59+09:00"
+    "updated_at": "2026-12-21T00:41:08+09:00"
   },
   "brief": {
-    "title": "호주 에너지전환과 서울 집값 변동 등 주요 경제 및 부동산 동향",
-    "lead": "오늘 트렌드픽은 호주의 재생에너지 전환 흐름과 44개월 만에 최대 낙폭을 기록한 서울 집값 등 경제·부동산 분야의 주요 소식을 살펴봅니다. AI와 증시의 실적 전망, 커뮤니티의 실용 정보까지 주요 포인트를 3분 안에 정리합니다.",
+    "title": "영끌족 매물 속출과 AI 기술 안정성 논란",
+    "lead": "외국인 매도 속에서 고금리 부담을 이기지 못한 영끌족의 매도 러시가 이어지고 있으며, IT·AI 분야에서는 앤스로픽과 오픈AI를 둘러싼 보안 및 조직 갈등이 주목받고 있습니다.",
     "paragraphs": [
-      "오늘 경제·증시와 부동산 시장에서는 뚜렷한 변동성이 감지됩니다. 호주는 대정전을 딛고 재생에너지 100%를 향한 에너지전환 실험을 이어가고 있으며, 우리은행은 국민성장펀드 첫 태양광 사업에 5천800억원의 금융주선을 진행했습니다. 반면 서울 집값은 44개월 만에 최대 낙폭을 기록한 가운데, 서울과 분당, 과천 등 12곳의 토지거래허가구역이 내년 6월까지 연장되면서 시장의 이목이 집중되고 있습니다.",
-      "경제·증시 분야에서는 내년 실손보험료가 8~9% 오르고 자동차보험 인상도 추진되며 가계 부담이 커질 것으로 보입니다. IT·AI 분야에서는 맥쿼리가 삼성전자와 하이닉스에 대해 이익이 줄어도 PER 3.3배 수준이라며 무조건적인 AI 투자 시점은 아니라고 진단했습니다. 부동산·정책 분야에서는 압구정 현대와 여의도 래미안 등 올해 도시정비 큰 장이 서는 가운데 서울 6억대 아파트까지 대출 규제와 월세 고가 계약 속출 현상이 번지고 있습니다. 사회·생활 분야에서는 현대차가 내년 전 승용 차종 원격진단을 도입해 정비 대기를 줄이겠다고 밝혔습니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 AI, 호주, 에너지전환, 서울 등이 있으며, 앱스토어 생산성 부문에서는 Meta Muse와 피클, Claude 등이 상위권을 차지했습니다. 또한 커뮤니티에서는 네이버페이 등 소소한 적립 포인트를 모으는 게시글과 일상 속 다양한 사연들이 주목받고 있습니다."
+      "오늘 경제 및 증시 부문에서는 외국인의 대규모 매도 속에서도 개미들의 매수세가 이어지는 가운데, 5년 고정금리 기간이 끝난 노도강 지역을 중심으로 대출금리가 오르며 이자를 버티지 못한 영끌족의 매도 러시가 나타나고 있습니다. IT 및 AI 부문에서는 앤스로픽이 클로드 활용 AI 개발을 제한하는 조치를 취하고, 오픈AI가 연구 및 안전 조직 통합을 철회하는 등 기술 기밀과 안전 검증을 둘러싼 갈등이 수면 위로 떠올랐습니다. 부동산 시장은 서울 정비사업 쏠림 현상이 심화되는 반면 지방은 찬바람이 불고 있으며, 종부세와 공시가격 인상에 따른 부담이 가중되는 양상을 보이고 있습니다.",
+      "경제·증시 분야에서는 5년 고정금리 종료 이후 대출금리 상승으로 매물이 속출하는 영끌족의 동향과 저축은행 피해구제가 시작된 캄코시티 자금 회수 소식을 먼저 살펴봐야 합니다. IT·AI 분야에서는 앤스로픽의 클로드 활용 제한 조치와 미 항공청의 AI 항공관제 도입 추진 등 인공지능 기술의 실제 적용 사례를 주시할 필요가 있습니다. 부동산·정책 분야에서는 공시가격 30억 원 비거주 1주택자의 2028년 종부세 3배 인상 전망과 서울 중심의 재건축·재개발 쏠림 현상을 확인해야 합니다. 사회·생활 분야에서는 항공기 230대가 통합된 대한항공 출항에 따른 표값 변화 여부와 보건·웰니스 특성화 교육 개편 소식을 점검해야 합니다.",
+      "오늘 실용 포인트로는 급상승 키워드로 집계된 hd현대, AI, 영끌족, 투자 관련 동향을 파악하는 것이 유용합니다. 앱스토어 순위에서는 생산성 부문의 Meta Muse와 피클, Claude by Anthropic이 상위권을 차지하고 있어 관련 AI 도구 활용도를 점검해 볼 수 있습니다. 또한 롯데리아 여성 탈의실 불법 촬영 사건 등 커뮤니티 주요 이슈와 넷쇼트 등 엔터테인먼트 앱 순위를 함께 챙겨보는 것이 좋습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "우리은행이 국민성장펀드 첫 태양광 사업에 5천800억원의 금융주선을 진행하며 에너지 자립 실험에 동참했습니다.",
-        "source": "연합뉴스 경제",
-        "url": ""
-      },
-      {
-        "label": "부동산·정책",
-        "text": "서울 집값이 44개월 만에 최대 낙폭을 기록한 가운데 서울·분당·과천 등 12곳의 토허제가 내년 6월까지 연장되었습니다.",
+        "text": "5년 고정금리 만기 도래와 대출금리 인상으로 이자를 버티지 못한 영끌족의 매물 러시가 발생하고 있습니다.",
         "source": "매일경제 부동산",
-        "url": ""
+        "url": "https://www.mk.co.kr/news/realestate/12238774"
       },
       {
         "label": "IT·AI",
-        "text": "맥쿼리는 삼성전자와 하이닉스에 대해 이익이 40% 줄어도 PER 3.3배라며 무조건 AI 투자할 때는 아니라고 진단했습니다.",
+        "text": "앤스로픽이 클로드 활용 AI 개발을 제한하고, 오픈AI는 연구 및 안전 조직 통합을 철회했습니다.",
+        "source": "조선일보, AI타임스",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/"
+      },
+      {
+        "label": "부동산·정책",
+        "text": "공시가격 30억 원 비거주 1주택자의 2028년 종부세가 3배로 뛸 것으로 전망되는 등 정책 변화가 주목됩니다.",
         "source": "조선일보",
-        "url": ""
+        "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "emoji": "📰",
-        "title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
-        "body": "내년 실손보험료가 8~9% 가량 오를 것으로 예상되며 자동차보험 인상도 추진됩니다. 맥쿼리는 한국 시장에 대해 이익은 늘고 주가는 뚝 떨어져 이미 싸진 주가가 버틸지 관건이라고 분석했습니다. 롯데하이마트는 공정위로부터 공정 거래 자율 준수 A등급을 획득했습니다.",
+        "emoji": "📈",
+        "title": "5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
+        "body": "외국인의 대규모 매도 공세 속에서 개미들이 버티는 국면이 이어지고 있습니다. 노도강 지역을 중심으로 대출금리가 대폭 상승하면서 고정금리 기간이 끝난 영끌족의 매물이 시장에 쏟아지고 있습니다. 14년 만에 캄코시티 자금 2132억 원이 회수되면서 저축은행 피해구제의 길이 열렸습니다.",
         "points": [
           {
-            "text": "실손보험료 및 자동차보험 인상 계획 확인",
-            "source": "연합뉴스 경제",
-            "url": "",
-            "title": "보험료 인상"
+            "text": "노도강 지역 영끌족 매물 출회 규모 파악",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12238774",
+            "title": "대출금리 '2% → 5%'… 영끌족 몰렸던 노도강서 매물 속출"
           },
           {
-            "text": "맥쿼리의 한국 주식 시장 진단 내용 파악",
-            "source": "연합뉴스 경제",
-            "url": "",
-            "title": "증시 전망"
+            "text": "외국인 매도세와 코스피 지수 흐름 점검",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261220000108",
+            "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까"
           },
           {
-            "text": "롯데하이마트 공정 거래 자율 준수 등급 확인",
+            "text": "캄코시티 회수 자금 저축은행 피해구제 확인",
             "source": "연합뉴스 경제",
             "url": "",
-            "title": "기업 소식"
+            "title": "14년 만에 캄코시티 회수"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "emoji": "📰",
-        "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
-        "body": "콘솔 전용으로 출시된 GTA 6가 출시 2주 만에 PC에서 실행되며 AI가 불법 복제를 가속화하고 있습니다. 3800만뷰를 기록한 토스트 알바 영상에 이어 게임까지 출시되었으며, 카카오페이는 스미싱과 악성앱을 차단하는 생활 보안 확대를 추진합니다.",
+        "emoji": "🤖",
+        "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+        "body": "앤스로픽이 중국을 겨냥해 클로드를 활용한 AI 개발을 막는 조치에 착수했습니다. 미 항공청은 AI에게 항공관제를 맡기는 방안을 추진 중이며, 오픈AI는 연구와 안전 조직 통합을 철회했습니다. 인공지능이 비밀번호를 거의 맞히거나 수학 연구를 혁신하는 등의 기술적 진전과 검증 한계가 동시에 부각되고 있습니다.",
         "points": [
           {
-            "text": "GTA 6 PC 실행 및 AI 불법 복제 동향 확인",
+            "text": "앤스로픽의 클로드 활용 제한 조치 내용 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/",
+            "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다"
+          },
+          {
+            "text": "미 항공청의 AI 항공관제 도입 추진 현황 점검",
+            "source": "조선일보",
+            "url": "",
+            "title": "美 항공청 AI 관제"
+          },
+          {
+            "text": "오픈AI 연구·안전 조직 통합 철회 배경 확인",
             "source": "AI타임스",
             "url": "",
-            "title": "게임 이슈"
-          },
-          {
-            "text": "토스트 알바 관련 게임 출시 소식 살펴보기",
-            "source": "매일경제",
-            "url": "",
-            "title": "화제 영상"
-          },
-          {
-            "text": "카카오페이의 스미싱 및 악성앱 보안 기능 확인",
-            "source": "전자신문",
-            "url": "",
-            "title": "보안 강화"
+            "title": "오픈AI 조직 철회"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "emoji": "📰",
-        "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
-        "body": "서울 집값이 44개월 만에 최대 낙폭을 기록한 한편 6억대 아파트까지 대출 규제가 번지고 있습니다. 압구정 현대와 여의도 래미안 등 올해 도시정비 사업이 활발하며 서울과 분당, 과천 등 12곳의 토지거래허가구역이 내년 6월까지 연장되었습니다.",
+        "emoji": "🏢",
+        "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+        "body": "공시가격 30억 원 비거주 1주택자의 2028년 종부세가 3배로 늘어날 것으로 전망됩니다. 서울 비중이 72%에 달하는 재건축과 재개발 사업으로 인해 건설사들의 지방 정비사업 기피 현상이 심화되고 있습니다. 은퇴자들의 지식산업센터 투자 역시 경매 시장에서 찬바람을 맞고 있습니다.",
         "points": [
           {
-            "text": "서울 집값 낙폭 확대 및 대출 영향 파악",
+            "text": "공시가격 30억 비거주 1주택 종부세 변화 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/",
+            "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다"
+          },
+          {
+            "text": "서울 및 지방 정비사업 수주 양극화 점검",
             "source": "매일경제",
             "url": "",
-            "title": "집값 동향"
+            "title": "지방 정비사업 찬바람"
           },
           {
-            "text": "압구정·여의도 등 주요 도시정비 사업지 확인",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12238442",
-            "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안"
-          },
-          {
-            "text": "토지거래허가구역 연장 지역 살펴보기",
+            "text": "지식산업센터 경매 시장 투자 동향 파악",
             "source": "매일경제 부동산",
             "url": "",
-            "title": "정책 규제"
+            "title": "지식산업센터 찬바람"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "emoji": "📰",
-        "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-        "body": "현대차가 내년 전 승용 차종을 대상으로 원격진단을 도입해 정비 대기 시간을 줄일 예정입니다. 쿠팡은 딸기 전용 트레이 도입을 통해 연간 138.6t의 온실가스를 감축할 것으로 예상된다고 밝혔습니다. 방송계에서는 배우 안은진이 예능 프로그램에 출연해 우정을 과시했습니다.",
+        "emoji": "✈️",
+        "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+        "body": "항공기 230대 규모의 통합 대한항공이 출항하면서 향후 항공권 가격 변동 여부에 관심이 쏠리고 있습니다. 보건 및 웰니스 분야 특성화 교육을 통한 미래 인재 양성 계획도 함께 발표되었습니다. 커뮤니티에서는 기업 내 불법 촬영 사건과 직장 내 복지 축소 등에 대한 논의가 이어지고 있습니다.",
         "points": [
           {
-            "text": "현대차 원격진단 도입에 따른 정비 편의성 확인",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261220017700003",
-            "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다"
-          },
-          {
-            "text": "쿠팡의 딸기 트레이 온실가스 감축 효과 살펴보기",
-            "source": "연합뉴스 산업",
-            "url": "",
-            "title": "친환경 정책"
-          },
-          {
-            "text": "방송 및 연예계 관련 주요 출연 소식 확인",
+            "text": "통합 대한항공 출항에 따른 항공권 가격 전망",
             "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/21/RBNEBJJRSBFEVAQTYIIRPNYGJM/",
+            "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?"
+          },
+          {
+            "text": "보건·웰니스 특성화 교육 개편 내용 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/special/special_section/2026/12/21/V5WALCXM4RHGDO2H5C6LZUNF7Q/",
+            "title": "보건·웰니스 분야 특성화로 미래 교육 100년 연다"
+          },
+          {
+            "text": "사회적 공론화 사건 및 커뮤니티 이슈 점검",
+            "source": "더쿠",
             "url": "",
-            "title": "방송 소식"
+            "title": "불법 촬영 사건"
+          }
+        ]
+      },
+      {
+        "key": "apptech",
+        "label": "앱·게임",
+        "emoji": "📱",
+        "title": "앱스토어 생산성 부문 휩쓴 AI 에이전트 앱들",
+        "body": "애플 앱스토어 순위에서 생산성 카테고리의 앱들이 강세를 보이고 있습니다. Meta Muse와 피클이 각각 상위권을 차지했으며, 클로드 기반 앱인 Claude by Anthropic도 상위권에 안착했습니다. 네이버플러스 스토어와 엔터테인먼트 앱인 NetShort도 높은 순위를 기록했습니다.",
+        "points": [
+          {
+            "text": "앱스토어 생산성 앱 순위 변동 확인",
+            "source": "앱스토어",
+            "url": "",
+            "title": "Meta Muse 1위"
+          },
+          {
+            "text": "쇼핑 및 엔터테인먼트 앱 인기 순위 점검",
+            "source": "앱스토어",
+            "url": "",
+            "title": "네이버플러스 스토어"
+          },
+          {
+            "text": "AI 기반 모바일 서비스 이용 추이 파악",
+            "source": "앱스토어",
+            "url": "",
+            "title": "Claude 앱 순위"
           }
         ]
       }
     ],
     "post_summaries": {
-      "c_2863285f4b": "식물인간이 된 아빠의 사연",
-      "c_80a139fef2": "궁금한 이야기 Y 아빠 사연",
-      "c_fa5ca4ce58": "2026년 대한민국 요약 글",
-      "c_d31be02fa5": "1월부터 12월까지의 기록",
-      "c_1ddf4efb91": "사고 후 와이프의 반응",
-      "c_d88a33d3bb": "출근길 후방 추돌 접촉사고",
-      "c_3f0bd4812c": "중산층의 소비 위축 비명",
-      "c_34f20687da": "사람마다 다른 라면 계란 넣기",
-      "c_992a12e576": "tvN 행사의 황민현 팬서비스",
-      "c_1b47f67557": "이광수 버블 프사 후보들"
+      "c_05dcfba6da": "르세라핌 콘서트 관람석 텅 빈 모습 포착",
+      "c_24b026b20e": "타고난 미모를 자랑하는 연예인 외모 화제",
+      "c_62f85e162f": "시기질투를 많이 받았을 것 같은 미모의 여성",
+      "c_5d034d2453": "친정 용돈 문제로 남편과 사흘째 냉전 중",
+      "c_141dfe3d2e": "결혼 9년차 부부의 용돈 갈등과 냉전 사연",
+      "c_7db3c4f891": "자신의 현실적인 성향에 대한 커뮤니티 글",
+      "c_1c313892bc": "리센느 안원잘부 채널 장기휴방 공지 댓글",
+      "c_5fe1d20b33": "국민연금 운용역 퇴사 이유가 담긴 회의 기록",
+      "c_f7198b52d3": "나이가 들면 맛집이 사라질까 걱정하는 아이돌",
+      "c_f35c8b293d": "롯데리아 탈의실 불법촬영 및 은폐 의혹 논란"
     },
     "engine": "gemini:gemini-2.5-flash",
-    "no": "No.87",
-    "date": "2026-12-20",
-    "label": "12.20",
-    "weekday": "일",
+    "no": "No.88",
+    "date": "2026-12-21",
+    "label": "12.21",
+    "weekday": "월",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261217001100002",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217001100002_02_i_P2.jpg"
+        "title": "기초부터 실전 활용까지 배당주 투자 심층 정리",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/TJD4BIF3CFHN3CJ74MLBMB3K3E/",
+        "img": "https://www.chosun.com/resizer/v2/AA6EYSUCFFAA5IP6MNKGPSCQF4.jpg?auth=6e3b20f0a53fe9d74653762866feb2ddf6cb5f22a1d01b83b300241deb68720b&width=580&height=304&smart=true"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
-        "img": "https://cdn.aitimes.com/news/photo/202612/218654_223349_5026.png"
+        "title": "中 겨눈 앤스로픽, ‘클로드’ 활용한 AI 개발 막는다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/21/SROFG66ERFHL7OMPTGHEKTK6OI/",
+        "img": "https://www.chosun.com/resizer/v2/MQ2WGMZXMVSWKMJZMFRWCMLEGA.jpg?auth=d3ef92b1c0e6b44b7dc0edc761c05c053044bf3353bf5730773f6add0e7a42bd&smart=true&width=2262&height=1508"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12238488",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261203.14d735a32a124b18a5f1f8145f142978_R.jpg"
+        "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/",
+        "img": "https://www.chosun.com/resizer/v2/PO2HGLEAMFGB7H5H37ZZCYSIMU.png?auth=0a3fbdae8dfbd5973b0e6dd724f325218069cbc639f20e278cd7cdf153108584&width=1200&height=630&smart=true"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261220017700003",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220017700003_01_i_P2.jpg"
+        "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/21/RBNEBJJRSBFEVAQTYIIRPNYGJM/",
+        "img": "https://image.chosun.com/thumb_meta.png"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261217000500002",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217000500002_01_i_P2.jpg"
+        "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261220000108",
+        "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.694ad175f48b4cd6b8ebb0bee1e6e544_P1.png"
       }
     ],
     "metrics": {
       "topics": 7,
-      "news": 31,
-      "items": 102
+      "news": 32,
+      "items": 104
     },
     "past": [
+      {
+        "no": "No.87",
+        "date": "2026-12-20",
+        "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너 · 콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...A · 1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 ",
+        "lead": "IT·AI에서는 '콘솔 전용 'GTA 6', 출시 2주 만에 PC…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '1~2년간 미친 듯 오르더니…44개월만에 ‘…' 소식이 눈에 띕니다. 오늘 수집한 102건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+        "sections": [
+          {
+            "key": "경제·증시",
+            "label": "경제·증시",
+            "emoji": "📰",
+            "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
+            "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. [호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험 이어서 '[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주', '우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217001100002"
+              },
+              {
+                "text": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261217000500002"
+              },
+              {
+                "text": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+                "source": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/view/AKR20261218174000002"
+              }
+            ]
+          },
+          {
+            "key": "IT·AI",
+            "label": "IT·AI",
+            "emoji": "📰",
+            "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+            "body": "AI타임스·매일경제·조선일보 등이 전한 IT·AI 흐름입니다. 콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속 이어서 '3800만뷰 터진 ‘토스트 알바’ 영상…이번엔 게임까지 나왔다', '맥쿼리 “삼전·하이닉스, 이익 40% 줄어도 PER 3.3배…무조건 AI'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+                "source": "AI타임스",
+                "url": "https://www.aitimes.com/news/articleView.html?idxno=218654"
+              },
+              {
+                "text": "3800만뷰 터진 ‘토스트 알바’ 영상…이번엔 게임까지 나왔다",
+                "source": "매일경제",
+                "url": "https://www.mk.co.kr/news/society/12238497"
+              },
+              {
+                "text": "맥쿼리 “삼전·하이닉스, 이익 40% 줄어도 PER 3.3배…무조건 AI 투자할 때는 아냐”",
+                "source": "조선일보",
+                "url": "https://www.chosun.com/economy/stock-finance/2026/12/20/GRSDQYJYHE4DMMDBMJRWIZLGHA/"
+              }
+            ]
+          },
+          {
+            "key": "부동산·정책",
+            "label": "부동산·정책",
+            "emoji": "📰",
+            "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
+            "body": "매일경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은 이어서 '올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안', '“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
+                "source": "매일경제",
+                "url": "https://www.mk.co.kr/news/realestate/12238488"
+              },
+              {
+                "text": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12238442"
+              },
+              {
+                "text": "“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12238430"
+              }
+            ]
+          },
+          {
+            "key": "사회·생활",
+            "label": "사회·생활",
+            "emoji": "📰",
+            "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+            "body": "연합뉴스 산업·조선일보 등이 전한 사회·생활 흐름입니다. 현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다 이어서 '쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"', '‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검'도 함께 다뤄졌습니다.",
+            "points": [
+              {
+                "text": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+                "source": "연합뉴스 산업",
+                "url": "https://www.yna.co.kr/view/AKR20261220017700003"
+              },
+              {
+                "text": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
+                "source": "연합뉴스 산업",
+                "url": "https://www.yna.co.kr/view/AKR20261220017500030"
+              },
+              {
+                "text": "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
+                "source": "조선일보",
+                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GI2DOMDBG44TKMJUMVSTIYZZHA/"
+              }
+            ]
+          },
+          {
+            "key": "estate",
+            "label": "부동산·경매",
+            "emoji": "🏢",
+            "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+            "body": "매일경제 부동산에서 '“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+            "points": [
+              {
+                "text": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/economy/12238348"
+              },
+              {
+                "text": "대학 캠퍼스에 들어선 언덕 위의 아파트…한국 부촌 역사를 바꿨다 [슈퍼리치의 아파트]",
+                "source": "매일경제 부동산",
+                "url": "https://www.mk.co.kr/news/realestate/12238060"
+              }
+            ]
+          },
+          {
+            "key": "ai",
+            "label": "AI·부업",
+            "emoji": "🤖",
+            "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+            "body": "AI타임스에서 '광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증' 글이 올라왔습니다. CLIFF STUDIO에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+            "points": [
+              {
+                "text": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+                "source": "AI타임스",
+                "url": "https://www.aitimes.com/news/articleView.html?idxno=218588"
+              },
+              {
+                "text": "《OUT OF LINE》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL",
+                "source": "CLIFF STUDIO",
+                "url": "https://www.youtube.com/watch?v=zJy5nkxC-nM"
+              }
+            ]
+          }
+        ]
+      },
       {
         "no": "No.86",
         "date": "2026-12-19",
@@ -3110,148 +3318,6 @@
             ]
           }
         ]
-      },
-      {
-        "no": "No.72",
-        "date": "2026-12-15",
-        "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 · 오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 · 서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-        "lead": "IT·AI에서는 '오픈AI, 챗GPT에 '워크' 통합...일반 대…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
-        "sections": [
-          {
-            "key": "경제·증시",
-            "label": "경제·증시",
-            "emoji": "📰",
-            "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
-            "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증 이어서 '“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리', '강호동 농협중앙회장, 한국협동조합협의회장 취임'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/it/12235043"
-              },
-              {
-                "text": "“韓·美·日 등돌려서 매출 40% 줄었네요”…발길 끊긴 프랑스 파리",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/world/12235016"
-              },
-              {
-                "text": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-                "source": "연합뉴스 경제",
-                "url": "https://www.yna.co.kr/view/AKR20261215181400030"
-              }
-            ]
-          },
-          {
-            "key": "IT·AI",
-            "label": "IT·AI",
-            "emoji": "📰",
-            "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-            "body": "AI타임스 등이 전한 IT·AI 흐름입니다. 오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행 이어서 '클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작', '클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 '도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-                "source": "AI타임스",
-                "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
-              },
-              {
-                "text": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
-                "source": "AI타임스",
-                "url": "https://www.aitimes.com/news/articleView.html?idxno=218463"
-              },
-              {
-                "text": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
-                "source": "AI타임스",
-                "url": "https://www.aitimes.com/news/articleView.html?idxno=218473"
-              }
-            ]
-          },
-          {
-            "key": "부동산·정책",
-            "label": "부동산·정책",
-            "emoji": "📰",
-            "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-            "body": "연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1 이어서 '입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업', '소형 많이 짓는 재개발 녹지규제 완화'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-                "source": "연합뉴스 경제",
-                "url": "https://www.yna.co.kr/view/AKR20261215183000003"
-              },
-              {
-                "text": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12234896"
-              },
-              {
-                "text": "소형 많이 짓는 재개발 녹지규제 완화",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12234897"
-              }
-            ]
-          },
-          {
-            "key": "사회·생활",
-            "label": "사회·생활",
-            "emoji": "📰",
-            "title": "마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수' 끝 동행 '마침표'",
-            "body": "조선일보·매일경제 등이 전한 사회·생활 흐름입니다. 마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수' 끝 동행 '마침표' 이어서 '“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼', '한효주♥유연석, 11년 전 프라하 연인이었다..공명 \"현재는 저와 로맨스'도 함께 다뤄졌습니다.",
-            "points": [
-              {
-                "text": "마지막 3분으로 지워지기에는 찬란했던 3년...서울E 확 바꿔낸 김도균 감독, '승격 3수' 끝 동행 '마침",
-                "source": "조선일보",
-                "url": "https://www.chosun.com/sports/football/2026/12/15/MQ3WGMZQMEZTAZJVMUZTGOLEMQ/"
-              },
-              {
-                "text": "“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도",
-                "source": "매일경제",
-                "url": "https://www.mk.co.kr/news/society/12235051"
-              },
-              {
-                "text": "한효주♥유연석, 11년 전 프라하 연인이었다..공명 \"현재는 저와 로맨스\" 견제 ('틈만나면')",
-                "source": "조선일보",
-                "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MQYDENZSGQ4DAY3EGBRTQYLBGQ/"
-              }
-            ]
-          },
-          {
-            "key": "estate",
-            "label": "부동산·경매",
-            "emoji": "🏢",
-            "title": "\"더 떨어질까 걱정에 못사요\" 서울 아파트 토허 신청 최저",
-            "body": "매일경제 부동산에서 '\"더 떨어질까 걱정에 못사요\" 서울 아파트 토허 신청 최저' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-            "points": [
-              {
-                "text": "\"더 떨어질까 걱정에 못사요\" 서울 아파트 토허 신청 최저",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12234894"
-              },
-              {
-                "text": "올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져",
-                "source": "매일경제 부동산",
-                "url": "https://www.mk.co.kr/news/realestate/12234895"
-              }
-            ]
-          },
-          {
-            "key": "ai",
-            "label": "AI·부업",
-            "emoji": "🤖",
-            "title": "메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다",
-            "body": "연합뉴스 산업에서 '메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-            "points": [
-              {
-                "text": "메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다",
-                "source": "연합뉴스 산업",
-                "url": "https://www.yna.co.kr/view/AKR20261215175400017"
-              },
-              {
-                "text": "\"AI 해킹엔 수천원, 방어엔 수억원\"…보안 팬데믹 경고",
-                "source": "연합뉴스 산업",
-                "url": "https://www.yna.co.kr/view/AKR20261215171900017"
-              }
-            ]
-          }
-        ]
       }
     ]
   },
@@ -3272,10 +3338,10 @@
     },
     {
       "source": "보배드림",
-      "kind": "community",
-      "status": "ok",
-      "count": 6,
-      "error": ""
+      "kind": "",
+      "status": "skip",
+      "count": 0,
+      "error": "차단/접속 실패: <urlopen error timed out>"
     },
     {
       "source": "82cook",
@@ -3454,14 +3520,14 @@
   ],
   "thumbs": {
     "news": {
-      "total": 31,
-      "with_image": 31,
+      "total": 32,
+      "with_image": 32,
       "rate": 1.0
     },
     "community": {
       "total": 16,
-      "with_image": 6,
-      "rate": 0.375
+      "with_image": 1,
+      "rate": 0.062
     },
     "youtube": {
       "total": 12,
@@ -3499,17 +3565,17 @@
       "rate": 1.0
     },
     "all": {
-      "total": 111,
-      "with_image": 99,
-      "rate": 0.892
+      "total": 112,
+      "with_image": 95,
+      "rate": 0.848
     }
   },
   "summary_meta": {
     "engine": "gemini:gemini-2.5-flash",
     "model": "gemini-2.5-flash",
-    "at": "2026-12-20T09:59:05+09:00",
+    "at": "2026-12-21T00:41:16+09:00",
     "paragraphs": 3,
-    "sections": 4,
+    "sections": 5,
     "post_summaries": 10
   }
 }
