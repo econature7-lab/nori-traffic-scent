@@ -165,6 +165,11 @@ def page_shell(slug: str, label: str, desc: str, body: str, css: str) -> str:
 <meta property="og:image" content="{SITE}og.png">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="{FAVICON}">
+<meta name="apple-mobile-web-app-title" content="트렌드픽">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="https://trend.everylab.kr/apple-touch-icon.png?v=20261222">
+<link rel="manifest" href="https://trend.everylab.kr/manifest.json?v=20261222">
 <link rel="sitemap" type="application/xml" title="sitemap" href="{SITE}sitemap.xml">
 <meta name="google-adsense-account" content="ca-pub-4573835949367886">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4573835949367886" crossorigin="anonymous"></script>
