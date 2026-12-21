@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-22",
+  "issue": {
+    "no": 90,
+    "label": "No.90 (12.22)",
+    "date": "2026-12-22"
+  },
+  "generated_at": "2026-12-22T04:15:22+09:00",
+  "brief": {
+    "no": "No.90",
+    "date": "2026-12-22",
+    "label": "12.22",
+    "weekday": "화",
+    "title": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식 · “호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 · 배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마",
+    "lead": "IT·AI에서는 '“호랑이를 키웠다” 中의 탄식… 세계 2위 스마…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '배달 오토바이 막은 아파트, 추가 비용은 누…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261222003351071",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121904650001300_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/",
+        "img": "https://www.chosun.com/resizer/v2/6D27SKPYBNFTPLP52WUZGEYSHI.png?auth=52ef1addead2f46f8eff2cd34ce500e93df7b1c9888f1fe4a7cc6a9891ebc2c3&smart=true&width=1920&height=1080"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261221000387",
+        "img": "https://img.etnews.com/news/article/2026/12/21/news-p.v1.20261221.2aa102a70d9d4196abf6badd259ce065_P1.png"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/us/2026/12/22/PGBHPOOMAVEIHMW7FNQZ3NID3E/",
+        "img": "https://www.chosun.com/resizer/v2/HKIDJSWS7RJPPJEEZRYI736MOM.jpg?auth=b47d582fa6003e66f4617840536811d202277787a8a54678d9b1298afe68ab87&smart=true&width=5500&height=3670"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261221161300008",
+        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+        "body": "연합뉴스 정치·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합) 이어서 '비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"', '비트맥스, 460억원 제3자배정 유상증자'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261222003351071"
+          },
+          {
+            "text": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261221161300008"
+          },
+          {
+            "text": "비트맥스, 460억원 제3자배정 유상증자",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261221160700008"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+        "body": "조선일보 등이 전한 IT·AI 흐름입니다. “호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도 이어서 '“AI 허용하는 시험과 금지하는 시험으로 나눠야”', '토스트 알바생도 로봇의 선생님… 긍정 모드까지 배울 수 있을까'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/"
+          },
+          {
+            "text": "“AI 허용하는 시험과 금지하는 시험으로 나눠야”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/22/F56QYUUIPBHLDK2MFPYVQR4SOQ/"
+          },
+          {
+            "text": "토스트 알바생도 로봇의 선생님… 긍정 모드까지 배울 수 있을까",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/18/7JPHHAHG4ZAR3KWULMPQYN4JFE/"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "body": "전자신문·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실 이어서 '내년 1기 신도시 10만가구 재건축 길 열린다', '빠르면 내년 5월 GTX-A 전구간 뚫린다'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261221000387"
+          },
+          {
+            "text": "내년 1기 신도시 10만가구 재건축 길 열린다",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12239590"
+          },
+          {
+            "text": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12239544"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+        "body": "조선일보·매일경제 등이 전한 사회·생활 흐름입니다. 트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다” 이어서 '97년생 참모, 위기의 백악관 합류… 온라인 여론전 앞장서나', '장원영, 산타룩 필요없는 러블리 크리스마스 요정 [별별 사진집]'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/us/2026/12/22/PGBHPOOMAVEIHMW7FNQZ3NID3E/"
+          },
+          {
+            "text": "97년생 참모, 위기의 백악관 합류… 온라인 여론전 앞장서나",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/us/2026/12/22/7NNXSL5PMZAEJNCO4Q3UY3IHNU/"
+          },
+          {
+            "text": "장원영, 산타룩 필요없는 러블리 크리스마스 요정 [별별 사진집]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/culture/12238904"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
+        "body": "매일경제 부동산에서 '대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12239431"
+          },
+          {
+            "text": "방배 아크로도 '미리내집'으로 … 신혼부부 반값 입주",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12239419"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
+        "body": "매일경제에서 'AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정' 글이 올라왔습니다. 매일경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12239766"
+          },
+          {
+            "text": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12239743"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 34,
+    "collected": 112,
+    "live_sources": 23,
+    "skipped_sources": 3,
+    "elapsed_sec": 52.0
+  },
+  "ranks": [
+    {
+      "k": "트럼프",
+      "r": 177,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121904650001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "AI",
+      "r": 177,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/UMW5PLN3X5GDZABOOQZHJ4DJ3E.png?auth=da43d77c8fc5ee9430c6f4d60de2594a1205956109ff8c1f73d6db1f8e550062&smart=true&width=1920&height=1080",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "게임",
+      "r": 177,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/yBjLamfErdA/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "해법.",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "해커",
+      "r": 164,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDBHNbJDiIuymelP0JFdvxcYLaEkxkgYtPdyd4RUpUsSwvq3VFuJKrODhmSg8",
+      "src": "Google Trends"
+    },
+    {
+      "k": "비트맥스",
+      "r": 163,
+      "url": "",
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "바스리",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/athletec-3.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "버거킹",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYOIdHy3Eyvx2xsIXj3x5WDC4jYlKRzAPjqpgtxBUXN1CqmARMSVvCg-UKN7s",
+      "src": "Google Trends"
+    },
+    {
+      "k": "골드만삭스",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhTJbqBMNCEcAnD6mBOIWyP7HWlKsBaFI_4IRNWYYUngOpc2kVkEQyNOSqo1I",
+      "src": "Google Trends"
+    },
+    {
+      "k": "앱튼",
+      "r": 148,
+      "url": "",
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}

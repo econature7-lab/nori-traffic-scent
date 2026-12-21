@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-21T10:15:18+09:00",
+  "generated_at": "2026-12-22T04:15:22+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 89,
-    "label": "No.89 (12.21)",
-    "date": "2026-12-21"
+    "no": 90,
+    "label": "No.90 (12.22)",
+    "date": "2026-12-22"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,229 +20,252 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "MAI부동산",
-      "rise": 220,
+      "keyword": "트럼프",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
       "keyword": "AI",
-      "rise": 206,
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "최근",
-      "rise": 206,
+      "keyword": "게임",
+      "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "3년",
-      "rise": 206,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "저축",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "뉴스 모음",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "뉴스&트렌드",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 9,
       "keyword": "해법.",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 10,
-      "keyword": "정부",
+      "rank": 5,
+      "keyword": "해커",
+      "rise": 164,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "비트맥스",
       "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
+      "keyword": "바스리",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 8,
+      "keyword": "버거킹",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 9,
+      "keyword": "골드만삭스",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 10,
+      "keyword": "앱튼",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.89",
-    "date": "2026-12-21",
-    "label": "12.21",
-    "title": "인공지능과 부동산 시장을 중심으로 움직이는 오늘",
-    "lead": "오늘 경제와 IT 분야에서는 인공지능 관련 투자 및 기술 도입 움직임이 두드러졌고, 부동산 시장에서는 서울 일부 지역의 아파트 거래 가격이 최근 3년 신고가를 기록했습니다.",
-    "engine": "gemini:gemini-2.5-flash",
+    "no": "No.90",
+    "date": "2026-12-22",
+    "label": "12.22",
+    "title": "美전문가 삼성 투자 직후 한미회담…트럼프 구독 동맹 인식(종합)",
+    "lead": "2026-12-22 기준 기사 31건과 커뮤니티·영상·블로그 40건을 5개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
+    "engine": "rule-based",
     "paragraphs": [
-      "오늘 트렌드 큐레이션의 핵심 흐름은 인공지능 기술의 산업 적용 확대와 부동산 시장의 개별 단지 신고가 경신입니다. IT 및 AI 분야에서는 피지컬 AI 상용화 지원과 세계 3대 AI 학회 논문 채택 등 기술 고도화가 이어졌고, 증권가는 로보어드바이저와 개인연금 서비스를 선보였습니다. 부동산 분야에서는 서울 주요 지역 아파트들이 최근 3년 신고가 거래를 기록한 반면, 내년 1월 서울 아파트 입주 물량이 반토막 나며 전세 대란 우려가 제기되었습니다.",
-      "경제·증시 분야에서는 한국투자증권이 개인연금 MP랩 서비스를 출시하고 미래에셋운용이 신한은행 퇴직연금 로보어드바이저 일임서비스를 제공하는 등 연금 및 자산관리 서비스가 확대되고 있습니다. IT·AI 분야에서는 정부가 피지컬 AI 상용화를 본격 지원하며 LG CNS가 관련 전문기업으로 선정된 점을 먼저 살펴봐야 합니다. 부동산·정책 분야에서는 영등포구와 노원구 등 서울 주요 아파트 단지들의 최근 3년 신고가 거래 내역과 내년 1월 입주 물량 감소를 확인해야 합니다. 사회·생활 분야에서는 대구시의 의료급여 진료비 예산 증액과 락앤락의 신제품 출시 소식이 주목됩니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 MAI부동산, AI, 저축 등이 있으며, 앱스토어 생산성 부문에서는 Meta Muse와 피클 등이 상위권을 차지했습니다. 또한 커뮤니티에서는 국회의원 연봉 인상과 2026 SBS 연기대상 대상 후보 4인 관련 소식이 관심을 모으고 있습니다."
+      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘美전문가 삼성 투자 직후 한미회담…트럼프 구독 동맹 인식(종합)’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘호랑이를 키웠다 中의 탄식… 세계 2위 스마트폰 생산국 된 인도’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련…’ 소식이 세 번째 축으로 잡혔습니다. 출처 23곳에서 모은 기사 31건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
+      "경제·증시에서는 ‘美전문가 삼성 투자 직후 한미회담…트럼프 구독…’ 소식이 가장 눈에 띄고, ‘비트맥스 앱튼 주식 317억원어치 취득…’도 함께 올라왔습니다. IT·AI는 ‘호랑이를 키웠다 中의 탄식… 세계 2위 스마트…’ 보도와 ‘AI 허용하는 시험과 금지하는 시험으로…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘배달 오토바이 막은 아파트, 추가 비용은 누가…’ 소식이 중심이고, ‘내년 1기 신도시 10만가구 재건축 길…’도 같이 볼 만합니다. 사회·생활에서는 ‘트럼프 1기 인사 전작권 전환, 이재명 정부에…’를 비롯해 ‘97년생 참모, 위기의 백악관 합류…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘트럼프’, ‘AI’, ‘게임’, ‘해법.’, ‘해커’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
+      "영상은 ‘Dont call it love’ — 조회 223,762회로 가장 앞섰습니다. ‘천천히 강렬하게 | 파트 3 예고편 | 넷…’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 피클: 나만의 AI 에이전트, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
     ],
     "highlights": [
       {
+        "label": "경제·증시",
+        "text": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261222003351071",
+        "source": "연합뉴스 정치"
+      },
+      {
         "label": "IT·AI",
-        "text": "정부가 피지컬 AI의 실험실 넘어 공장으로의 상용화를 내년부터 본격 지원합니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261221029000017",
-        "source": "연합뉴스 경제"
+        "text": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+        "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/",
+        "source": "조선일보"
       },
       {
         "label": "부동산·정책",
-        "text": "서울 아파트 입주 물량이 내년 1월 반토막 나며 전세 대란 우려가 제기됩니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12239019",
-        "source": "매일경제"
-      },
-      {
-        "label": "경제·증시",
-        "text": "한국투자증권이 연금저축 투자 일임 서비스인 개인연금 MP랩을 출시했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261221047900008",
-        "source": "연합뉴스 경제"
+        "text": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "url": "https://www.etnews.com/20261221000387",
+        "source": "전자신문"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261221048100003"
+        "title": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261222003351071"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "애피어, 세계 3대 AI 학회에 논문 3편 채택...AI 모델 합치고 검증하는 비용 낮춘다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12239034"
+        "title": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12239019"
+        "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261221000387"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "기름기는 쏙, 편의성은 쑥…락앤락, ‘하드앤라이트 오일락킹 티타늄’ 출시",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/business/12239032"
+        "title": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/us/2026/12/22/PGBHPOOMAVEIHMW7FNQZ3NID3E/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+        "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+        "url": "https://www.yna.co.kr/view/AKR20261221161300008"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
-        "body": "한국투자증권이 연금저축 투자 일임 서비스인 개인연금 MP랩을 출시하며 자산관리 서비스를 확대했습니다. 삼환기업은 건설현장 한파 대비를 위해 대표이사 현장점검을 실시했습니다. 소진공은 올해 소상공인 기술개발 참여 기업들의 성장을 발표했습니다.",
+        "title": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+        "body": "경제·증시에서는 ‘美전문가 삼성 투자 직후 한미회담…트럼프 구독 동맹 인식(종합)’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘비트맥스 앱튼 주식 317억원어치 취득…지분율 75%’, ‘비트맥스, 460억원 제3자배정 유상증자’도 함께 올라왔습니다. 연합뉴스 정치, 연합뉴스 경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "한투증권 개인연금 MP랩 서비스 내용 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+            "text": "美전문가 \"삼성 투자 직후 한미회담…트럼프 '구독 동맹' 인식\"(종합)",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261222003351071"
           },
           {
-            "text": "삼환기업 대표이사 현장점검 진행 상황 파악",
+            "text": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261221048100003"
+            "url": "https://www.yna.co.kr/view/AKR20261221161300008"
           },
           {
-            "text": "소진공 소상공인 기술개발 참여 성과 확인",
+            "text": "비트맥스, 460억원 제3자배정 유상증자",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261221018700030"
+            "url": "https://www.yna.co.kr/view/AKR20261221160700008"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
-        "body": "정부가 피지컬 AI의 상용화를 내년부터 본격 지원하며 LG CNS가 국내 최초로 가트너 선정 피지컬 AI 전문기업에 올랐습니다. 네이버는 AI를 활용해 K팝 아티스트 권리 침해 상품 16만건을 차단했습니다. 애피어는 세계 3대 AI 학회에 논문 3편을 채택시키며 모델 검증 비용을 낮추는 성과를 냈습니다.",
+        "title": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+        "body": "IT·AI에서는 ‘호랑이를 키웠다 中의 탄식… 세계 2위 스마트폰 생산국 된 인도’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘AI 허용하는 시험과 금지하는 시험으로 나눠야’, ‘토스트 알바생도 로봇의 선생님… 긍정 모드까지 배울 수 있을까’도 함께 올라왔습니다. 조선일보 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "정부의 피지컬 AI 상용화 지원 계획 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261221029000017"
+            "text": "“호랑이를 키웠다” 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/"
           },
           {
-            "text": "LG CNS 가트너 피지컬 AI 전문기업 선정 내용",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261221016500017"
+            "text": "“AI 허용하는 시험과 금지하는 시험으로 나눠야”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/22/F56QYUUIPBHLDK2MFPYVQR4SOQ/"
           },
           {
-            "text": "네이버의 AI 기반 권리 침해 상품 차단 실적",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12239027"
+            "text": "토스트 알바생도 로봇의 선생님… 긍정 모드까지 배울 수 있을까",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/18/7JPHHAHG4ZAR3KWULMPQYN4JFE/"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
-        "body": "내년 1월 서울 아파트 입주 물량이 반토막 나면서 전세 대란 우려가 제기되고 있습니다. 영등포구와 도봉구, 노원구 등 서울 주요 아파트 단지에서 최근 3년 신고가 거래가 속출했습니다. 압구정동 현대2차는 97억원에 거래되는 등 실거래가 신고가 사례가 이어졌습니다.",
+        "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "body": "부동산·정책에서는 ‘배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘내년 1기 신도시 10만가구 재건축 길 열린다’, ‘빠르면 내년 5월 GTX-A 전구간 뚫린다’도 함께 올라왔습니다. 전자신문, 매일경제 부동산 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "내년 1월 서울 아파트 입주 물량과 전세 상황",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12239019"
+            "text": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261221000387"
           },
           {
-            "text": "영등포구 및 도봉구 아파트 3년 신고가 거래 내역",
+            "text": "내년 1기 신도시 10만가구 재건축 길 열린다",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12238979"
+            "url": "https://www.mk.co.kr/news/realestate/12239590"
           },
           {
-            "text": "압구정동 현대2차 실거래가 거래 금액 확인",
+            "text": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12238969"
+            "url": "https://www.mk.co.kr/news/realestate/12239544"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "기름기는 쏙, 편의성은 쑥…락앤락, ‘하드앤라이트 오일락킹 티타늄’ 출시",
-        "body": "락앤락이 신제품 오일락킹 티타늄 쿡웨어 제품을 출시하며 주방용품 라인업을 강화했습니다. 대구시는 내년 의료급여 진료비 예산을 1조원 넘게 편성하며 24.4% 증액했습니다. 생활 속 편의성을 높인 제품과 복지 예산 확대가 눈길을 끕니다.",
+        "title": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+        "body": "사회·생활에서는 ‘트럼프 1기 인사 전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘97년생 참모, 위기의 백악관 합류… 온라인 여론전 앞장서나’, ‘장원영, 산타룩 필요없는 러블리 크리스마스 요정 [별별 사진집]’도 함께 올라왔습니다. 조선일보, 매일경제 등이 전한 소식입니다.",
         "points": [
           {
-            "text": "락앤락 신제품 티타늄 쿡웨어 특징 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/business/12239032"
+            "text": "트럼프 1기 인사 “전작권 전환, 이재명 정부에 대한 신뢰 문제 됐다”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/us/2026/12/22/PGBHPOOMAVEIHMW7FNQZ3NID3E/"
           },
           {
-            "text": "대구시 내년 의료급여 진료비 예산 증액 규모",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261221046200053"
+            "text": "97년생 참모, 위기의 백악관 합류… 온라인 여론전 앞장서나",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/us/2026/12/22/7NNXSL5PMZAEJNCO4Q3UY3IHNU/"
+          },
+          {
+            "text": "장원영, 산타룩 필요없는 러블리 크리스마스 요정 [별별 사진집]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/culture/12238904"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "title": "시국선언문도 Ai로 쓰길래 뭔가 했는데",
+        "body": "보배드림에서 ‘시국선언문도 Ai로 쓰길래 뭔가 했는데’ 글이 올라왔습니다. 보배드림에서도 비슷한 주제의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "시국선언문도 Ai로 쓰길래 뭔가 했는데",
+            "source": "보배드림",
+            "url": "https://www.bobaedream.co.kr/view?code=best&No=1057114&vdate="
+          },
+          {
+            "text": "Ai로 복붙한 시국선언문이 조롱당하자 분노한 윤어게인",
+            "source": "보배드림",
+            "url": "https://www.bobaedream.co.kr/view?code=best&No=1057110&vdate="
           }
         ]
       }
@@ -251,92 +274,92 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 8,
+      "count": 11,
       "items": [
         {
-          "title": "애피어, 세계 3대 AI 학회에 논문 3편 채택...AI 모델 합치고 검증하는 비용 낮춘다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12239034",
-          "kind": "news",
-          "time": "방금 전",
-          "hot": 80
-        },
-        {
-          "title": "“우리 모두 죽고 싶지 않아”…영화 ‘듄’ 티모테 샬라메도 AI 안전장치 촉구",
+          "title": "“AI 허용하는 시험과 금지하는 시험으로 나눠야”",
           "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/21/KANDHYE6UVDTLMVS5YXRBGBGCE/",
+          "url": "https://www.chosun.com/economy/weeklybiz/2026/12/22/F56QYUUIPBHLDK2MFPYVQR4SOQ/",
           "kind": "news",
-          "time": "4분 전",
+          "time": "1시간 전",
           "hot": 79
         },
         {
-          "title": "네이버, AI로 K팝 아티스트 권리 침해 상품 16만건 막았다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12239027",
+          "title": "토스트 알바생도 로봇의 선생님… 긍정 모드까지 배울 수 있을까",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/weeklybiz/2026/12/18/7JPHHAHG4ZAR3KWULMPQYN4JFE/",
           "kind": "news",
-          "time": "9분 전",
+          "time": "1시간 전",
           "hot": 78
         },
         {
-          "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261221029000017",
+          "title": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12239766",
           "kind": "news",
-          "time": "14분 전",
+          "time": "6시간 전",
+          "hot": 77
+        },
+        {
+          "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12239743",
+          "kind": "news",
+          "time": "6시간 전",
           "hot": 76
         },
         {
-          "title": "LG CNS, 가트너 선정 '피지컬 AI 전문기업'에…국내 최초",
+          "title": "고흥 오리농장서 'H5형 AI' 항원 검출…긴급 방역",
           "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261221016500017",
+          "url": "https://www.yna.co.kr/view/AKR20261221166900054",
           "kind": "news",
-          "time": "14분 전",
+          "time": "6시간 전",
           "hot": 75
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 9,
+      "count": 8,
       "items": [
         {
-          "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12239019",
+          "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261221000387",
           "kind": "news",
-          "time": "16분 전",
+          "time": "10시간 전",
           "hot": 72
         },
         {
-          "title": "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+          "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12238979",
+          "url": "https://www.mk.co.kr/news/realestate/12239590",
           "kind": "news",
-          "time": "59분 전",
+          "time": "10시간 전",
           "hot": 71
         },
         {
-          "title": "도봉구 창동 신창 49.77㎡ 4억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "title": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12238975",
+          "url": "https://www.mk.co.kr/news/realestate/12239544",
           "kind": "news",
-          "time": "59분 전",
+          "time": "10시간 전",
           "hot": 70
         },
         {
-          "title": "노원구 중계무지개 49.54㎡, 7억 4천만원 `최근 3년 신고가` [MAI부동산]",
+          "title": "서장훈, 450억 양재역 빌딩 이어 홍대 건물도 200억에 내놨다",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12238976",
+          "url": "https://www.mk.co.kr/news/realestate/12239483",
           "kind": "news",
-          "time": "59분 전",
+          "time": "10시간 전",
           "hot": 69
         },
         {
-          "title": "노원구 하계동 학여울청구 59.4㎡ 8억 4300만원… 최근 3년 신고가 [MAI부동산]",
+          "title": "대우건설, 올 정비사업 누적 수주 8조원 돌파…창사 이래 최대",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12238977",
+          "url": "https://www.mk.co.kr/news/realestate/12239431",
           "kind": "news",
-          "time": "59분 전",
+          "time": "11시간 전",
           "hot": 68
         }
       ]
@@ -348,51 +371,60 @@
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "title": "방배 아크로도 '미리내집'으로 … 신혼부부 반값 입주",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12239419",
+          "kind": "news",
+          "time": "11시간 전",
+          "hot": 66
+        }
+      ]
     },
     "webtoon": {
       "label": "웹툰·엔터",
       "count": 12,
       "items": [
         {
-          "title": "환생천마",
+          "title": "괴력 난신",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=822657",
+          "url": "https://comic.naver.com/webtoon/list?titleId=821597",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "절대검감",
+          "title": "절대회귀",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=796075",
+          "url": "https://comic.naver.com/webtoon/list?titleId=828715",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "귀촌리",
+          "title": "44교시 생존수업",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=822573",
+          "url": "https://comic.naver.com/webtoon/list?titleId=836848",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "계속 써도 돈이 쌓임",
+          "title": "회귀한 용병은 다 계획이 있다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=851687",
+          "url": "https://comic.naver.com/webtoon/list?titleId=832557",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         },
         {
-          "title": "파브르 in 사천당가",
+          "title": "양치기 마법사",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=833702",
+          "url": "https://comic.naver.com/webtoon/list?titleId=848349",
           "kind": "webtoon",
-          "time": "월요일",
+          "time": "화요일",
           "hot": 86
         }
       ]
