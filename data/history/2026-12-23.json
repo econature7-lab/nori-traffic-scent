@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-23",
+  "issue": {
+    "no": 92,
+    "label": "No.92 (12.23)",
+    "date": "2026-12-23"
+  },
+  "generated_at": "2026-12-23T02:32:56+09:00",
+  "brief": {
+    "no": "No.92",
+    "date": "2026-12-23",
+    "label": "12.23",
+    "weekday": "수",
+    "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 · 美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시 · 여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+    "lead": "IT·AI에서는 '美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '여야 국토위 간사, ‘국가인프라기본법안’ 발…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261222181000063",
+        "img": "https://img.yna.co.kr/photo/cms/2025/12/08/07/PCM20251208000007990_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/",
+        "img": "https://www.chosun.com/resizer/v2/MNSTQMBYME4TCZTBGA3TAOLBMI.jpg?auth=f97cd59345847f5f6a2e669edfdc9f2c7658694f60c9e7df9b6923a7855cf46a&smart=true&width=4000&height=2863"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12240665",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/22/rcv.NEWS1.NEWS1.20260930.2026-09-30T113940_1008134041_POLITICS_U_R.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합)",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261223000851061",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223000851061_04_i_P2.jpg"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222179000030",
+        "img": "https://img.yna.co.kr/photo/cms/2022/05/21/11/PCM20220521000111003_P2.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
+        "body": "연합뉴스 산업·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색 이어서 '섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함', '제논, 코스닥 신규 상장…24일 거래 개시'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261222181000063"
+          },
+          {
+            "text": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261222179000030"
+          },
+          {
+            "text": "제논, 코스닥 신규 상장…24일 거래 개시",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261222173700008"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+        "body": "조선일보·매일경제·연합뉴스 경제 등이 전한 IT·AI 흐름입니다. 美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시 이어서 '“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로', '고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/"
+          },
+          {
+            "text": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12240736"
+          },
+          {
+            "text": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261222176700030"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 여야 국토위 간사, ‘국가인프라기본법안’ 발의 이어서 'GS건설·포스코이앤씨, 필리핀 도로건설 수주', '제이알리츠 현 이사회 체제로 경영 정상화'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240665"
+          },
+          {
+            "text": "GS건설·포스코이앤씨, 필리핀 도로건설 수주",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240576"
+          },
+          {
+            "text": "제이알리츠 현 이사회 체제로 경영 정상화",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240575"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합)",
+        "body": "연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합) 이어서 '米半導体輸出規制法案可決、NY株に明暗', '\"하와이 우승 여행? 거절합니다\" 1600억에 자극 받았나? 400명이 '도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합)",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261223000851061"
+          },
+          {
+            "text": "米半導体輸出規制法案可決、NY株に明暗",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/jp/international-jp/2026/12/23/D7UBATO72BGPFLNQ5CG35PIKXA/"
+          },
+          {
+            "text": "\"하와이 우승 여행? 거절합니다\" 1600억에 자극 받았나? 400명이 떠났는데 혼자 남았다",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/23/G4ZDONRTHEYDGYRXGE3WCNJUMU/"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "중화역·방학역에 2140가구 … 공공개발 5년만에 본궤도",
+        "body": "매일경제 부동산에서 '중화역·방학역에 2140가구 … 공공개발 5년만에 본궤도' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "중화역·방학역에 2140가구 … 공공개발 5년만에 본궤도",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240573"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "'사찰과 10년 갈등' 해운대 재개발 한 고비 넘겨",
+        "body": "매일경제 부동산에서 ''사찰과 10년 갈등' 해운대 재개발 한 고비 넘겨' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "'사찰과 10년 갈등' 해운대 재개발 한 고비 넘겨",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240574"
+          },
+          {
+            "text": "역세권 민간분양 예정지와 공공임대 '맞교환'",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12240572"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 32,
+    "collected": 112,
+    "live_sources": 23,
+    "skipped_sources": 3,
+    "elapsed_sec": 50.2
+  },
+  "ranks": [
+    {
+      "k": "서천 지진",
+      "r": 520,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnr7hcl_jeUVLHtlgLIAgfYmDmqc1ROAokp9CCisRLPzsAxoh2cia5sw0KLQ8",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 235,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261201.676ce3287d844fc4836526233d6fb75f_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "자동차",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn57efJCVEytf5OKVSdwbQP_sMdziyn6th5wLxsDO2xr5uRw7O9_xUdPgEf48",
+      "src": "Google Trends"
+    },
+    {
+      "k": "엔터프라이즈 IT",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스 모음",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스&트렌드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "탄핵소추",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223000851061_04_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "서울대",
+      "r": 163,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "기술",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/cms/2025/12/08/07/PCM20251208000007990_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
