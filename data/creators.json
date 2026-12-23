@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-23T02:32:56+09:00",
+  "generated_at": "2026-12-23T10:15:26+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 92,
-    "label": "No.92 (12.23)",
+    "no": 93,
+    "label": "No.93 (12.23)",
     "date": "2026-12-23"
   },
   "schedule": {
@@ -20,7 +20,7 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "서천 지진",
+      "keyword": "공공기관 지방이전",
       "rise": 520,
       "source": "Google Trends",
       "url": ""
@@ -34,220 +34,220 @@
     },
     {
       "rank": 3,
-      "keyword": "자동차",
-      "rise": 200,
+      "keyword": "영화",
+      "rise": 164,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "엔터프라이즈 IT",
-      "rise": 177,
+      "keyword": "금감원",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 5,
-      "keyword": "뉴스 모음",
-      "rise": 177,
+      "keyword": "예고편",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 6,
-      "keyword": "뉴스&트렌드",
-      "rise": 177,
+      "keyword": "최근",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 7,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
+      "keyword": "3년",
+      "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "탄핵소추",
+      "keyword": "MAI부동산",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "서울대",
-      "rise": 163,
+      "keyword": "3대",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "기술",
+      "keyword": "잔류",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.92",
+    "no": "No.93",
     "date": "2026-12-23",
     "label": "12.23",
-    "title": "오늘의 트렌드픽 브리프 AI와 정책 중심 주요 동향",
-    "lead": "오늘 트렌드픽은 경제·증시, IT·AI, 부동산·정책, 사회·생활 전반의 주요 소식을 정리했습니다. 미국 반도체 수출 통제법 통과와 AI 기술 경쟁, 국내 정책과 사건들을 한눈에 파악할 수 있습니다.",
+    "title": "국책은행 서울 잔류와 수도권 아파트 신고가 흐름",
+    "lead": "오늘 트렌드픽은 산은 등 3대 국책은행의 서울 잔류와 수도권 주요 아파트 신고가 갱신 흐름을 중심으로 경제, IT, 부동산 분야의 주요 동향을 정리합니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘의 트렌드픽은 경제, IT·AI, 부동산, 사회 부문에서 발생한 핵심 이슈들을 다룹니다. 경제·증시 부문에서는 한화솔루션 압수수색과 섹타나인 개인정보 유출 확인, 제논의 코스닥 신규 상장 등이 주목받았습니다. IT·AI 부문은 미국 반도체 수출 통제법 통과와 오픈아이·앤트로픽의 고가 정책, SK하이닉스의 미국 실리콘밸리 AI 칩 테스트베드 구축 등이 맞물려 움직였습니다. 사회적으로는 충남 서천군 지진 발생과 함께 단국대 및 서울대 학생총회에서 대법원장 탄핵소추 규탄 결의안이 가결되는 등의 흐름이 나타났습니다.",
-      "경제·증시 분야에서는 경찰의 한화솔루션 압수수색과 섹타나인의 개인정보 유출 확인, 제논의 코스닥 상장을 먼저 살펴야 합니다. IT·AI 분야에서는 미국 반도체 수출 통제법 통과에 따른 뉴욕 증시의 반응과 오픈아이·앤트로픽의 1억 달러 고가 정책을 주목해야 합니다. 부동산·정책 분야에서는 중화역과 방학역의 공공개발 본궤도 진입과 공공기관 2차 이전 발표 D-1에 따른 세종 부동산 시장의 움직임을 확인해야 합니다. 사회·생활 분야에서는 충남 서천군에서 발생한 규모 3.6 지진과 대학가에서 진행된 대법원장 탄핵소추 규탄 결의안 가결 소식을 점검해야 합니다.",
-      "오늘 챙겨볼 실용 포인트로는 급상승 키워드로 꼽힌 서천 지진, AI, 자동차, 엔터프라이즈 IT, 뉴스 모음, 탄핵소추가 있습니다. 유튜브에서는 넷플릭스의 천천히 강렬하게 파트 3 예고편과 반지의 제왕 골룸사냥 예고편이 주목받았습니다. 앱스토어 생산성 부문에서는 피클: 나만의 AI 에이전트와 Meta Muse, 버드 등이 상위권을 기록했습니다."
+      "오늘 경제와 부동산 분야에서는 국책은행의 거취와 수도권 주택 시장의 움직임이 눈에 띕니다. 산은과 수은, 기은 등 3대 국책은행이 서울에 잔류하기로 한 가운데, 영등포구 대림동 신동아와 강동구 강일리버파크5단지 등에서 최근 3년 신고가 거래가 확인되었습니다. 이와 함께 정부는 이주종사자 전용 임대주택 공급과 이전수당 신설 방안을 발표하며 정책적 지원을 병행하고 있습니다.",
+      "경제·증시 분야에서는 2030년까지 모든 사업장의 사외적립 퇴직금 체불 방지 추진과 내년 공공기관 총인건비 3.9% 인상 소식을 먼저 확인해야 합니다. IT·AI 분야에서는 동양생명이 보험금 과소 지급으로 금감원 AI 검사에서 무더기 적발된 사례와 HSAD의 AI 디렉터스 크리에이티브 방향성을 살펴볼 필요가 있습니다. 부동산·정책 분야는 수도권 집주인들의 향후 1년간 추가 상승 기대감과 함께 영등포구 경남아너스빌의 신고가 거래를 눈여겨봐야 합니다. 사회·생활 분야에서는 셀트리온의 베그젤마가 유럽 베바시주맙 처방 2년 연속 1위를 기록한 성과가 주목됩니다.",
+      "실용 포인트로는 급상승 키워드로 떠오른 공공기관 지방이전과 AI, 금감원 관련 소식을 챙겨볼 수 있습니다. 유튜브 인기 영상으로는 넷플릭스의 천천히 강렬하게 파트 3 예고편과 소니픽쳐스코리아의 젤다의 전설 공식 예고편이 높은 조회수를 기록 중입니다. 앱스토어에서는 생산성 부문의 피클과 Meta Muse가 상위권을 차지하고 있으며, 상세한 내용은 각 분야별 뉴스를 통해 확인할 수 있습니다."
     ],
     "highlights": [
       {
+        "label": "경제·증시",
+        "text": "산은·수은·기은 등 3대 국책은행이 금감원 등과 함께 서울에 잔류하기로 결정되었습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261223051100001",
+        "source": "연합뉴스 경제"
+      },
+      {
         "label": "IT·AI",
-        "text": "미국 반도체 수출 통제법 통과로 뉴욕 증시의 희비가 엇갈렸습니다.",
-        "url": "https://www.mk.co.kr/news/world/12240736",
+        "text": "보험금을 과소 지급한 동양생명이 금감원 AI 검사를 통해 무더기로 적발되었습니다.",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/GJSWMMRZGRSDAZTBMY2DMNRRGM/",
         "source": "조선일보"
       },
       {
         "label": "부동산·정책",
-        "text": "중화역과 방학역에 2140가구가 공급되며 공공개발이 5년 만에 본궤도에 올랐습니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12240573",
+        "text": "영등포구 대림동 신동아 53.37㎡가 6억 2500만원으로 최근 3년 신고가를 기록했습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12240951",
         "source": "매일경제 부동산"
-      },
-      {
-        "label": "사회·생활",
-        "text": "충남 서천군 동쪽 9km 지역에서 규모 3.6의 지진이 발생했습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261223000851061",
-        "source": "더쿠"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261222181000063"
+        "title": "퇴직금 체불 막는다…2030년까지 모든 사업장 사외적립 추진",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261223051900530"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/"
+        "title": "AI 시대, 광고회사의 인재상이 달라진다…HSAD AI디렉터스가 제시하는 새로운 크리에이티브",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12239403"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+        "title": "“앞으로 1년간 더 오른다”…수도권 집주인 기대감, 근거 보니",
         "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12240665"
+        "url": "https://www.mk.co.kr/news/realestate/12241031"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합)",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261223000851061"
+        "title": "셀트리온 베그젤마, 유럽 베바시주맙 처방 2년 연속 1위",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261223049400017"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+        "title": "박홍근, 기획처 1주년 토론회…\"국민이 체감할 성과로 답하자\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261222179000030"
+        "url": "https://www.yna.co.kr/view/AKR20261223053800002"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
-        "body": "경찰이 중소기업 기술 탈취 의혹과 관련해 한화솔루션을 압수수색했습니다. 섹타나인에서는 개인정보 유출이 확인되어 주민번호와 카드번호 등이 포함된 것으로 나타났습니다. 제논은 코스닥에 신규 상장하며 24일부터 거래를 개시합니다.",
+        "title": "[속보] 산은·수은·기은 '3대 국책은행', 금감원 등 서울 잔류",
+        "body": "산은과 수은, 기은 등 3대 국책은행이 금감원 등과 함께 서울에 잔류합니다. 내년 공공기관 총인건비는 3.9% 인상되며 통폐합 직원에게는 최대 480만원의 수당이 지급됩니다. 또한 2030년까지 모든 사업장을 대상으로 사외적립 퇴직금 체불 방지가 추진됩니다.",
         "points": [
           {
-            "text": "한화솔루션 압수수색 내용 확인하기",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261222181000063"
+            "text": "국책은행의 서울 잔류 위치와 향후 계획 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261223051100001"
           },
           {
-            "text": "섹타나인 개인정보 유출 범위 파악",
+            "text": "공공기관 총인건비 인상률 및 수당 지급 조건 파악",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261222179000030"
+            "url": ""
           },
           {
-            "text": "제논 코스닥 신규 상장 일정 확인",
+            "text": "퇴직금 사외적립 의무화 추진 일정 점검",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261222173700008"
+            "url": "https://www.yna.co.kr/view/AKR20261223051900530"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
-        "body": "오픈AI와 앤트로픽이 최고 성능 이용을 위해 1억 달러를 요구하며 본색을 드러냈습니다. SK하이닉스는 미국 실리콘밸리에 AI 칩 테스트베드를 구축하며 연구개발에 나섰습니다. 고흥 육용오리 농장에서는 이번 겨울 들어 13번째로 고병원성 AI가 확진되었습니다.",
+        "title": "보험금 과소 지급한 동양생명, 금감원 AI 검사로 무더기 적발",
+        "body": "동양생명이 보험금을 과소 지급하여 금감원 AI 검사를 통해 무더기로 적발되었습니다. 한편 HSAD는 AI 디렉터스를 통해 새로운 크리에이티브 인재상을 제시했습니다. 컨트롤엠은 구글과 앤트로픽에 이어 엔비디아 인셉션에 선정되었습니다.",
         "points": [
           {
-            "text": "오픈AI와 앤트로픽 정책 확인하기",
+            "text": "동양생명의 금감원 AI 검사 적발 내용 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/GJSWMMRZGRSDAZTBMY2DMNRRGM/"
+          },
+          {
+            "text": "HSAD의 AI 시대 광고 인재상 변화 내용 파악",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12240736"
+            "url": "https://www.mk.co.kr/news/business/12239403"
           },
           {
-            "text": "SK하이닉스 테스트베드 구축 확인",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261222176900003"
-          },
-          {
-            "text": "고흥 고병원성 AI 확진 상황 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261222176700030"
+            "text": "컨트롤엠의 엔비디아 인셉션 선정 배경 점검",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12241019"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "중화역·방학역에 2140가구 … 공공개발 5년만에 본궤도",
-        "body": "중화역과 방학역에 2140가구 규모의 공공개발이 5년 만에 본궤도에 올랐습니다. 공공기관 2차 이전 발표를 하루 앞두고 세종 부동산 시장이 한은 기대감으로 들썩이고 있습니다. 역세권 민간분양 예정지와 공공임대의 맞교환 추진도 함께 발표되었습니다.",
+        "title": "영등포구 대림동 신동아 53.37㎡ 6억 2500만원… 최근 3년 신고가 [MAI부동산]",
+        "body": "영등포구 대림동 신동아 53.37㎡가 6억 2500만원에 거래되며 최근 3년 신고가를 기록했습니다. 강동구 강일리버파크5단지와 영등포구 경남아너스빌도 각각 신고가를 경신했습니다. 정부는 이주종사자 전용 임대주택 공급과 이전수당 신설 계획을 발표했습니다.",
         "points": [
           {
-            "text": "중화역·방학역 공공개발 계획 확인",
+            "text": "영등포구와 강동구 주요 아파트 신고가 거래가 확인",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12240573"
+            "url": "https://www.mk.co.kr/news/realestate/12240951"
           },
           {
-            "text": "세종 부동산 시장 동향 파악하기",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12240467"
+            "text": "정부의 이주종사자 전용 임대주택 공급 계획 점검",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261223053300001"
           },
           {
-            "text": "역세권 민간분양 공공임대 교환 확인",
+            "text": "수도권 집주인들의 향후 1년간 가격 상승 기대감 분석",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12240572"
+            "url": "https://www.mk.co.kr/news/realestate/12241031"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "단국대 학생총회, '조희대 탄핵소추 규탄' 결의안 가결(종합)",
-        "body": "단국대 학생총회에서 조희대 탄핵소추 규탄 결의안이 가결되었습니다. 서울대에서도 유사한 결의안이 가결되는 등 대학가에서 관련 논의가 이어지고 있습니다. 충남 서천군 지역에서는 규모 3.6의 지진이 발생해 주민들이 놀라움을 금치 못했습니다.",
+        "title": "셀트리온 베그젤마, 유럽 베바시주맙 처방 2년 연속 1위",
+        "body": "셀트리온의 베그젤마가 유럽 베바시주맙 시장에서 2년 연속 처방 1위를 기록했습니다. 시흥시는 내년 옥귀도에 천연기념물 저어새 인공 번식섬을 조성할 예정입니다. 두 소식은 각각 제약 바이오 성과와 지역 생태계 보호 측면에서 주목받고 있습니다.",
         "points": [
           {
-            "text": "대학가 학생총회 결의안 내용 확인",
+            "text": "셀트리온 베그젤마의 유럽 처방 순위 유지 성과 확인",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261223049400017"
+          },
+          {
+            "text": "시흥시 옥귀도 저어새 인공 번식섬 조성 계획 파악",
             "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261223000851061"
+            "url": "https://www.yna.co.kr/view/AKR20261223055400061"
           },
           {
-            "text": "서울대 학생총회 투표 결과 살피기",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4441807257"
-          },
-          {
-            "text": "서천군 지진 발생 규모 및 위치 점검",
-            "source": "더쿠",
-            "url": "https://theqoo.net/hot/4441798325"
+            "text": "관련 생태 보호 및 바이오 산업 동향 비교 점검",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261223049400017"
           }
         ]
       }
@@ -259,44 +259,44 @@
       "count": 10,
       "items": [
         {
-          "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/",
+          "title": "AI 시대, 광고회사의 인재상이 달라진다…HSAD AI디렉터스가 제시하는 새로운 크리에이티브",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12239403",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "14분 전",
           "hot": 80
         },
         {
-          "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+          "title": "컨트롤엠, 구글·앤트로픽 이어 엔비디아 ‘인셉션’ 선정",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12240736",
+          "url": "https://www.mk.co.kr/news/it/12241019",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "14분 전",
           "hot": 79
         },
         {
-          "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261222176700030",
+          "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261222171100017",
           "kind": "news",
-          "time": "7시간 전",
+          "time": "15분 전",
           "hot": 78
         },
         {
-          "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261222176900003",
+          "title": "보험금 과소 지급한 동양생명, 금감원 AI 검사로 무더기 적발",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/GJSWMMRZGRSDAZTBMY2DMNRRGM/",
           "kind": "news",
-          "time": "7시간 전",
-          "hot": 77
+          "time": "15분 전",
+          "hot": 76
         },
         {
-          "title": "AI 맞춤형 의료 등 보건의료 대표기술 30개 선정·육성",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261222060700530",
+          "title": "“AI 쓴 거 아냐?”…부정행위 의혹에 결국 재시험 치르는 美 수학경시대회",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12241017",
           "kind": "news",
-          "time": "8시간 전",
-          "hot": 76
+          "time": "17분 전",
+          "hot": 75
         }
       ]
     },
@@ -305,58 +305,74 @@
       "count": 8,
       "items": [
         {
-          "title": "여야 국토위 간사, ‘국가인프라기본법안’ 발의",
+          "title": "“앞으로 1년간 더 오른다”…수도권 집주인 기대감, 근거 보니",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240665",
+          "url": "https://www.mk.co.kr/news/realestate/12241031",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "6분 전",
           "hot": 72
         },
         {
-          "title": "GS건설·포스코이앤씨, 필리핀 도로건설 수주",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240576",
+          "title": "[속보] 정부 \"이주종사자 전용 임대주택 공급…이전수당 신설\"",
+          "source": "연합뉴스 정치",
+          "url": "https://www.yna.co.kr/view/AKR20261223053300001",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "11분 전",
           "hot": 71
         },
         {
-          "title": "제이알리츠 현 이사회 체제로 경영 정상화",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240575",
+          "title": "인천 내항 1·8부두 재개발 착공…\"문화관광 거점으로 육성\"",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261223047300065",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "13분 전",
           "hot": 70
         },
         {
-          "title": "'사찰과 10년 갈등' 해운대 재개발 한 고비 넘겨",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240574",
+          "title": "시흥4구역, 2천530세대 주거단지로…신촌역 인근에도 주택 공급",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261223037900004",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "14분 전",
           "hot": 69
         },
         {
-          "title": "역세권 민간분양 예정지와 공공임대 '맞교환'",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240572",
+          "title": "창원 마천산단, 국토부 노후 산단 재생사업 선정…180억 투입",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261223050100052",
           "kind": "news",
-          "time": "8시간 전",
+          "time": "18분 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
+      "count": 3,
       "items": [
         {
-          "title": "중화역·방학역에 2140가구 … 공공개발 5년만에 본궤도",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12240573",
+          "title": "무도키즈의 지금 당장 떠오르는 무한도전 대사 적고가기",
+          "source": "더쿠",
+          "url": "https://theqoo.net/hot/4441992375",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        },
+        {
+          "title": "보육원에는 기부한게 아니라는 김장훈",
+          "source": "보배드림",
+          "url": "https://www.bobaedream.co.kr/view?code=best&No=1057479&vdate=",
+          "kind": "post",
+          "time": "최근",
+          "hot": 63
+        },
+        {
+          "title": "울산 동구, 내년 통합돌봄에 방문 운동 서비스 추가",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20261223053500057",
           "kind": "news",
-          "time": "8시간 전",
-          "hot": 67
+          "time": "5분 전",
+          "hot": 62
         }
       ]
     },
