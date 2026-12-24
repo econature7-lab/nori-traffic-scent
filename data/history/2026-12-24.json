@@ -1,62 +1,62 @@
 {
   "date": "2026-12-24",
   "issue": {
-    "no": 95,
-    "label": "No.95 (12.24)",
+    "no": 96,
+    "label": "No.96 (12.24)",
     "date": "2026-12-24"
   },
-  "generated_at": "2026-12-24T04:20:55+09:00",
+  "generated_at": "2026-12-24T10:16:46+09:00",
   "brief": {
-    "no": "No.95",
+    "no": "No.96",
     "date": "2026-12-24",
     "label": "12.24",
     "weekday": "목",
-    "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한 · 한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로  · 일시적 2주택, 누구는 2년 누구는 3년… 비과세 기한 가르는",
-    "lead": "IT·AI에서는 '한국나노기술원, 국산 '8인치 에피소재' GaN…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '일시적 2주택, 누구는 2년 누구는 3년… …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영 · \"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대 · “숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 ",
+    "lead": "IT·AI에서는 '\"국내선 얼굴로, 해외선 모바일로\"…네이버페이,…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“숨만 쉬고 살아도 매달 100만원 넘게 나…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 8개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/us/2026/12/24/65R3MF6FNVF3DKWTDHAB437DB4/",
-        "img": "https://www.chosun.com/resizer/v2/OXKY6ZTMONPCPKSZMFASGVOJRU.jpg?auth=a118a96f67950ede2cc1ffe346ea5d4f462d90cc2574df60028fc52e43730767&smart=true&width=3846&height=2564"
+        "title": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261224047300061",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224047300061_01_i_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261220000088",
-        "img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.3b86b504e2bb474188d0ce7256320e35_P1.png"
+        "title": "\"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261224044800017",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224044800017_01_i_P2.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "일시적 2주택, 누구는 2년 누구는 3년… 비과세 기한 가르는 기준",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/weeklybiz/2026/12/24/NAPFVIMNVJBDBI4S2YKPHZWZRA/",
-        "img": "https://www.chosun.com/resizer/v2/PCRTEO3JDBFY5B2VBAIIFJWE5Q.png?auth=eecd4d60b36b6e141c0b479d6de929b47330ad11e579c61381c6def9ab82329b&smart=true&width=1200&height=675"
+        "title": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/society/12241963",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261101.PYH2026110103260001300_R.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "[159화] “조조 휘하엔 죄다 밥통과 술통뿐”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/culture-life/book/2026/12/24/L4HFX34MY5EADK5FKZBZNP5TDM/",
-        "img": "https://www.chosun.com/resizer/v2/4SQKE2BQ3JGV7HBFJ6TR4OGPVQ.png?auth=4fc1a86aed061f3e3e561efba9a2720370f2b8e128fe02ee78929e19cabc292a&smart=true&width=1996&height=1331"
+        "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261224051000001",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403530001300_P2.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의",
+        "title": "[經濟小史] 무역 질서의 '갑질' 시대",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261223186200002",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223186200002_01_i_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261223126000546",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223126000546_01_i_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 6,
+      "topics": 8,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들",
-        "body": "조선일보·연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. 현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들 이어서 '공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의', '[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회'도 함께 다뤄졌습니다.",
+        "title": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영 이어서 '[經濟小史] 무역 질서의 '갑질' 시대', '서울시 \"올해 3만1천188호 착공…성탄절까지 3만호 약속 지켜\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "현대차, ‘민주당 인맥’ 로비스트 고용… 새판 짜기 분주한 한국 기업들",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/international/us/2026/12/24/65R3MF6FNVF3DKWTDHAB437DB4/"
-          },
-          {
-            "text": "공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의",
+            "text": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261223186200002"
+            "url": "https://www.yna.co.kr/view/AKR20261224047300061"
           },
           {
-            "text": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12241763"
+            "text": "[經濟小史] 무역 질서의 '갑질' 시대",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261223126000546"
+          },
+          {
+            "text": "서울시 \"올해 3만1천188호 착공…성탄절까지 3만호 약속 지켜\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261223167300004"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
-        "body": "전자신문·조선일보·매일경제 등이 전한 IT·AI 흐름입니다. 한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증 이어서 '“AI 안 썼습니다”… 사람이 만들었다는 게 자랑이 된 시대', '회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스'도 함께 다뤄졌습니다.",
+        "title": "\"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대",
+        "body": "연합뉴스 산업·매일경제·전자신문 등이 전한 IT·AI 흐름입니다. \"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대 이어서 '美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승', '코스피, 美 반도체주 반등에 1% 상승 출발'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261220000088"
+            "text": "\"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261224044800017"
           },
           {
-            "text": "“AI 안 썼습니다”… 사람이 만들었다는 게 자랑이 된 시대",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/24/RWFVIOTN6VFUBCMCOJWY3GAKTU/"
-          },
-          {
-            "text": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
+            "text": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12241801"
+            "url": "https://www.mk.co.kr/news/stock/12241966"
+          },
+          {
+            "text": "코스피, 美 반도체주 반등에 1% 상승 출발",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261224000023"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "일시적 2주택, 누구는 2년 누구는 3년… 비과세 기한 가르는 기준",
-        "body": "조선일보·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 일시적 2주택, 누구는 2년 누구는 3년… 비과세 기한 가르는 기준 이어서 '李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검', '국방연구원 등 5곳 우선이전 추진 … 정부, 알짜 용지에 주택공급 검토'도 함께 다뤄졌습니다.",
+        "title": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어 이어서 '한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상서3개 부문 서울시장', '“4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "일시적 2주택, 누구는 2년 누구는 3년… 비과세 기한 가르는 기준",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/weeklybiz/2026/12/24/NAPFVIMNVJBDBI4S2YKPHZWZRA/"
-          },
-          {
-            "text": "李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261223172600001"
-          },
-          {
-            "text": "국방연구원 등 5곳 우선이전 추진 … 정부, 알짜 용지에 주택공급 검토",
+            "text": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12241510"
+            "url": "https://www.mk.co.kr/news/society/12241963"
+          },
+          {
+            "text": "한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상서3개 부문 서울시장 표창",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12241959"
+          },
+          {
+            "text": "“4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공급",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12241951"
           }
         ]
       },
@@ -137,23 +137,37 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "[159화] “조조 휘하엔 죄다 밥통과 술통뿐”",
-        "body": "조선일보 등이 전한 사회·생활 흐름입니다. [159화] “조조 휘하엔 죄다 밥통과 술통뿐” 이어서 '“국회 논리대로면 헌재도 마비된다”… 조희대의 190쪽 반박', '[굿모닝 멤버십] “이 광고는 사람이 만든 겁니다”'도 함께 다뤄졌습니다.",
+        "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
+        "body": "연합뉴스 정치·연합뉴스 사회·연합뉴스 산업 등이 전한 사회·생활 흐름입니다. 한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\" 이어서 '단국대병원, 상급종합병원 6회 연속 지정…충남 유일', '시흥시, 1천753개 농가에 기본형 공익직불금 11억원 지급'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[159화] “조조 휘하엔 죄다 밥통과 술통뿐”",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/culture-life/book/2026/12/24/L4HFX34MY5EADK5FKZBZNP5TDM/"
+            "text": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20261224051000001"
           },
           {
-            "text": "“국회 논리대로면 헌재도 마비된다”… 조희대의 190쪽 반박",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/premium/2026/12/24/LP7UYATES5EYFM4H2WMOVW22OM/"
+            "text": "단국대병원, 상급종합병원 6회 연속 지정…충남 유일",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261224052800063"
           },
           {
-            "text": "[굿모닝 멤버십] “이 광고는 사람이 만든 겁니다”",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/national/2026/12/24/RNFWGELWLRGDFHPJ27NBSAMRDM/"
+            "text": "시흥시, 1천753개 농가에 기본형 공익직불금 11억원 지급",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261224048800061"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "가정통신문부터 돌봄 신청까지 챙기는 AI 부모 비서…글로랑, 90억원 투자 유치",
+        "body": "벤처스퀘어에서 '가정통신문부터 돌봄 신청까지 챙기는 AI 부모 비서…글로랑, 90억원 투자 유치' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "가정통신문부터 돌봄 신청까지 챙기는 AI 부모 비서…글로랑, 90억원 투자 유치",
+            "source": "벤처스퀘어",
+            "url": "https://www.venturesquare.net/1139919/"
           }
         ]
       },
@@ -161,37 +175,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "청담아파트, 배달로봇 도입 부결…노조는 다른 단지 전선 확대(종합)",
-        "body": "연합뉴스 산업에서 '청담아파트, 배달로봇 도입 부결…노조는 다른 단지 전선 확대(종합)' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림",
+        "body": "매일경제 부동산에서 '고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "청담아파트, 배달로봇 도입 부결…노조는 다른 단지 전선 확대(종합)",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261223164351004"
-          },
-          {
-            "text": "\"내년 전국 집값 4년만에 하락…서울은 상저하고\"",
+            "text": "고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12241473"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "emoji": "🤖",
-        "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
-        "body": "매일경제에서 '피치, 반도체 호황에도 韓신용등급 'AA-' 유지' 글이 올라왔습니다. 전자신문에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12241777"
+            "url": "https://www.mk.co.kr/news/realestate/12241853"
           },
           {
-            "text": "韓 AI 경쟁력 美·中 이어 3위…'AI 주권' 확보 과제",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261223000493"
+            "text": "국방연구원 등 5곳 우선이전 추진 … 정부, 알짜 용지에 주택공급 검토",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12241510"
           }
         ]
       }
@@ -200,81 +195,81 @@
     "past": []
   },
   "stats": {
-    "sources": 30,
+    "sources": 35,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 25.1
+    "elapsed_sec": 40.6
   },
   "ranks": [
     {
+      "k": "넷플릭스",
+      "r": 240,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQTA56qWvbHiL7WZH6xr7IFlb1tUTAN7NlMQ0RHi0b50YD3huSiJLUtfCSCx8",
+      "src": "Google Trends"
+    },
+    {
       "k": "AI",
-      "r": 249,
+      "r": 206,
       "url": "",
-      "img": "https://www.chosun.com/resizer/v2/5YY2B7B3O5H3VCBC3ZQYV5TY4E.jpg?auth=bb1ef59dd535a9074493dc038bb5dff9ddd9fa49407fc41e61f1009f0ad9e5d5&smart=true&width=1938&height=1070",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218564_223226_2151.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "한국",
-      "r": 177,
-      "url": "",
-      "img": "https://www.chosun.com/resizer/v2/OXKY6ZTMONPCPKSZMFASGVOJRU.jpg?auth=a118a96f67950ede2cc1ffe346ea5d4f462d90cc2574df60028fc52e43730767&smart=true&width=3846&height=2564",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "집값",
-      "r": 177,
-      "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322560001300_P2.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "스타트업 가이드",
-      "r": 177,
-      "url": "",
-      "img": "",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "피치",
+      "k": "스토리",
       "r": 163,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P2.jpg",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/kakao-5.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "AA",
-      "r": 163,
+      "k": "지정",
+      "r": 148,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P2.jpg",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224040000004_01_i_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "유지",
-      "r": 163,
+      "k": "1월",
+      "r": 148,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P2.jpg",
+      "img": "https://img.yna.co.kr/photo/cms/2026/01/06/22/PCM20260106000122990_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "서울",
-      "r": 163,
+      "k": "반도체주",
+      "r": 148,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/24/20261224_01160123000001_S00.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261224.PYH2026122402170001300_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "국회",
-      "r": 163,
+      "k": "코스피",
+      "r": 148,
       "url": "",
-      "img": "https://image.bobaedream.co.kr/mobile/iphone/common/headTitle.png",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261224.PYH2026122402170001300_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "노동",
-      "r": 163,
+      "k": "예고편",
+      "r": 148,
       "url": "",
-      "img": "https://www.chosun.com/resizer/v2/C5BEVCFVB5GHXFSK23H7FZQOEY.png?auth=068aca021f58f3a04eb08d46e2909cbbea055425f49922a0ceea70a06bb5fcd3&smart=true&width=1920&height=1080",
+      "img": "https://i.ytimg.com/vi/SQiwn2MGL-w/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "넘어",
+      "r": 148,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218783_223527_3817.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "SLL",
+      "r": 148,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/gUmk37EoqFM/hqdefault.jpg",
       "src": "트렌드픽 수집"
     }
   ]
