@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-26",
+  "issue": {
+    "no": 100,
+    "label": "No.100 (12.26)",
+    "date": "2026-12-26"
+  },
+  "generated_at": "2026-12-26T02:14:28+09:00",
+  "brief": {
+    "no": "No.100",
+    "date": "2026-12-26",
+    "label": "12.26",
+    "weekday": "토",
+    "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연 · HRCap, AI 채용 엔진 美 특허 따냈다 · 강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+    "lead": "IT·AI에서는 'HRCap, AI 채용 엔진 美 특허 따냈다' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '강북 신축 분양권 가격 뚝 …'얼죽신' 열풍…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261225000155",
+        "img": ""
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12243072",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/25/news-p.v1.20261225.668d2aa38b774de8828a2490f450b91c_R.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12243041",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/26/20261226_01160102000001_S00.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MRSTAOJXHEYTONBUMQ3TIMBTMM/",
+        "img": "https://www.chosun.com/resizer/v2/MUYTIZBSME4TMMZVGZTGEYJSGM.png?auth=a42a7b36ffe2994bceaab7dd107a32dc6180f747dc8e565acbc6a41e9f852932&smart=true&width=650&height=358"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122304330003400_P2.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+        "body": "전자신문·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다 이어서 '與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"', '[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261225000155"
+          },
+          {
+            "text": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261225047800001"
+          },
+          {
+            "text": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261225043000002"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+        "body": "매일경제 등이 전한 IT·AI 흐름입니다. HRCap, AI 채용 엔진 美 특허 따냈다 이어서 '네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출', '“AI 무장해제 해야” 외쳤던 교황…성탄절에도 섬뜩한 경고'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "HRCap, AI 채용 엔진 美 특허 따냈다",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12243072"
+          },
+          {
+            "text": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12243067"
+          },
+          {
+            "text": "“AI 무장해제 해야” 외쳤던 교황…성탄절에도 섬뜩한 경고",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12243062"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나 이어서 '결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까', '‘고가주택 과세’ 비웃기라도 하듯…뉴욕 맨해튼 대저택, 1800억원에 팔'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243041"
+          },
+          {
+            "text": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12242935"
+          },
+          {
+            "text": "‘고가주택 과세’ 비웃기라도 하듯…뉴욕 맨해튼 대저택, 1800억원에 팔렸다",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/world/12242880"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. \"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언 이어서 ''공 15번 빼앗기고 드리블 성공 고작 1회' 그렇게 못한 날 2골 1도', 'フィンランド「撃墜の無人飛行体、ロシアのミサイルか」…NATO・EUが東部防衛強'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MRSTAOJXHEYTONBUMQ3TIMBTMM/"
+          },
+          {
+            "text": "'공 15번 빼앗기고 드리블 성공 고작 1회' 그렇게 못한 날 2골 1도움...음바페, 레알 시절 호날두마저",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-football/2026/12/26/GUYGCYLGMNQTAMTCGVRDQZBWGU/"
+          },
+          {
+            "text": "フィンランド「撃墜の無人飛行体、ロシアのミサイルか」…NATO・EUが東部防衛強化へ",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/jp/international-jp/2026/12/26/U2LEY7U3I5ADPJOPF7NIFN5H4I/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "23억 소형 vs 32억 국평…반포124 청약 눈치싸움",
+        "body": "매일경제 부동산에서 '23억 소형 vs 32억 국평…반포124 청약 눈치싸움' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "23억 소형 vs 32억 국평…반포124 청약 눈치싸움",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12242789"
+          },
+          {
+            "text": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12242785"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI",
+        "body": "매일경제에서 '반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/it/12243073"
+          },
+          {
+            "text": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218872"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 32,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 32.8
+  },
+  "ranks": [
+    {
+      "k": "AI",
+      "r": 278,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/25/news-p.v1.20261225.49a8325e209e4d48bc59fadbdb0d76ac_R.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "사회",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "유출",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/SQiwn2MGL-w/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "시가총액",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGM1ts9H0wVWu47dxQcGJzU5fA9eFTOanbVfJEsk-zB4GyoyO5JF0R6dH--pw",
+      "src": "Google Trends"
+    },
+    {
+      "k": "어쩌나",
+      "r": 148,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GZQTCODDGFSTSYTDMQYDKMRSMY.jpg?auth=4cfc6fb530eec5c3fbc4881157d649eaebe28240a95d0594a96327fdeaf28d14&smart=true&width=530&height=517",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "여행자",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "세관신고",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "86만명",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "추정",
+      "r": 148,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}

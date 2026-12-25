@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-25T10:15:25+09:00",
+  "generated_at": "2026-12-26T02:14:28+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 99,
-    "label": "No.99 (12.25)",
-    "date": "2026-12-25"
+    "no": 100,
+    "label": "No.100 (12.26)",
+    "date": "2026-12-26"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,234 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "배당",
-      "rise": 920,
-      "source": "Google Trends",
+      "keyword": "AI",
+      "rise": 278,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "운세",
-      "rise": 320,
-      "source": "Google Trends",
+      "keyword": "사회",
+      "rise": 177,
+      "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "AI",
-      "rise": 264,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 4,
-      "keyword": "뉴스&트렌드",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "뉴스콘텐츠",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "SLL",
+      "keyword": "유출",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
+      "rank": 4,
+      "keyword": "예고편",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 5,
+      "keyword": "시가총액",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "어쩌나",
+      "rise": 148,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
       "rank": 7,
-      "keyword": "상승률",
+      "keyword": "여행자",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 8,
-      "keyword": "트럼프",
+      "keyword": "세관신고",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "모델",
+      "keyword": "86만명",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "예고편",
+      "keyword": "추정",
       "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.99",
-    "date": "2026-12-25",
-    "label": "12.25",
-    "title": "연말 경제·기술 변화와 주거·사회 현안 브리프",
-    "lead": "오늘 트렌드픽은 월가 전망과 AI 경쟁 등 경제·IT 흐름부터 전셋값 상승, 층간소음 갈등 같은 주거·사회 이슈까지 주요 변화를 짚어봅니다. 급상승 키워드와 앱 순위도 함께 확인하세요.",
+    "no": "No.100",
+    "date": "2026-12-26",
+    "label": "12.26",
+    "title": "코스피 주저앉고 잇단 해킹 피해 발생한 오늘의 경제 IT 이슈",
+    "lead": "오늘 코스피가 5000주저앉은 가운데 국민연금이 한도 축소 결단을 내렸으며, 여행자 세관신고 웹과 네이버클라우드 등에서 개인정보 유출 추정 사고가 잇따라 발생했습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 경제·증시와 IT·AI 분야에서는 다양한 지표와 기술 경쟁 소식이 동시에 주목받았습니다. 월가의 코스피 전망 변화와 함께 올해 달러 가치 상승률이 눈길을 끌었고, 오픈AI의 미공개 모델 공개 등 기업들의 내부 AI 경쟁이 수면 위로 드러났습니다. 직장 내 사수들의 입지와 금융지주의 AI 보안 강화 움직임도 함께 확인됩니다.",
-      "경제·증시 분야에서는 올해 달러화가 4년 만에 최대 상승률을 기록할 것인지와 사이버보험료 인상 추이를 살펴봐야 합니다. IT·AI 분야에서는 오픈AI의 미공개 모델 7종 성능 공개와 트럼프 대통령의 대중 반도체 수출통제법 서부 방침 등을 먼저 확인하는 것이 좋습니다. 부동산·정책 분야에서는 세종 전셋값 상승률과 주택연금 변화 내용을 점검해야 하며, 사회·생활 분야에서는 수시 등록 포기자 규모와 명품 소비 대신 금을 찾는 흐름을 주목할 필요가 있습니다.",
-      "오늘 실용 포인트로는 급상승 키워드로 떠오른 배당, 운세, AI, 뉴스콘텐츠, SLL, 상승률, 트럼프를 챙겨볼 수 있습니다. 앱스토어 생산성 부문에서는 Meta Muse와 피클, 버드가 상위권을 기록 중이며 유튜브에서는 공식 예고편과 음악 콘텐츠가 인기를 끌고 있습니다. 커뮤니티의 층간소음 및 주거 관련 글들도 눈여겨볼 대목입니다."
+      "오늘 코스피가 주저앉고 108조 원을 날린 국민연금이 한도 축소 결단을 내렸으며, 여당은 세종 이전 반발과 관련해 한도 및 노사 문제를 언급했습니다. 한편 관세청 여행자 세관신고 웹이 해킹되어 86만 명의 이름과 여권번호가 유출된 것으로 추정되며, 네이버클라우드의 공공기관용 서비스에서도 해킹으로 고객사 관리자 정보가 유출되었습니다. IT 및 AI 분야에서는 HRCap이 AI 채용 엔진 미국 특허를 취득했고, 아마존은 600억 원을 들인 알트먼 영화 배급을 포기했습니다.",
+      "경제·증시 분야에서는 5000주저앉은 코스피 상황과 국민연금의 한도 축소 결단, 그리고 관세청 여행자 세관신고 웹 해킹에 따른 86만 명의 개인정보 유출 추정 사실을 먼저 확인해야 합니다. IT·AI 분야에서는 네이버클라우드 공공기관용 서비스 해킹에 따른 고객사 관리자 정보 유출과 HRCap의 AI 채용 엔진 미국 특허 취득 소식을 살펴볼 필요가 있습니다. 부동산·정책 분야에서는 강북 신축 분양권 가격 하락과 반포124 청약의 눈치싸움 양상, 그리고 금천구와 동대문구의 최근 3년 신고가 거래를 점검해야 합니다. 사회·생활 분야에서는 기안84의 조언 관련 논란과 레알 시절 호날두를 넘어선 음바페의 득점 페이스, 그리고 핀란드 동부防衛 강화 뉴스를 확인해야 합니다.",
+      "오늘 챙겨볼 실용 포인트로는 AI, 사회, 유출, 예고편, 시가총액, 어쩌나, 여행자, 세관신고 등의 급상승 키워드가 있습니다. 유튜브 인기 영상으로는 소니픽쳐스코리아의 젤다의 전설 공식 예고편과 랄로의 올라갈게요 등이 주목받고 있습니다. 앱스토어 생산성 부문에서는 1위 Meta Muse, 2위 피클: 나만의 AI 에이전트, 3위 버드: AI 얼리버드가 상위권을 차지하고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "올해 달러가 4년 만에 최대 상승률을 기록할 것으로 전망되는 가운데 사이버보험료도 올랐습니다.",
-        "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+        "text": "관세청 여행자 세관신고 웹 해킹으로 86만 명의 개인정보가 유출된 것으로 추정됩니다.",
+        "url": "https://www.etnews.com/20261225000155",
         "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "오픈AI가 미공개 모델 7종의 성능을 공개하며 내부 AI 경쟁이 본격화되고 있습니다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
-        "source": "AI타임스"
+        "text": "네이버클라우드 공공기관용 서비스가 해킹되어 고객사 관리자 정보가 유출되었습니다.",
+        "url": "https://www.mk.co.kr/news/it/12243067",
+        "source": "매일경제"
       },
       {
         "label": "부동산·정책",
-        "text": "내년 입주 물량이 없는 세종시의 전셋값 상승률이 전국 최고를 기록했습니다.",
-        "url": "https://www.etnews.com/20261225000014",
-        "source": "전자신문"
+        "text": "강북 신축 분양권 가격이 떨어지며 얼죽신 열풍이 꺼지는지 주목되고 있습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12243041",
+        "source": "매일경제 부동산"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12242729"
+        "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261225000155"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=218861"
+        "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12243072"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261225000014"
+        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12243041"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "명품백 좋아하던 아내, 차라리 금 산다…배짱 장사의 대가는 ‘-525조원’",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12242736"
+        "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MRSTAOJXHEYTONBUMQ3TIMBTMM/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+        "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261223125300051"
+        "url": "https://www.yna.co.kr/view/AKR20261225047800001"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
-        "body": "외국계 증권사들의 내년 코스피 전망에 관심이 쏠린 가운데 올해 달러화는 4년 만에 최대 상승률을 앞두고 있습니다. 해킹 위험 증가로 기업들의 사이버보험료도 작년 연간 수준을 넘어섰습니다. 연말을 맞아 지인 선물 대신 나를 위한 소비를 늘리는 경향도 나타나고 있습니다.",
+        "title": "5000주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+        "body": "코스피가 주저앉은 가운데 108조 원을 날린 국민연금이 한도 축소 결단을 내렸습니다. 또한 여당은 세종 이전 반발 한은 노사에 질의를 던졌으며, 원달러 환율은 1,334.1원으로 마감되었습니다.",
         "points": [
           {
-            "text": "달러 가치 상승률과 환율 변동 추이 확인",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261225016900009"
+            "text": "국민연금의 한도축소 결단 배경 확인하기",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261225000155"
           },
           {
-            "text": "사이버보험료 인상에 따른 기업 대응 파악",
+            "text": "원달러 환율 1,334.1원 보합세 점검하기",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261224157700002"
+            "url": "https://www.yna.co.kr/view/AKR20261225043000002"
           },
           {
-            "text": "디저트 유행 주기 및 연말 소비 패턴 변화 점검",
+            "text": "여당의 한은 노사 관련 발언 내용 파악하기",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261224149600030"
+            "url": "https://www.yna.co.kr/view/AKR20261225047800001"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
-        "body": "오픈AI가 미공개 모델 7종의 성능을 공개하며 기술 경쟁이 치열해지고 있습니다. 직장 내에서는 AI 활용으로 인해 사수들의 입지가 좁아지는 현상이 나타나고 있으며, 4대 금융지주도 포용금융과 AI 보안 강화를 내년 조직개편 화두로 삼았습니다. 트럼프 대통령은 대중 반도체 수출통제법에 거부권을 행사하지 않고 서명할 예정입니다.",
+        "title": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
+        "body": "네이버클라우드의 공공기관용 서비스가 해킹되어 고객사 관리자 정보가 유출되었습니다. 이와 함께 HRCap은 AI 채용 엔진 미국 특허를 취득했고, 오픈AI는 첫 AI 기기 오프라인 판매를 준비하고 있습니다.",
         "points": [
           {
-            "text": "오픈AI 미공개 모델 7종의 주요 성능 파악",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218861"
-          },
-          {
-            "text": "직장 내 AI 도입에 따른 역할 변화 점검",
+            "text": "네이버클라우드 공공기관 서비스 해킹 피해 범위 확인하기",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12242721"
+            "url": "https://www.mk.co.kr/news/it/12243067"
           },
           {
-            "text": "반도체 수출통제법 관련 트럼프 대통령 입장 확인",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261225000008"
+            "text": "HRCap의 AI 채용 엔진 미국 특허 내용 살펴보기",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12243072"
+          },
+          {
+            "text": "오픈AI의 첫 AI 기기 오프라인 판매 동향 점검하기",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218871"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고",
-        "body": "세종시는 내년 입주 물량이 없는 상태에서 수요가 몰리며 전셋값 상승률이 전국 최고를 기록했습니다. 새해부터는 노후 지방 거주자를 위한 주택연금 제도가 개편되며 보금자리론의 성과급 페널티도 줄어듭니다. 서울 아파트 매매수급은 수요와 공급이 동등한 수준에 근접했습니다.",
+        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "body": "강북 신축 분양권 가격이 떨어지며 얼죽신 열풍이 꺼지는지 관심을 모으고 있습니다. 반포124는 23억 소형과 32억 국평 사이에서 청약 눈치싸움이 벌어지고 있으며, 금천구와 동대문구에서는 신고가 거래가 포착되었습니다.",
         "points": [
           {
-            "text": "세종시 및 지방 주요 지역 전세 시장 동향 파악",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261225000014"
+            "text": "강북 신축 분양권 가격 하락세와 얼죽신 열풍 확인하기",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243041"
           },
           {
-            "text": "새롭게 바뀌는 주택연금 제도 내용 확인",
+            "text": "반포124 청약 눈치싸움 분양가 조건 살펴보기",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/economy/12242412"
+            "url": "https://www.mk.co.kr/news/realestate/12242789"
           },
           {
-            "text": "보금자리론 페널티 완화 정책 내용 점검",
+            "text": "금천구 및 동대문구 최근 3년 신고가 거래 확인하기",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12242571"
+            "url": "https://www.mk.co.kr/news/realestate/12242765"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "명품백 좋아하던 아내, 차라리 금 산다…배짱 장사의 대가는 ‘-525조원’",
-        "body": "소비자들의 선호가 명품에서 금으로 이동하는 등 경제적 불확실성에 따른 소비 성향 변화가 나타나고 있습니다. 대학 입시에서는 SKY 합격 후에도 수시 등록을 포기하는 사례가 역대급 규모로 발생했습니다. 주거 환경과 층간소음 문제 등 일상 속 갈등도 커뮤니티에서 주요 화제로 다뤄지고 있습니다.",
+        "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+        "body": "기안84의 조언 관련 내용이 보도되었으며, 음바페는 레알 시절 호날두를 넘어선 득점 페이스를 기록했습니다. 핀란드 동부에서는 격추된 무인飞行体와 관련해 NATO와 EU가 동부 방위를 강화하고 있습니다.",
         "points": [
           {
-            "text": "명품 대신 금을 선호하는 소비 트렌드 변화 확인",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12242736"
+            "text": "기안84의 발언 관련 사회적 반응 확인하기",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MRSTAOJXHEYTONBUMQ3TIMBTMM/"
           },
           {
-            "text": "역대급 규모를 기록한 수시 등록 포기 현상 파악",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12242735"
+            "text": "음바페의 득점 페이스와 경기 기록 살펴보기",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-football/2026/12/26/GUYGCYLGMNQTAMTCGVRDQZBWGU/"
           },
           {
-            "text": "공동주택 거주 시 발생하는 층간소음 갈등 내용 점검",
-            "source": "네이트판",
-            "url": "https://pann.nate.com/talk/375789928"
+            "text": "핀란드 무인기 격추 및 NATO 동부防衛 강화 동향 점검하기",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/jp/international-jp/2026/12/26/U2LEY7U3I5ADPJOPF7NIFN5H4I/"
           }
         ]
       }
@@ -256,92 +256,92 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 11,
+      "count": 10,
       "items": [
         {
-          "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+          "title": "반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/it/12243073",
           "kind": "news",
-          "time": "29분 전",
+          "time": "4시간 전",
           "hot": 80
         },
         {
-          "title": "“AI 보다 모르는 선배한테 왜 물어봐요”…직장서 설 자리 잃은 ‘사수’들",
+          "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12242721",
+          "url": "https://www.mk.co.kr/news/economy/12243072",
           "kind": "news",
-          "time": "54분 전",
+          "time": "4시간 전",
           "hot": 79
         },
         {
-          "title": "달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
+          "title": "“AI 무장해제 해야” 외쳤던 교황…성탄절에도 섬뜩한 경고",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12243062",
           "kind": "news",
-          "time": "1시간 전",
-          "hot": 78
-        },
-        {
-          "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
-          "kind": "news",
-          "time": "1시간 전",
+          "time": "6시간 전",
           "hot": 77
         },
         {
-          "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261224174600002",
+          "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
           "kind": "news",
-          "time": "2시간 전",
+          "time": "7시간 전",
           "hot": 76
+        },
+        {
+          "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+          "kind": "news",
+          "time": "7시간 전",
+          "hot": 75
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 10,
+      "count": 8,
       "items": [
         {
-          "title": "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261225000014",
+          "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12243041",
           "kind": "news",
-          "time": "36분 전",
+          "time": "8시간 전",
           "hot": 72
         },
         {
-          "title": "울산시, 내년 농기계 임대료 기준액보다 15% 인하 추진",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261224116700057",
+          "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12242935",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "9시간 전",
           "hot": 71
         },
         {
-          "title": "“트리 하나 세우려면 땅값만 6억6000만원”…크리스마스에 7만명 몰리는 ‘이 동네’",
+          "title": "‘고가주택 과세’ 비웃기라도 하듯…뉴욕 맨해튼 대저택, 1800억원에 팔렸다",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12242714",
+          "url": "https://www.mk.co.kr/news/world/12242880",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "10시간 전",
           "hot": 70
         },
         {
-          "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+          "title": "“고베는 오사카도 교토도 아니다…인구 줄어도 100년 번영” [JAPAN CLOSER]",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/world/12242799",
           "kind": "news",
-          "time": "4시간 전",
+          "time": "11시간 전",
           "hot": 69
         },
         {
-          "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+          "title": "23억 소형 vs 32억 국평…반포124 청약 눈치싸움",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/economy/12242412",
+          "url": "https://www.mk.co.kr/news/realestate/12242789",
           "kind": "news",
-          "time": "5시간 전",
+          "time": "12시간 전",
           "hot": 68
         }
       ]
@@ -353,60 +353,51 @@
     },
     "apptech": {
       "label": "앱테크·핫딜",
-      "count": 1,
-      "items": [
-        {
-          "title": "부쩍 침침해진 눈 건강 ‘루테인 지아잔틴’, 3개월분 1만원대 특가",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/startup_story/2026/03/24/T5BADN7AVJDU3MWJHCMSKTMWIY/",
-          "kind": "news",
-          "time": "9분 전",
-          "hot": 60
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "webtoon": {
       "label": "웹툰·엔터",
       "count": 13,
       "items": [
         {
-          "title": "광마회귀",
+          "title": "절대군림",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=776601",
+          "url": "https://comic.naver.com/webtoon/list?titleId=832677",
           "kind": "webtoon",
-          "time": "금요일",
+          "time": "토요일",
           "hot": 86
         },
         {
-          "title": "나 혼자 만렙 뉴비",
+          "title": "마도전생기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=773797",
+          "url": "https://comic.naver.com/webtoon/list?titleId=807777",
           "kind": "webtoon",
-          "time": "금요일",
+          "time": "토요일",
           "hot": 86
         },
         {
-          "title": "상남자",
+          "title": "킬러 배드로",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=751168",
+          "url": "https://comic.naver.com/webtoon/list?titleId=816798",
           "kind": "webtoon",
-          "time": "금요일",
+          "time": "토요일",
           "hot": 86
         },
         {
-          "title": "나 혼자 탑에서 농사",
+          "title": "대기업 탈출일지",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=808389",
+          "url": "https://comic.naver.com/webtoon/list?titleId=855719",
           "kind": "webtoon",
-          "time": "금요일",
+          "time": "토요일",
           "hot": 86
         },
         {
-          "title": "악당들의 후원자가 되었다",
+          "title": "나태 공자, 노력 천재 되다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=844063",
+          "url": "https://comic.naver.com/webtoon/list?titleId=772853",
           "kind": "webtoon",
-          "time": "금요일",
+          "time": "토요일",
           "hot": 86
         }
       ]
