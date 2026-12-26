@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-27",
+  "issue": {
+    "no": 102,
+    "label": "No.102 (12.27)",
+    "date": "2026-12-27"
+  },
+  "generated_at": "2026-12-27T01:19:13+09:00",
+  "brief": {
+    "no": "No.102",
+    "date": "2026-12-27",
+    "label": "12.27",
+    "weekday": "일",
+    "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, · “요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수 · “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 ",
+    "lead": "IT·AI에서는 '“요거이 로봇 수술입네까?”…北 의사들 러 대학…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“비싸게 분양하더니 이렇게 밖에 못 짓나요?…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12243363",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.298f80fc111a4ff89df03a07be445c21_R.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12243369",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.e22e9906dd8c4d80b0fbb8efa15150c5_R.jpeg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12243191",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261223.266259b016304145997e29bfc6dc49c0_R.png"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/baseball/2026/12/27/MEZDGYRUGE2TCYJZGRSDINJSG4/",
+        "img": "https://image.chosun.com/thumb_meta.png"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/world/12243297",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.163de9f6a46a4366bc1d4ac93936432d_R.jpeg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
+        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. [속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’ 이어서 '“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나', '예보 노조, 공공기관 지방이전 관련 공개토론회 요청'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12243363"
+          },
+          {
+            "text": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12243297"
+          },
+          {
+            "text": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261226044200002"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
+        "body": "매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. “요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수 이어서 '젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"', '4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12243369"
+          },
+          {
+            "text": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218890"
+          },
+          {
+            "text": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218889"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니 이어서 '구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신', '영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 '도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243191"
+          },
+          {
+            "text": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243185"
+          },
+          {
+            "text": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243186"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. ‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네 이어서 '\"대만 사람도 할 수 있다!\" 한국 비하 논란 후 WBC 낙마했는데…ML', ''조회수 3000만 폭발' 섹시한 대학생 치어리더…알고 보니 '미스 캘리'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/baseball/2026/12/27/MEZDGYRUGE2TCYJZGRSDINJSG4/"
+          },
+          {
+            "text": "\"대만 사람도 할 수 있다!\" 한국 비하 논란 후 WBC 낙마했는데…ML 성공적 데뷔, 대만의 자랑으로 우뚝",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/MY4WMZRRHE2GENRUMRRDSNTGGY/"
+          },
+          {
+            "text": "'조회수 3000만 폭발' 섹시한 대학생 치어리더…알고 보니 '미스 캘리포니아'",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/sports_general/2026/12/27/MU3WKMRTGFRTKY3DGQ2DEMDBMY/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243183"
+          },
+          {
+            "text": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243184"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+        "body": "AI타임스에서 '텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218891"
+          },
+          {
+            "text": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218888"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 31,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 31.3
+  },
+  "ranks": [
+    {
+      "k": "토트넘 대 본머스",
+      "r": 840,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStucE27H2jfF5AcENO8qAACkitH-JnoVqMdX8rc_ihxTo81UKLJ0cDKRr9MFw",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 249,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218891_223686_5132.png",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "최근",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "3년",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 177,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "사회",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "죽음",
+      "r": 168,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnYD-_o1cFwdk6150fGHpUHG4oE08n7YYvvpZl-1N1jxNN9VRFAMEy0SeOMMk",
+      "src": "Google Trends"
+    },
+    {
+      "k": "공공기관",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122304390001300_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "예고편",
+      "r": 163,
+      "url": "",
+      "img": "https://i.ytimg.com/vi/SQiwn2MGL-w/hqdefault.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "거래",
+      "r": 163,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    }
+  ]
+}
