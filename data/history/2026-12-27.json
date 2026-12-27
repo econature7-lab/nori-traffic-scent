@@ -1,58 +1,58 @@
 {
   "date": "2026-12-27",
   "issue": {
-    "no": 102,
-    "label": "No.102 (12.27)",
+    "no": 103,
+    "label": "No.103 (12.27)",
     "date": "2026-12-27"
   },
-  "generated_at": "2026-12-27T01:19:13+09:00",
+  "generated_at": "2026-12-27T10:15:03+09:00",
   "brief": {
-    "no": "No.102",
+    "no": "No.103",
     "date": "2026-12-27",
     "label": "12.27",
     "weekday": "일",
-    "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, · “요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수 · “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 ",
-    "lead": "IT·AI에서는 '“요거이 로봇 수술입네까?”…北 의사들 러 대학…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“비싸게 분양하더니 이렇게 밖에 못 짓나요?…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "title": "코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리  · [딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털 · 부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+    "lead": "IT·AI에서는 '[딥테크 스케일업, KST가 뛴다] “AI로 세…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '부동산 상위 1% 되려면 34억원 필요… 1…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12243363",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.298f80fc111a4ff89df03a07be445c21_R.jpg"
+        "title": "코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리 인상 우려 완화”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/money/2026/12/27/CV5SCNIUNNDNFCHBOQUU5KXAOQ/",
+        "img": "https://www.chosun.com/resizer/v2/MEZDOOJYGA2DKNZQME3WGNTFHE.jpg?auth=b3286d4ed062140c8f8ae1d9e1eb6e60d6a3e2622b611e76e8f85a21cb4b7351&smart=true&width=5000&height=3333"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12243369",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.e22e9906dd8c4d80b0fbb8efa15150c5_R.jpeg"
+        "title": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261223000136",
+        "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.d50efc78400f4f30969bda615978fd34_P2.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12243191",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261223.266259b016304145997e29bfc6dc49c0_R.png"
+        "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/economy_general/2026/12/27/GZQTSYZWGE2TIZRQGY3TIYTCGE/",
+        "img": "https://www.chosun.com/resizer/v2/MJQWEMBTMQ2GMYZRMU3TIYRXG4.jpg?auth=98dfe801a16d145d3bcca7041666f511250f6948545219763c756aef8c0784b8&smart=true&width=3795&height=2530"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/baseball/2026/12/27/MEZDGYRUGE2TCYJZGRSDINJSG4/",
-        "img": "https://image.chosun.com/thumb_meta.png"
+        "title": "천안 등 충남 8곳 한파주의보 해제…보령도서에 대설주의보 유지",
+        "source": "연합뉴스 사회",
+        "url": "https://www.yna.co.kr/view/AKR20261227020500527",
+        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12243297",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.163de9f6a46a4366bc1d4ac93936432d_R.jpeg"
+        "title": "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261227000028",
+        "img": "https://img.etnews.com/news/article/2026/12/27/news-p.v1.20261227.2c0a743da5544ddb93e35228585f4695_P1.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
-        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. [속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’ 이어서 '“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나', '예보 노조, 공공기관 지방이전 관련 공개토론회 요청'도 함께 다뤄졌습니다.",
+        "title": "코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리 인상 우려 완화”",
+        "body": "조선일보·전자신문·매일경제 등이 전한 경제·증시 흐름입니다. 코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리 인상 우려 완화” 이어서 ''4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다', '“오늘 점심은 토스트?”…알바생 덕에 이삭토스트 매출 72% 뛰며 역주행'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12243363"
+            "text": "코스피 1월 강세 조건은?...“美 빅테크 부채 부담, 금리 인상 우려 완화”",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/money/2026/12/27/CV5SCNIUNNDNFCHBOQUU5KXAOQ/"
           },
           {
-            "text": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/world/12243297"
+            "text": "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261227000028"
           },
           {
-            "text": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261226044200002"
+            "text": "“오늘 점심은 토스트?”…알바생 덕에 이삭토스트 매출 72% 뛰며 역주행",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/business/12243458"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
-        "body": "매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. “요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수 이어서 '젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"', '4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용'도 함께 다뤄졌습니다.",
+        "title": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+        "body": "전자신문·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. [딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준 이어서 '삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시', 'LG전자, B2B 전용 AI홈 설루션 'LG 씽큐 프로' 글로벌로 확대'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "“요거이 로봇 수술입네까?”…北 의사들 러 대학병원서 연수",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/society/12243369"
+            "text": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261223000136"
           },
           {
-            "text": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218890"
+            "text": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261227015300003"
           },
           {
-            "text": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218889"
+            "text": "LG전자, B2B 전용 AI홈 설루션 'LG 씽큐 프로' 글로벌로 확대",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261227016500003"
           }
         ]
       },
@@ -113,18 +113,61 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
+        "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+        "body": "조선일보·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. 부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑ 이어서 '송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리', '인천 주택 매매가 다시 하락…전월세는 상승세'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/economy_general/2026/12/27/GZQTSYZWGE2TIZRQGY3TIYTCGE/"
+          },
+          {
+            "text": "송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227016100004"
+          },
+          {
+            "text": "인천 주택 매매가 다시 하락…전월세는 상승세",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227010600065"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "천안 등 충남 8곳 한파주의보 해제…보령도서에 대설주의보 유지",
+        "body": "연합뉴스 사회 등이 전한 사회·생활 흐름입니다. 천안 등 충남 8곳 한파주의보 해제…보령도서에 대설주의보 유지 이어서 '진안 등 전북 3곳 한파주의보 해제', '인천 연평도.우도·백령도.대청도에 대설주의보'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "천안 등 충남 8곳 한파주의보 해제…보령도서에 대설주의보 유지",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261227020500527"
+          },
+          {
+            "text": "진안 등 전북 3곳 한파주의보 해제",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261227020400527"
+          },
+          {
+            "text": "인천 연평도.우도·백령도.대청도에 대설주의보",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261227020300527"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
         "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
-        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니 이어서 '구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신', '영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 '도 함께 다뤄졌습니다.",
+        "body": "매일경제 부동산에서 '“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
             "text": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
             "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12243191"
-          },
-          {
-            "text": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12243185"
           },
           {
             "text": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
@@ -134,64 +177,21 @@
         ]
       },
       {
-        "key": "사회·생활",
-        "label": "사회·생활",
-        "emoji": "📰",
-        "title": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
-        "body": "조선일보 등이 전한 사회·생활 흐름입니다. ‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네 이어서 '\"대만 사람도 할 수 있다!\" 한국 비하 논란 후 WBC 낙마했는데…ML', ''조회수 3000만 폭발' 섹시한 대학생 치어리더…알고 보니 '미스 캘리'도 함께 다뤄졌습니다.",
-        "points": [
-          {
-            "text": "‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속 저하…FA 됐지만 홀대 처지 안타깝네",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/baseball/2026/12/27/MEZDGYRUGE2TCYJZGRSDINJSG4/"
-          },
-          {
-            "text": "\"대만 사람도 할 수 있다!\" 한국 비하 논란 후 WBC 낙마했는데…ML 성공적 데뷔, 대만의 자랑으로 우뚝",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/MY4WMZRRHE2GENRUMRRDSNTGGY/"
-          },
-          {
-            "text": "'조회수 3000만 폭발' 섹시한 대학생 치어리더…알고 보니 '미스 캘리포니아'",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/sports_general/2026/12/27/MU3WKMRTGFRTKY3DGQ2DEMDBMY/"
-          }
-        ]
-      },
-      {
-        "key": "estate",
-        "label": "부동산·경매",
-        "emoji": "🏢",
-        "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
-        "body": "매일경제 부동산에서 '성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12243183"
-          },
-          {
-            "text": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12243184"
-          }
-        ]
-      },
-      {
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
-        "body": "AI타임스에서 '텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+        "body": "AI타임스에서 '싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라' 글이 올라왔습니다. 매일경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+            "text": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218891"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218896"
           },
           {
-            "text": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218888"
+            "text": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12243454"
           }
         ]
       }
@@ -200,78 +200,78 @@
     "past": []
   },
   "stats": {
-    "sources": 31,
+    "sources": 34,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 31.3
+    "elapsed_sec": 29.6
   },
   "ranks": [
     {
-      "k": "토트넘 대 본머스",
-      "r": 840,
+      "k": "부동산",
+      "r": 360,
       "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStucE27H2jfF5AcENO8qAACkitH-JnoVqMdX8rc_ihxTo81UKLJ0cDKRr9MFw",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyw7Kjpl1jFKYiw22L9qp1zA1vcqQxIJNHJEfvwnIyq6mMw9eXux9eJb-PQDk",
       "src": "Google Trends"
+    },
+    {
+      "k": "해제",
+      "r": 249,
+      "url": "",
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "src": "트렌드픽 수집"
     },
     {
       "k": "AI",
-      "r": 249,
+      "r": 235,
       "url": "",
-      "img": "https://cdn.aitimes.com/news/photo/202612/218891_223686_5132.png",
+      "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.d50efc78400f4f30969bda615978fd34_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "최근",
-      "r": 177,
+      "k": "kia 타이거즈",
+      "r": 200,
       "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "3년",
-      "r": 177,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "MAI부동산",
-      "r": 177,
-      "url": "",
-      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "사회",
-      "r": 177,
-      "url": "",
-      "img": "",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "죽음",
-      "r": 168,
-      "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnYD-_o1cFwdk6150fGHpUHG4oE08n7YYvvpZl-1N1jxNN9VRFAMEy0SeOMMk",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q",
       "src": "Google Trends"
     },
     {
-      "k": "공공기관",
-      "r": 163,
+      "k": "이재명",
+      "r": 200,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122304390001300_P2.jpg",
+      "img": "",
+      "src": "Google Trends"
+    },
+    {
+      "k": "한파주의보",
+      "r": 192,
+      "url": "",
+      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "예고편",
+      "k": "매출",
       "r": 163,
       "url": "",
-      "img": "https://i.ytimg.com/vi/SQiwn2MGL-w/hqdefault.jpg",
+      "img": "https://img.etnews.com/news/article/2026/12/27/news-p.v1.20261227.2c0a743da5544ddb93e35228585f4695_P1.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "시스템",
+      "r": 163,
+      "url": "",
+      "img": "https://img.etnews.com/news/article/2026/11/25/news-p.v1.20261125.88f6f3535e614c18b9857800348bffbc_P1.png",
       "src": "트렌드픽 수집"
     },
     {
       "k": "거래",
+      "r": 163,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "최근",
       "r": 163,
       "url": "",
       "img": "https://static.mk.co.kr/facebook_mknews.jpg",
