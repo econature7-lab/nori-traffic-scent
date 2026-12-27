@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-28",
+  "issue": {
+    "no": 104,
+    "label": "No.104 (12.28)",
+    "date": "2026-12-28"
+  },
+  "generated_at": "2026-12-28T01:57:56+09:00",
+  "brief": {
+    "no": "No.104",
+    "date": "2026-12-28",
+    "label": "12.28",
+    "weekday": "월",
+    "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의 · 클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자 · 부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새",
+    "lead": "IT·AI에서는 '클로드, 하네스 스스로 고쳐 성능 향상...AI…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '부동산 상위 1%는 34억 vs 중간은 1억…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261227061700002",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122317880001300_P2.jpg"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+        "img": "https://cdn.aitimes.com/news/photo/202612/218905_223709_4010.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12243809",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/27/rcv.YNA.20261227.PYH2026122705130001300_R.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "우크라이나, 자국산 미사일로 첫 러시아 타격",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2026/12/28/GNRGGZJWGFQTSMZRMZSTKMDDGU/",
+        "img": "https://www.chosun.com/resizer/v2/GA4TONJYGNQWKMRUGEZDGZDCHE.gif?auth=110428abdfa429114d240c324b9f22d8ced8b295c849c2738d63f139cc38ea2d&smart=true&width=800&height=450"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261227039151053",
+        "img": "https://img.yna.co.kr/photo/cms/2022/05/26/31/PCM20220526000031990_P2.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 6,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+        "body": "연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의 이어서 '근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)', '[연합뉴스 이 시각 헤드라인]'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227061700002"
+          },
+          {
+            "text": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227039151053"
+          },
+          {
+            "text": "[연합뉴스 이 시각 헤드라인]",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227038300011"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+        "body": "AI타임스·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공 이어서 '가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"', '삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218905"
+          },
+          {
+            "text": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218904"
+          },
+          {
+            "text": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261227055200001"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+        "body": "매일경제·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. 부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’ 이어서 '李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"', '고금리·中 부동산 침체에 세계 실질 집값 4년째 하락'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12243809"
+          },
+          {
+            "text": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261227055000001"
+          },
+          {
+            "text": "고금리·中 부동산 침체에 세계 실질 집값 4년째 하락",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12243783"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "우크라이나, 자국산 미사일로 첫 러시아 타격",
+        "body": "조선일보·연합뉴스 사회 등이 전한 사회·생활 흐름입니다. 우크라이나, 자국산 미사일로 첫 러시아 타격 이어서 '경기 연천에 대설주의보', ''손흥민이 10년 걸렸는데...' 홀란은 5년도 안 걸렸다! 무려 184'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "우크라이나, 자국산 미사일로 첫 러시아 타격",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2026/12/28/GNRGGZJWGFQTSMZRMZSTKMDDGU/"
+          },
+          {
+            "text": "경기 연천에 대설주의보",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20261228001100527"
+          },
+          {
+            "text": "'손흥민이 10년 걸렸는데...' 홀란은 5년도 안 걸렸다! 무려 184경기 덜 뛰고 SON 추월→PL 역대",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/world-football/2026/12/28/MI4GEOJQGZQTMZRYMNSTMYTFG4/"
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "李대통령 “집값 경착륙해도 정부 개입 안 할 것…망국적 부동산투기 반드시 청산”",
+        "body": "매일경제 부동산에서 '李대통령 “집값 경착륙해도 정부 개입 안 할 것…망국적 부동산투기 반드시 청산”' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "李대통령 “집값 경착륙해도 정부 개입 안 할 것…망국적 부동산투기 반드시 청산”",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243770"
+          },
+          {
+            "text": "[부동산 손자병법] 강남은 지금 '증여의 시간'… 집값 20억 빠졌다면 세금 10억 줄어",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12243635"
+          }
+        ]
+      },
+      {
+        "key": "ai",
+        "label": "AI·부업",
+        "emoji": "🤖",
+        "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+        "body": "AI타임스에서 'EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218903"
+          },
+          {
+            "text": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218901"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 33,
+    "collected": 112,
+    "live_sources": 23,
+    "skipped_sources": 3,
+    "elapsed_sec": 50.2
+  },
+  "ranks": [
+    {
+      "k": "맨유 대 노팅엄 포레스트",
+      "r": 440,
+      "url": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wYkp4JJcwsj_WdtrTMPpl_5iRTg-hBMs__meh9SaG8dDVjDukapsVmMIo_o",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 278,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218905_223709_4010.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "지원",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227038200053_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "모델",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.aitimes.com/news/photo/202612/218903_223704_4125.jpeg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "대통령",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227055000001_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "집값",
+      "r": 163,
+      "url": "",
+      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227055000001_01_i_P2.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "시대",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/Security-Token.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "주앙 페드루",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY",
+      "src": "Google Trends"
+    },
+    {
+      "k": "제니",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKY-ant2HXabwh7bNCPf1h-0RFZuu01JLcAxVP85fTKIaEhXkRO6tVG1_f0",
+      "src": "Google Trends"
+    },
+    {
+      "k": "청담동",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToTssAd5cUryWX_N5rHu7ecwvVAsOHVuWmB_4fDhxzeTrq48hweqz3Qdjq2t4",
+      "src": "Google Trends"
+    }
+  ]
+}
