@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-31",
+  "issue": {
+    "no": 114,
+    "label": "No.114 (12.31)",
+    "date": "2026-12-31"
+  },
+  "generated_at": "2026-12-31T02:39:55+09:00",
+  "brief": {
+    "no": "No.114",
+    "date": "2026-12-31",
+    "label": "12.31",
+    "weekday": "목",
+    "title": "왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까 · AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러 · 국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주",
+    "lead": "IT·AI에서는 'AI 안경 쓰고 공무원 필기시험?…서울시 “앞으…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '국토장관 \"최단기 착공모델 적극 활용해 3기…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
+    "picks": [
+      {
+        "rank": 1,
+        "label": "경제·증시",
+        "title": "왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/baseball/2026/12/31/GJSWINJRGAZGCOJVG5SDAZJSGA/",
+        "img": "https://www.chosun.com/resizer/v2/G5RTSMTCGM3WEYLCGZRDOZLEGI.jpg?auth=94334530bebea85cfef8cb46136ded03d5d464a6cf22948b3772eb6cd07d896c&smart=true&width=650&height=827"
+      },
+      {
+        "rank": 2,
+        "label": "IT·AI",
+        "title": "AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12246499",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/30/rcv.YNA.20261207.PYH2026120703970005300_R.jpg"
+      },
+      {
+        "rank": 3,
+        "label": "부동산·정책",
+        "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230170400003",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230170400003_01_i_P2.jpg"
+      },
+      {
+        "rank": 4,
+        "label": "사회·생활",
+        "title": "'40억 대위변제 공방' 이상민, 논란 언급 없이 대상 유재석 호명 [순간포착]",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GZSTGODGMNSDMYZRGRRWKNRTGU/",
+        "img": "https://www.chosun.com/resizer/v2/GJTDKYTBMJQTAOJWGU2TMMLFGI.png?auth=ef8a00ef7a8cd576bbba9de53eb31388c12a91de28ecaaa90219096c6c340e12&smart=true&width=650&height=362"
+      },
+      {
+        "rank": 5,
+        "label": "경제·증시",
+        "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230180200008_01_i_P2.jpg"
+      }
+    ],
+    "metrics": {
+      "topics": 7,
+      "news": 32,
+      "items": 104
+    },
+    "sections": [
+      {
+        "key": "경제·증시",
+        "label": "경제·증시",
+        "emoji": "📰",
+        "title": "왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까",
+        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까 이어서 '맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정', '초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "왕옌청이 오타니랑 맞붙는다고? 현실적으로 한화 차출 가능할까",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/sports/baseball/2026/12/31/GJSWINJRGAZGCOJVG5SDAZJSGA/"
+          },
+          {
+            "text": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230180200008"
+          },
+          {
+            "text": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230175600530"
+          }
+        ]
+      },
+      {
+        "key": "IT·AI",
+        "label": "IT·AI",
+        "emoji": "📰",
+        "title": "AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요”",
+        "body": "매일경제·AI타임스 등이 전한 IT·AI 흐름입니다. AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요” 이어서 '“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니', 'AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요”",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/society/12246499"
+          },
+          {
+            "text": "“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12246436"
+          },
+          {
+            "text": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219007"
+          }
+        ]
+      },
+      {
+        "key": "부동산·정책",
+        "label": "부동산·정책",
+        "emoji": "📰",
+        "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+        "body": "연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. 국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\" 이어서 '중흥그룹 오너 3세 정정길', '국내1호 영구임대 하계5단지 재건축'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230170400003"
+          },
+          {
+            "text": "중흥그룹 오너 3세 정정길",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12246240"
+          },
+          {
+            "text": "국내1호 영구임대 하계5단지 재건축",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12246239"
+          }
+        ]
+      },
+      {
+        "key": "사회·생활",
+        "label": "사회·생활",
+        "emoji": "📰",
+        "title": "'40억 대위변제 공방' 이상민, 논란 언급 없이 대상 유재석 호명 [순간포착]",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. '40억 대위변제 공방' 이상민, 논란 언급 없이 대상 유재석 호명 [순간포착] 이어서 'ベスティのヘヨン＆ダヘ、芸能大賞プレゼンター出席に感激', '베스티 혜연-다혜,’연예대상 시상자 참석 감격’ [O! STAR 숏폼]'도 함께 다뤄졌습니다.",
+        "points": [
+          {
+            "text": "'40억 대위변제 공방' 이상민, 논란 언급 없이 대상 유재석 호명 [순간포착]",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GZSTGODGMNSDMYZRGRRWKNRTGU/"
+          },
+          {
+            "text": "ベスティのヘヨン＆ダヘ、芸能大賞プレゼンター出席に感激",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/31/MDRMJIEZK5A5HAN63ONJ3SDGEY/"
+          },
+          {
+            "text": "베스티 혜연-다혜,’연예대상 시상자 참석 감격’ [O! STAR 숏폼]",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MI4TKYZVMZSDENJTMFSWGZJUG4/"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "민원이 X 같았던 키즈카페의 경고문",
+        "body": "보배드림에서 '민원이 X 같았던 키즈카페의 경고문' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "민원이 X 같았던 키즈카페의 경고문",
+            "source": "보배드림",
+            "url": "https://www.bobaedream.co.kr/view?code=best&No=1059357&vdate="
+          }
+        ]
+      },
+      {
+        "key": "estate",
+        "label": "부동산·경매",
+        "emoji": "🏢",
+        "title": "국토부 \"아파트·상가 별개로 재건축 가능\"",
+        "body": "매일경제 부동산에서 '국토부 \"아파트·상가 별개로 재건축 가능\"' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "points": [
+          {
+            "text": "국토부 \"아파트·상가 별개로 재건축 가능\"",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12246238"
+          },
+          {
+            "text": "우리 동네 공공주택 공급…착공·청약까지 한눈에",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12246236"
+          }
+        ]
+      }
+    ],
+    "engine": "rule-based",
+    "past": []
+  },
+  "stats": {
+    "sources": 31,
+    "collected": 112,
+    "live_sources": 25,
+    "skipped_sources": 1,
+    "elapsed_sec": 32.9
+  },
+  "ranks": [
+    {
+      "k": "새해 전야",
+      "r": 920,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwaHkU6h9kQzDMpnnyg2aVFOTPK_rcHaQkTCvmyWoQY56vAtQhPet36odF_64",
+      "src": "Google Trends"
+    },
+    {
+      "k": "AI",
+      "r": 235,
+      "url": "",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/30/rcv.YNA.20261207.PYH2026120703970005300_R.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "대상",
+      "r": 177,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GJTDKYTBMJQTAOJWGU2TMMLFGI.png?auth=ef8a00ef7a8cd576bbba9de53eb31388c12a91de28ecaaa90219096c6c340e12&smart=true&width=650&height=362",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "1원",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스 모음",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스&트렌드",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "뉴스콘텐츠",
+      "r": 177,
+      "url": "",
+      "img": "",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "유재석",
+      "r": 163,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GJTDKYTBMJQTAOJWGU2TMMLFGI.png?auth=ef8a00ef7a8cd576bbba9de53eb31388c12a91de28ecaaa90219096c6c340e12&smart=true&width=650&height=362",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "스타트업",
+      "r": 163,
+      "url": "",
+      "img": "https://cdn.byline.network/wp-content/uploads/2026/12/2026-startup.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "올리브영",
+      "r": 160,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJGuHrhSVsEgiDtBqQzYGLf9S8IxLZfxQ43cqOPvqJXmOlU5Kw2vMnGOPAi6U",
+      "src": "Google Trends"
+    }
+  ]
+}
