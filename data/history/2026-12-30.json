@@ -1,62 +1,62 @@
 {
   "date": "2026-12-30",
   "issue": {
-    "no": 111,
-    "label": "No.111 (12.30)",
+    "no": 112,
+    "label": "No.112 (12.30)",
     "date": "2026-12-30"
   },
-  "generated_at": "2026-12-30T02:56:47+09:00",
+  "generated_at": "2026-12-30T10:15:55+09:00",
   "brief": {
-    "no": "No.111",
+    "no": "No.112",
     "date": "2026-12-30",
     "label": "12.30",
     "weekday": "수",
-    "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치  · [2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대 · 광주 상가 건물 4층 노래방서 불…인명피해 없어",
-    "lead": "IT·AI에서는 '[2027 신년기획] 경제규모 韓 절반인데 시총…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '광주 상가 건물 4층 노래방서 불…인명피해 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "가계 예대금리차 석 달 만에 다시 확대 · 안랩, 로봇 전용 보안 솔루션 출시 · “이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, ",
+    "lead": "IT·AI에서는 '안랩, 로봇 전용 보안 솔루션 출시' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“이 동네 집값 얼마야?”…올해 가장 많이 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
+        "title": "가계 예대금리차 석 달 만에 다시 확대",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12245601",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.72cc1360a7e9466a911f7040e2b52158_R.jpg"
+        "url": "https://www.mk.co.kr/news/economy/12245823",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/30/rcv.YNA.20261118.PYH2026111814850001300_R.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12245604",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.01deefb0388f48139122ad709d42482e_R.jpg"
+        "title": "안랩, 로봇 전용 보안 솔루션 출시",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/",
+        "img": "https://www.chosun.com/resizer/v2/GRSGCMJQGY3GENJUHE3WINDFGI.jpg?auth=3f12e10f96ea87a36eaaa88e08ff577af97337e41a2e6ff688df3c7e044ff7f7&smart=true&width=1379&height=776"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "광주 상가 건물 4층 노래방서 불…인명피해 없어",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261229183000054",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122919020005400_P2.jpg"
+        "title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
+        "source": "매일경제 부동산",
+        "url": "https://www.mk.co.kr/news/realestate/12245812",
+        "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20251117.046c29b319b24cf0acd767b0f217fe6b_R.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합)",
-        "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20261230001851065",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122918980006500_P2.jpg"
+        "title": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/",
+        "img": "https://www.chosun.com/resizer/v2/MEZTIMZUGRRTQM3CHA3GGZBVGY.jpg?auth=e00c025e0f033048170a1be85522b6c44ca2b34d439f809d33afd9c4d76e62ed&smart=true&width=1290&height=690"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261229174400003",
-        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229174400003_01_i_P2.jpg"
+        "title": "[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20261230027900030",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230027900030_01_i_P2.jpg"
       }
     ],
     "metrics": {
-      "topics": 6,
+      "topics": 7,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
-        "body": "매일경제·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. [2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에 이어서 ''876가구 공급' 서울 미아16구역 도심복합사업 무산', '대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치'도 함께 다뤄졌습니다.",
+        "title": "가계 예대금리차 석 달 만에 다시 확대",
+        "body": "매일경제·연합뉴스 산업 등이 전한 경제·증시 흐름입니다. 가계 예대금리차 석 달 만에 다시 확대 이어서 '[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"', '[MK시그널] 전동공구 기업 스탠리 블랙 & 데커, 매수신호 발생'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[2027 신년기획] “배당 더 못 늘립니까”...기관 눈치 보는 대만 기업들, 순익 절반 주주에",
+            "text": "가계 예대금리차 석 달 만에 다시 확대",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12245601"
+            "url": "https://www.mk.co.kr/news/economy/12245823"
           },
           {
-            "text": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261229174400003"
+            "text": "[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261230027900030"
           },
           {
-            "text": "대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261229169800053"
+            "text": "[MK시그널] 전동공구 기업 스탠리 블랙 & 데커, 매수신호 발생",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/stock/12245822"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
-        "body": "매일경제·전자신문 등이 전한 IT·AI 흐름입니다. [2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다 이어서 '[2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가', '한국인이 AI로 만든 건담 게임…건물 파괴도 구현'도 함께 다뤄졌습니다.",
+        "title": "안랩, 로봇 전용 보안 솔루션 출시",
+        "body": "조선일보·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 안랩, 로봇 전용 보안 솔루션 출시 이어서 '호남 반도체산단 토지이용계획안 공개…생산시설 224만평', '병무청, 내년 산업지원인력 6천300명 배정…AI·방산 분야 확대'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12245604"
+            "text": "안랩, 로봇 전용 보안 솔루션 출시",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/"
           },
           {
-            "text": "[2027 신년기획] TSMC 빼도 AI 생태계 탄탄...‘춘구’ 개미가 하락장 방어",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12245594"
+            "text": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261230051400054"
           },
           {
-            "text": "한국인이 AI로 만든 건담 게임…건물 파괴도 구현",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261229000369"
+            "text": "병무청, 내년 산업지원인력 6천300명 배정…AI·방산 분야 확대",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261230055900504"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "광주 상가 건물 4층 노래방서 불…인명피해 없어",
-        "body": "연합뉴스 사회·매일경제 부동산·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. 광주 상가 건물 4층 노래방서 불…인명피해 없어 이어서 '원룸도 서울 원룸은 다릅니다…한 달새 25% 뛴 중랑구, 월세 ‘87만원', '분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다'도 함께 다뤄졌습니다.",
+        "title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
+        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’ 이어서 '중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고', '서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최근'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "광주 상가 건물 4층 노래방서 불…인명피해 없어",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261229183000054"
-          },
-          {
-            "text": "원룸도 서울 원룸은 다릅니다…한 달새 25% 뛴 중랑구, 월세 ‘87만원’",
+            "text": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12245429"
+            "url": "https://www.mk.co.kr/news/realestate/12245812"
           },
           {
-            "text": "분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261229163700001"
+            "text": "중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12245714"
+          },
+          {
+            "text": "서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12245718"
           }
         ]
       },
@@ -137,23 +137,37 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합)",
-        "body": "연합뉴스 정치·조선일보 등이 전한 사회·생활 흐름입니다. 인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합) 이어서 'ミニスカのゴルフウエアで美脚…迫田さおりにファン「心臓止まるかと」', '트럼프 “러시아·우크라이나 새해 휴전… 포로 1400명 연내 교환”'도 함께 다뤄졌습니다.",
+        "title": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
+        "body": "조선일보 등이 전한 사회·생활 흐름입니다. 부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6% 이어서 '“내년 1분기 낸드 가격 하락” 잇따르는 메모리 고점론', 'JK필름 퍼컬은 겨울..'국제시장2' 찬 바람 불면 터지는 '겨울 흥행''도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합)",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261230001851065"
+            "text": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/"
           },
           {
-            "text": "ミニスカのゴルフウエアで美脚…迫田さおりにファン「心臓止まるかと」",
+            "text": "“내년 1분기 낸드 가격 하락” 잇따르는 메모리 고점론",
             "source": "조선일보",
-            "url": "https://www.chosun.com/jp/sports-jp/2026/12/30/QE7ML7M4FNB5VHCEXPCRDZY2X4/"
+            "url": "https://www.chosun.com/economy/tech_it/2026/12/30/3YMVDOJ7H5FODFJQAECNHULWJU/"
           },
           {
-            "text": "트럼프 “러시아·우크라이나 새해 휴전… 포로 1400명 연내 교환”",
+            "text": "JK필름 퍼컬은 겨울..'국제시장2' 찬 바람 불면 터지는 '겨울 흥행' 공식 따를까",
             "source": "조선일보",
-            "url": "https://www.chosun.com/international/international_general/2026/12/30/GRTGIMTGMQ3GGODFGJTGKYZSGY/"
+            "url": "https://www.chosun.com/entertainments/movie/2026/12/30/MRRTONLFG4YWMYZXMU3WINTCHE/"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12245717"
           }
         ]
       },
@@ -161,37 +175,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부동산 손품노트]",
-        "body": "매일경제 부동산에서 '세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부동산 손품노트]' 글이 올라왔습니다. 연합뉴스 산업에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "중랑구 건영캐스빌 84.6475㎡ 10억 5천만원 거래…최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 부동산에서 '중랑구 건영캐스빌 84.6475㎡ 10억 5천만원 거래…최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부동산 손품노트]",
+            "text": "중랑구 건영캐스빌 84.6475㎡ 10억 5천만원 거래…최근 3년 신고가 [MAI부동산]",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12245370"
+            "url": "https://www.mk.co.kr/news/realestate/12245715"
           },
           {
-            "text": "주택임대인협회, '매입임대 양도세 특례 폐지'에 헌법소원 청구",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261228136700003"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "emoji": "🤖",
-        "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-        "body": "AI타임스에서 '트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구' 글이 올라왔습니다. 전자신문에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218988"
-          },
-          {
-            "text": "AI 해킹에 재평가받는 보안산업…“글로벌 도약 골든타임”",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261229000457"
+            "text": "중랑구 신내9진흥 49.82㎡ 6억원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/realestate/12245716"
           }
         ]
       }
@@ -200,74 +195,74 @@
     "past": []
   },
   "stats": {
-    "sources": 35,
+    "sources": 33,
     "collected": 112,
-    "live_sources": 25,
-    "skipped_sources": 1,
-    "elapsed_sec": 32.1
+    "live_sources": 23,
+    "skipped_sources": 3,
+    "elapsed_sec": 50.1
   },
   "ranks": [
     {
-      "k": "삼성전기",
-      "r": 520,
+      "k": "총학생회",
+      "r": 320,
       "url": "",
-      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEqyknFpkBgqxnzO7gJS2D43ilwX3Rjzc_HJKWeouJiSneK1dWClHGPxc8Af4",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV57AOg0amPrNR04b94j5Pom21k3R3f75UMEnTtiEPk_CFiMLeDA8oKQW_BfQ",
       "src": "Google Trends"
     },
     {
-      "k": "1원",
-      "r": 177,
+      "k": "AI",
+      "r": 249,
       "url": "",
-      "img": "",
+      "img": "https://img.yna.co.kr/photo/cms/2026/09/22/26/PCM20260922000126990_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "뉴스 모음",
-      "r": 177,
+      "k": "최근",
+      "r": 192,
       "url": "",
-      "img": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "뉴스&트렌드",
-      "r": 177,
+      "k": "3년",
+      "r": 192,
       "url": "",
-      "img": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "뉴스콘텐츠",
-      "r": 177,
+      "k": "MAI부동산",
+      "r": 192,
       "url": "",
-      "img": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "ai",
-      "r": 168,
+      "k": "거래",
+      "r": 177,
       "url": "",
-      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
-      "src": "Google Trends"
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
     },
     {
-      "k": "신년기획",
+      "k": "가장",
       "r": 163,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.72cc1360a7e9466a911f7040e2b52158_R.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20251117.046c29b319b24cf0acd767b0f217fe6b_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "서울",
+      "k": "중랑구",
       "r": 163,
       "url": "",
-      "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229174400003_01_i_P2.jpg",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "조희대",
+      "k": "이제",
       "r": 163,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122918980006500_P2.jpg",
+      "img": "https://pimg.mk.co.kr/news/cms/202612/29/news-p.v1.20261220.8e7e6d1f5cbf4670bde193156537a541_R.jpg",
       "src": "트렌드픽 수집"
     },
     {
