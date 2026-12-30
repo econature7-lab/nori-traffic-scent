@@ -1,13 +1,13 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2026-12-30T10:15:55+09:00",
+  "generated_at": "2026-12-30T16:19:25+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 112,
-    "label": "No.112 (12.30)",
+    "no": 113,
+    "label": "No.113 (12.30)",
     "date": "2026-12-30"
   },
   "schedule": {
@@ -20,234 +20,280 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "총학생회",
+      "keyword": "부모",
       "rise": 320,
       "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "AI",
-      "rise": 249,
-      "source": "트렌드픽 수집",
+      "keyword": "2026 mbc 방송연예대상",
+      "rise": 320,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "최근",
-      "rise": 192,
+      "keyword": "AI",
+      "rise": 235,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 4,
-      "keyword": "3년",
-      "rise": 192,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "MAI부동산",
-      "rise": 192,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "거래",
+      "keyword": "엔터프라이즈 IT",
       "rise": 177,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 7,
-      "keyword": "가장",
+      "rank": 5,
+      "keyword": "투입",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 8,
-      "keyword": "중랑구",
+      "rank": 6,
+      "keyword": "Love",
       "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
+      "keyword": "박건우",
+      "rise": 160,
+      "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 8,
+      "keyword": "달러",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 9,
-      "keyword": "이제",
-      "rise": 163,
+      "keyword": "코스피",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 10,
-      "keyword": "30대",
-      "rise": 163,
+      "keyword": "마감",
+      "rise": 148,
       "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.112",
+    "no": "No.113",
     "date": "2026-12-30",
     "label": "12.30",
-    "title": "가계 예대금리차 석 달 만에 다시 확대 외",
-    "lead": "2026-12-30 기준 기사 32건과 커뮤니티·영상·블로그 40건을 4개 분야로 나눴습니다. 가장 큰 흐름은 경제·증시, 그다음은 IT·AI입니다.",
-    "engine": "rule-based",
+    "title": "코스피 5100선 마감과 민관합작 AI 출범",
+    "lead": "오늘 트렌드픽은 올해 5,177로 마감한 코스피와 내년 출범을 앞둔 민관합작 프론티어AI 기업 소식을 중심으로 경제·증시와 IT·AI 분야의 주요 흐름을 짚어봅니다.",
+    "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 수집한 104건에서 가장 먼저 붙잡은 흐름은 경제·증시입니다. ‘가계 예대금리차 석 달 만에 다시 확대’ 소식이 이 분야의 머리를 열었습니다. IT·AI 쪽에서는 ‘안랩, 로봇 전용 보안 솔루션 출시’ 보도가 바로 뒤를 이었습니다. 부동산·정책에서는 ‘이 동네 집값 얼마야?…올해 가장 많이 본 곳은 강남구, 아파트…’ 소식이 세 번째 축으로 잡혔습니다. 출처 23곳에서 모은 기사 32건과 커뮤니티·영상·블로그 글을 같은 기준으로 묶었습니다.",
-      "경제·증시에서는 ‘가계 예대금리차 석 달 만에 다시 확대’ 소식이 가장 눈에 띄고, ‘[신년사] 송병준 벤처기업협회장 코스닥…’도 함께 올라왔습니다. IT·AI는 ‘안랩, 로봇 전용 보안 솔루션 출시’ 보도와 ‘호남 반도체산단 토지이용계획안 공개…생…’ 기사가 나란히 잡혔습니다. 부동산·정책 쪽은 ‘이 동네 집값 얼마야?…올해 가장 많이 본 곳…’ 소식이 중심이고, ‘중랑구 한양수자인사가정파크 74.93㎡…’도 같이 볼 만합니다. 사회·생활에서는 ‘부산 동서대, 학생 총회서 대법원장 탄핵 규탄…’를 비롯해 ‘내년 1분기 낸드 가격 하락 잇따르는…’까지 한 묶음으로 수집됐습니다. 오늘 급상승 키워드는 ‘총학생회’, ‘AI’, ‘최근’, ‘3년’, ‘MAI부동산’ 순으로 올라왔습니다. 기사 제목만으로는 잘 안 잡히는 관심이 여기 먼저 나타납니다.",
-      "영상은 ‘Love Options’ — 조회 1,356,379회로 가장 앞섰습니다. ‘베릴클럽 개장 [괴물컵]’도 함께 올라왔습니다. 앱·게임 순위는 앱스토어 1위 Meta Muse, 스팀 게임 1위 Counter-Strike 2로 집계됐습니다. 오늘 마감인 해커톤·공모전이 6건 있으니 지원을 준비 중이라면 일정부터 확인하세요."
+      "2026년 12월 30일 오늘의 트렌드픽 브리프입니다. 오늘 증시와 산업계에서는 코스피의 연말 마감 성적과 AI 분야의 대규모 투자 계획이 가장 눈에 띱니다. 9천 선을 기록했던 코스피는 5,177로 올해를 마감하며 연간 상승률 22.9%를 기록했으나, 최고점 대비 상승분의 상당 부분을 반납한 채 한 해를 마쳤습니다. 이와 동시에 과학기술계에서는 민관이 9조 원 이상을 투입해 세계 최상위 AI 개발을 추진하고 내년 초 프론티어AI 기업을 출범시키기로 해, 향후 속도감 있는 행보가 주목됩니다.",
+      "경제·증시 분야에서는 원/달러 환율이 달러 강세에 1,333원을 기록한 가운데 미국 FOMC 의사록에 대한 관심이 높습니다. IT·AI 분야에서는 배경훈 민관합작 프론티어AI 기업 출범 소식과 함께 과학기술 AI 얼라이언스에 230개 기관이 동참한 점을 먼저 살펴봐야 합니다. 부동산·정책 분야에서는 LH가 고양 창릉에 3기 신도시 최초로 지분적립형 분양주택 공급 모집공고를 낸 것과 강남 첫 재초환 고지서 발급 소식이 핵심입니다. 사회·생활 분야에서는 조작기소특검의 파견 요청과 대형견 싸움 말리기 관련 안전 주의 보도가 이어졌습니다.",
+      "오늘 챙겨볼 실용 포인트입니다. 급상승 키워드로 부모, 2026 mbc 방송연예대상, AI, 엔터프라이즈 IT, 투입, Love, 박건우, 달러가 올랐습니다. 유튜브 인기 영상으로는 BESTie의 Love Options와 넷플릭스 의원님이 보우하사 공식 예고편 등이 상위에 올랐습니다. 앱스토어 순위에서는 생산성 분야의 Meta Muse와 피클: 나만의 AI 에이전트, 소셜 네트워킹의 에브리타임이 상위권을 차지했습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "가계 예대금리차 석 달 만에 다시 확대",
-        "url": "https://www.mk.co.kr/news/economy/12245823",
-        "source": "매일경제"
+        "text": "'9천' 찍었던 코스피가 5,177로 올해를 마감하며 연간 상승률 22.9%를 기록했습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261230139800002",
+        "source": "연합뉴스 경제"
       },
       {
         "label": "IT·AI",
-        "text": "안랩, 로봇 전용 보안 솔루션 출시",
-        "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/",
-        "source": "조선일보"
+        "text": "민관 9조 원 이상을 투입하는 프론티어AI 기업이 내년에 출범하여 속도전에 돌입합니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261230120400017",
+        "source": "연합뉴스 산업"
       },
       {
         "label": "부동산·정책",
-        "text": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
-        "url": "https://www.mk.co.kr/news/realestate/12245812",
-        "source": "매일경제 부동산"
+        "text": "LH가 고양 창릉에 3기 신도시 최초로 지분적립형 분양주택을 공급하며 30일 모집공고를 냈습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20261230135300003",
+        "source": "연합뉴스 경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "가계 예대금리차 석 달 만에 다시 확대",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12245823"
+        "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230139800002"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "안랩, 로봇 전용 보안 솔루션 출시",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/"
+        "title": "과학기술 AI 얼라이언스에 230개 기관 동참",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261230000335"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12245812"
+        "title": "LH, 고양 창릉에 첫 지분적립형 분양주택 공급…30일 모집공고",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230135300003"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/"
+        "title": "인력 절반 채운 조작기소특검, 공소청·중수청 등에 재차 파견요청",
+        "source": "연합뉴스 정치",
+        "url": "https://www.yna.co.kr/view/AKR20261230140900004"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"",
-        "source": "연합뉴스 산업",
-        "url": "https://www.yna.co.kr/view/AKR20261230027900030"
+        "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230133751008"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "가계 예대금리차 석 달 만에 다시 확대",
-        "body": "경제·증시에서는 ‘가계 예대금리차 석 달 만에 다시 확대’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘[신년사] 송병준 벤처기업협회장 코스닥 제도 개선 끌어낼 것’, ‘[MK시그널] 전동공구 기업 스탠리 블랙 & 데커, 매수신호 발생’도 함께 올라왔습니다. 매일경제, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
+        "body": "올해 증시는 9천 선을 찍었던 코스피가 5,177로 마감하며 상승분의 80%를 반납했습니다. 원/달러 환율은 달러 강세 영향으로 1,333원을 기록하며 미국 FOMC 의사록을 주시하고 있습니다. 중기부는 4조 4천억 원 규모의 R&D 사업을 사업화 성과 중심으로 전면 개편합니다.",
         "points": [
           {
-            "text": "가계 예대금리차 석 달 만에 다시 확대",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12245823"
+            "text": "원/달러 환율 1,333원 동향 파악",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230139800002"
           },
           {
-            "text": "[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261230027900030"
+            "text": "코스피 연말 마감 지수와 등락 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230133751008"
           },
           {
-            "text": "[MK시그널] 전동공구 기업 스탠리 블랙 & 데커, 매수신호 발생",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/stock/12245822"
+            "text": "중기부 R&D 사업 개편 내용 점검",
+            "source": "연합뉴스 경제",
+            "url": ""
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "안랩, 로봇 전용 보안 솔루션 출시",
-        "body": "IT·AI에서는 ‘안랩, 로봇 전용 보안 솔루션 출시’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘호남 반도체산단 토지이용계획안 공개…생산시설 224만평’, ‘병무청, 내년 산업지원인력 6천300명 배정…AI·방산 분야 확대’도 함께 올라왔습니다. 조선일보, 연합뉴스 산업 등이 전한 소식입니다.",
+        "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범",
+        "body": "민관이 9조 원 이상을 투입해 세계 최상위 AI 개발에 나서는 프론티어AI 기업이 내년에 출범합니다. 과학기술 AI 얼라이언스에는 230개 기관이 동참해 연초부터 속도전을 예고했습니다. 또한 안랩은 로봇 전용 보안 솔루션을 출시하며 사이버 공격 차단에 나섰습니다.",
         "points": [
           {
-            "text": "안랩, 로봇 전용 보안 솔루션 출시",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/"
+            "text": "프론티어AI 기업 출범 일정 확인",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20261230120400017"
           },
           {
-            "text": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261230051400054"
+            "text": "과학기술 AI 얼라이언스 동참 현황",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20261230000335"
           },
           {
-            "text": "병무청, 내년 산업지원인력 6천300명 배정…AI·방산 분야 확대",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261230055900504"
+            "text": "안랩 ROS 전용 보안 솔루션 점검",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218998"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
-        "body": "부동산·정책에서는 ‘이 동네 집값 얼마야?…올해 가장 많이 본 곳은 강남구, 아파트는 이곳’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신…’, ‘서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최…’도 함께 올라왔습니다. 매일경제 부동산 등이 전한 소식입니다.",
+        "title": "LH, 고양 창릉에 첫 지분적립형 분양주택 공급…30일 모집공고(종합)",
+        "body": "LH는 고양 창릉에 3기 신도시 최초로 지분적립형 분양주택을 공급하며 30일 모집공고를 시작했습니다. 강남 지역은 첫 재초환 고지서 발급으로 인해 현금 마련 부담 등에 대한 목소리가 이어지고 있습니다. 정비사업장에서는 불법 선물 수수 등 244건의 위반 행위가 적발되었습니다.",
         "points": [
           {
-            "text": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12245812"
+            "text": "고양 창릉 지분적립형 주택 공고 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230135300003"
           },
           {
-            "text": "중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고가 [MAI부동산]",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12245714"
+            "text": "강남 재초환 고지서 관련 반응 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12246081"
           },
           {
-            "text": "서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최근 3년 신고가 [MA…",
+            "text": "정비사업장 적발 건수 및 내용 점검",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12245718"
+            "url": "https://www.mk.co.kr/news/realestate/12246002"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
-        "body": "사회·생활에서는 ‘부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%’ 보도가 가장 먼저 눈에 들어옵니다. 같은 분야에서 ‘내년 1분기 낸드 가격 하락 잇따르는 메모리 고점론’, ‘JK필름 퍼컬은 겨울..국제시장2 찬 바람 불면 터지는 겨울 흥행 공식…’도 함께 올라왔습니다. 조선일보 등이 전한 소식입니다.",
+        "title": "평균 40kg 대형견 싸움 말리다 “손 절단할 수도”…피투성이 충격",
+        "body": "사회·생활 분야에서는 대형견 싸움을 말리던 중 발생할 수 있는 심각한 부상 위험에 대한 보도가 주목받았습니다. 또한 인력 절반을 채운 조작기소특검이 공소청과 중수청 등에 재차 파견을 요청하며 수사 인력 확보에 나섰습니다.",
         "points": [
           {
-            "text": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
+            "text": "대형견 안전사고 예방 보도 확인",
             "source": "조선일보",
-            "url": "https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GA4TKOBTGNQTMZBWHA3WMNBQG4/"
           },
           {
-            "text": "“내년 1분기 낸드 가격 하락” 잇따르는 메모리 고점론",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/economy/tech_it/2026/12/30/3YMVDOJ7H5FODFJQAECNHULWJU/"
+            "text": "조작기소특검 파견 요청 현황 점검",
+            "source": "연합뉴스 정치",
+            "url": ""
           },
           {
-            "text": "JK필름 퍼컬은 겨울..'국제시장2' 찬 바람 불면 터지는 '겨울 흥행' 공식 따를까",
+            "text": "사회 분야 주요 이슈 및 동향 파악",
             "source": "조선일보",
-            "url": "https://www.chosun.com/entertainments/movie/2026/12/30/MRRTONLFG4YWMYZXMU3WINTCHE/"
+            "url": ""
+          }
+        ]
+      },
+      {
+        "key": "apptech",
+        "label": "앱·게임",
+        "title": "앱스토어 순위 및 유튜브 인기 동향",
+        "body": "앱스토어 생산성 부문에서는 Meta Muse와 피클: 나만의 AI 에이전트가 1위와 2위를 기록했습니다. 소셜 네트워킹 부문에는 에브리타임이 상위권에 올랐습니다. 유튜브 인기 영상으로는 BESTie의 Love Options와 넷플릭스 예고편 등이 주목을 받았습니다.",
+        "points": [
+          {
+            "text": "앱스토어 생산성 앱 순위 확인",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "소셜 네트워킹 및 쇼핑 앱 순위 점검",
+            "source": "앱스토어",
+            "url": ""
+          },
+          {
+            "text": "유튜브 인기 동향 파악",
+            "source": "유튜브",
+            "url": "https://www.youtube.com/watch?v=l6VyFlRh13A"
+          }
+        ]
+      },
+      {
+        "key": "comm",
+        "label": "커뮤니티",
+        "title": "커뮤니티 주요 인기글 및 관심사",
+        "body": "커뮤니티와 특화 채널에서는 수도권 인프라 집중과 주거 형태에 대한 논의가 활발합니다. 전세대출을 위한 혼인신고 관련 사연과 방송 프로그램 관련 화제성 글들이 네이트판과 더쿠 등에서 높은 관심을 받았습니다.",
+        "points": [
+          {
+            "text": "수도권 인프라 및 주거 관련 토론 확인",
+            "source": "네이트판",
+            "url": ""
+          },
+          {
+            "text": "결혼 및 전세대출 관련 사연 점검",
+            "source": "네이트판",
+            "url": ""
+          },
+          {
+            "text": "커뮤니티 급상승 화제글 확인",
+            "source": "더쿠",
+            "url": ""
           }
         ]
       }
@@ -256,109 +302,100 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 8,
+      "count": 9,
       "items": [
         {
-          "title": "안랩, 로봇 전용 보안 솔루션 출시",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/30/HE2DKNRSHBRTKMBSGMYDKMLCGQ/",
+          "title": "과학기술 AI 얼라이언스에 230개 기관 동참",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261230000335",
           "kind": "news",
-          "time": "4분 전",
+          "time": "19분 전",
           "hot": 80
         },
         {
-          "title": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
+          "title": "배경훈 \"민관합작 프론티어AI 기업 내년 출범…연초부터 속도전\"",
           "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261230051400054",
+          "url": "https://www.yna.co.kr/view/AKR20261230115000017",
           "kind": "news",
-          "time": "9분 전",
+          "time": "18분 전",
           "hot": 79
         },
         {
-          "title": "병무청, 내년 산업지원인력 6천300명 배정…AI·방산 분야 확대",
+          "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범",
           "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261230055900504",
+          "url": "https://www.yna.co.kr/view/AKR20261230120400017",
           "kind": "news",
-          "time": "10분 전",
+          "time": "19분 전",
           "hot": 78
         },
         {
-          "title": "미래 고객 Z세대 잡아라…LG전자, 대학생과 AI 예술 전시",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12245801",
+          "title": "보행자 감지하고 눈 치우는 AI 로봇…서울 강서구, 제설작업 시범 투입",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218993",
           "kind": "news",
-          "time": "15분 전",
+          "time": "22분 전",
           "hot": 77
         },
         {
-          "title": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
-          "source": "연합뉴스 경제",
-          "url": "https://www.yna.co.kr/view/AKR20261230045100003",
+          "title": "인권위 \"AI데이터센터 구축 부담, 주민·미래세대에 전가 안돼\"",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20261230132900004",
           "kind": "news",
-          "time": "15분 전",
-          "hot": 75
+          "time": "22분 전",
+          "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 9,
+      "count": 12,
       "items": [
         {
-          "title": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20261230051400054",
+          "title": "LH, 고양 창릉에 첫 지분적립형 분양주택 공급…30일 모집공고",
+          "source": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/view/AKR20261230135300003",
           "kind": "news",
-          "time": "9분 전",
-          "hot": 79
-        },
-        {
-          "title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12245812",
-          "kind": "news",
-          "time": "23분 전",
+          "time": "21분 전",
           "hot": 72
         },
         {
-          "title": "중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12245714",
+          "title": "“아파트값 30억 넘었다고 현금 2억 생기나”…강남 첫 재초환 고지서에 ‘부글’",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12246081",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "40분 전",
           "hot": 71
         },
         {
-          "title": "서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "title": "‘두산위브더제니스 부천’, 소사역 인근 입지·GTX 계획 기대 속 관심",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12245718",
+          "url": "https://www.mk.co.kr/news/realestate/12246050",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "55분 전",
           "hot": 70
         },
         {
-          "title": "강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산]",
+          "title": "중흥그룹, 정정길 중흥토건 총괄 부사장 선임",
           "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12245717",
+          "url": "https://www.mk.co.kr/news/realestate/12246046",
+          "kind": "news",
+          "time": "59분 전",
+          "hot": 69
+        },
+        {
+          "title": "“3기 신도시 최초”…LH, 고양창릉서 지분적립형 주택 공급",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/realestate/12246019",
           "kind": "news",
           "time": "1시간 전",
-          "hot": 69
+          "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제 부동산",
-          "url": "https://www.mk.co.kr/news/realestate/12245717",
-          "kind": "news",
-          "time": "1시간 전",
-          "hot": 69
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
