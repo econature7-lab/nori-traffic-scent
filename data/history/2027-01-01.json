@@ -1,58 +1,58 @@
 {
   "date": "2027-01-01",
   "issue": {
-    "no": 117,
-    "label": "No.117 (01.01)",
+    "no": 118,
+    "label": "No.118 (01.01)",
     "date": "2027-01-01"
   },
-  "generated_at": "2027-01-01T02:52:52+09:00",
+  "generated_at": "2027-01-01T10:17:03+09:00",
   "brief": {
-    "no": "No.117",
+    "no": "No.118",
     "date": "2027-01-01",
     "label": "01.01",
     "weekday": "금",
-    "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는  · 배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 A · 내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
-    "lead": "IT·AI에서는 '배경훈 부총리 “피지컬 AI 세계 1강 도전…올…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '내년 6.5만가구 갱신계약 만료…서울시 “전…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "작년 수출 1조1931억달러 역대 최대… 세계 4위 전망 · “스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21%  · “오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1",
+    "lead": "IT·AI에서는 '“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '“오늘부터 전세대출 꽉 막힌다”…서울 아파트…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261231082300030",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/10/PYH2026091017580001300_P2.jpg"
+        "title": "작년 수출 1조1931억달러 역대 최대… 세계 4위 전망",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/economy_general/2027/01/01/G5QTMYZSMY3WCYJRMFSTIODDGE/",
+        "img": "https://www.chosun.com/resizer/v2/GFSWEYRZMEZTEY3CMI3TMZRXME.jpg?auth=cbbdce522a53b9c803aeb1d3d56763965bcf9d89e77a41358700ff60579705cf&smart=true&width=5000&height=2078"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화”",
+        "title": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/it/12247121",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/31/rcv.YNA.20261223.PYH2026122310540001300_R.jpg"
+        "url": "https://www.mk.co.kr/news/business/12247644",
+        "img": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20270101.159653f30b92451fa2a25247698605bf_R.jpeg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/realestate/12247451",
-        "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.1f02404b200b49c4821d704780d8af0e_R.png"
+        "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12247626",
+        "img": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20261231.d10c5e143af54fa3a3c18258a1554371_R.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20270101004100527",
-        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+        "title": "양준혁 19세 연하 아내에 \"딸인 줄\"…24개월 딸엔 \"손녀?\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/2027/01/01/HZKMLTTY3FAFFK6DEBKLDTUWWA/",
+        "img": "https://www.chosun.com/resizer/v2/GVSTKZTEGZQTCMTGGQ4WGMJYMI.jpg?auth=2b8568c50f2c4350267188c319131dad2bb722cd9d738346ae9b3e6a9403379b&smart=true&width=481&height=395"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
+        "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261231108500530",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/24/PYH2026112407110001300_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20270101026600030",
+        "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/08/PYH2026090811610001300_P2.jpg"
       }
     ],
     "metrics": {
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-        "body": "연합뉴스 경제·연합뉴스 정치 등이 전한 경제·증시 흐름입니다. [신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\" 이어서 '[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"', '[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의 주도할 것\"'도 함께 다뤄졌습니다.",
+        "title": "작년 수출 1조1931억달러 역대 최대… 세계 4위 전망",
+        "body": "조선일보·연합뉴스 경제 등이 전한 경제·증시 흐름입니다. 작년 수출 1조1931억달러 역대 최대… 세계 4위 전망 이어서 '[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"', '올해 국제유가 82달러로 하락 전망…공급과잉 예고'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261231082300030"
+            "text": "작년 수출 1조1931억달러 역대 최대… 세계 4위 전망",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/economy/economy_general/2027/01/01/G5QTMYZSMY3WCYJRMFSTIODDGE/"
           },
           {
-            "text": "[신년사] 김영훈 \"정년 연장 미룰 수 없어…상생 고용방안 마련\"",
+            "text": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261231108500530"
+            "url": "https://www.yna.co.kr/view/AKR20270101026600030"
           },
           {
-            "text": "[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의 주도할 것\"",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20261231106200001"
+            "text": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20270101028100009"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화”",
-        "body": "매일경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. 배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화” 이어서 '오유경 식약처장 \"AI 모니터링 센터 구축해 부당광고 감시\"', '[신년사] 배경훈 \"한국, 세계적 AI 강국 확고히 자리매김하게 할 것\"'도 함께 다뤄졌습니다.",
+        "title": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
+        "body": "매일경제·연합뉴스 경제·연합뉴스 산업 등이 전한 IT·AI 흐름입니다. “스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯 이어서 '노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임', '산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본격화”",
+            "text": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12247121"
+            "url": "https://www.mk.co.kr/news/business/12247644"
           },
           {
-            "text": "오유경 식약처장 \"AI 모니터링 센터 구축해 부당광고 감시\"",
-            "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261231057200017"
+            "text": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20270101030600003"
           },
           {
-            "text": "[신년사] 배경훈 \"한국, 세계적 AI 강국 확고히 자리매김하게 할 것\"",
+            "text": "산업연구원장 \"올해 경제 3.5% 성장 전망, AI 회의론은 부담\"",
             "source": "연합뉴스 산업",
-            "url": "https://www.yna.co.kr/view/AKR20261231132400017"
+            "url": "https://www.yna.co.kr/view/AKR20261231140900003"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
-        "body": "매일경제 부동산·전자신문·연합뉴스 경제 등이 전한 부동산·정책 흐름입니다. 내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력” 이어서 ''구해줘 홈즈' 나와 얼굴 알리더니, 이걸 노렸나…“52억 전세사기 분통', '서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)'도 함께 다뤄졌습니다.",
+        "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+        "body": "매일경제·연합뉴스 경제·매일경제 부동산 등이 전한 부동산·정책 흐름입니다. “오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화 이어서 '[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"', '“일단 시작해” 하더니 문화청 하나 옮기고 끝 … 일본 부처 지방 이전의'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247451"
+            "text": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12247626"
           },
           {
-            "text": "'구해줘 홈즈' 나와 얼굴 알리더니, 이걸 노렸나…“52억 전세사기 분통”",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20261231000158"
-          },
-          {
-            "text": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+            "text": "[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261231082051003"
+            "url": "https://www.yna.co.kr/view/AKR20270101023300003"
+          },
+          {
+            "text": "“일단 시작해” 하더니 문화청 하나 옮기고 끝 … 일본 부처 지방 이전의 교훈",
+            "source": "매일경제 부동산",
+            "url": "https://www.mk.co.kr/news/world/12246972"
           }
         ]
       },
@@ -137,23 +137,23 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
-        "body": "연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 충남 천안에 대설주의보…천안·계룡에 한파주의보 유지 이어서 '[현장리포트] 유도훈 정관장 감독은 왜 쿼드러플 더블 앞둔 토마스를 조기', ''73승 2패' 안세영 독주 끝낼 기회 왔다? 中 벌써부터 기대 가득..'도 함께 다뤄졌습니다.",
+        "title": "양준혁 19세 연하 아내에 \"딸인 줄\"…24개월 딸엔 \"손녀?\"",
+        "body": "조선일보·연합뉴스 정치 등이 전한 사회·생활 흐름입니다. 양준혁 19세 연하 아내에 \"딸인 줄\"…24개월 딸엔 \"손녀?\" 이어서 '대상 둘이면 겸상 아닙니까, 19개 중 8개 쪼갠 KBS 연기대상[Oh!', '[신년사] 보훈장관 \"독립·호국·민주 아우르는 통합의 보훈 실현\"'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "충남 천안에 대설주의보…천안·계룡에 한파주의보 유지",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20270101004100527"
+            "text": "양준혁 19세 연하 아내에 \"딸인 줄\"…24개월 딸엔 \"손녀?\"",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/entertainments/2027/01/01/HZKMLTTY3FAFFK6DEBKLDTUWWA/"
           },
           {
-            "text": "[현장리포트] 유도훈 정관장 감독은 왜 쿼드러플 더블 앞둔 토마스를 조기 퇴근시켰을까?",
+            "text": "대상 둘이면 겸상 아닙니까, 19개 중 8개 쪼갠 KBS 연기대상[Oh!쎈 이슈]",
             "source": "조선일보",
-            "url": "https://www.chosun.com/sports/basketball/2027/01/01/MZRGINZUMY2WMZBWMM3TGMBQMY/"
+            "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MUZTAMJSGBSDONJYGNRTIZBQGE/"
           },
           {
-            "text": "'73승 2패' 안세영 독주 끝낼 기회 왔다? 中 벌써부터 기대 가득...20년 만의 '15점제' 전환에 \"",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/sports/sports_general/2027/01/01/MM3DEYZWGY3TCNZYGY2TQYRVMU/"
+            "text": "[신년사] 보훈장관 \"독립·호국·민주 아우르는 통합의 보훈 실현\"",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20270101031400504"
           }
         ]
       },
@@ -161,18 +161,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "LH \"6조 이익\"이라더니 , 감사원 \"4조 손실\"",
-        "body": "매일경제 부동산에서 'LH \"6조 이익\"이라더니 , 감사원 \"4조 손실\"' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표",
+        "body": "매일경제 부동산에서 '무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "LH \"6조 이익\"이라더니 , 감사원 \"4조 손실\"",
+            "text": "무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247189"
+            "url": "https://www.mk.co.kr/news/realestate/12246919"
           },
           {
-            "text": "김성은 대한주택건설협회 회장 “주택산업 정상화와 재도약 추진”",
+            "text": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
             "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247151"
+            "url": "https://www.mk.co.kr/news/realestate/12247451"
           }
         ]
       },
@@ -180,18 +180,18 @@
         "key": "ai",
         "label": "AI·부업",
         "emoji": "🤖",
-        "title": "AI에 업무 맡겨도 중요 결정은 사람이…카카오, AI 윤리 원칙 마련",
-        "body": "매일경제에서 'AI에 업무 맡겨도 중요 결정은 사람이…카카오, AI 윤리 원칙 마련' 글이 올라왔습니다. 연합뉴스 경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+        "body": "전자신문에서 '[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "AI에 업무 맡겨도 중요 결정은 사람이…카카오, AI 윤리 원칙 마련",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/it/12247484"
+            "text": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20270101000045"
           },
           {
-            "text": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261231162700530"
+            "text": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219084"
           }
         ]
       }
@@ -204,49 +204,63 @@
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 28.1
+    "elapsed_sec": 33.1
   },
   "ranks": [
     {
-      "k": "새해 첫날",
-      "r": 959,
-      "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI",
-      "src": "Google Trends"
-    },
-    {
       "k": "AI",
-      "r": 235,
+      "r": 249,
       "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/31/rcv.YNA.20261223.PYH2026122310540001300_R.jpg",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052607960001300_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "주가",
+      "k": "최대",
+      "r": 206,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GFSWEYRZMEZTEY3CMI3TMZRXME.jpg?auth=cbbdce522a53b9c803aeb1d3d56763965bcf9d89e77a41358700ff60579705cf&smart=true&width=5000&height=2078",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "용암",
       "r": 200,
       "url": "",
-      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4",
+      "img": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEag06nj8rw144B21kVPMpaYWc87kxEFx9JlZJ-i6iiO2rHyRrnn6IuscXf4s",
       "src": "Google Trends"
     },
     {
-      "k": "황정음",
-      "r": 200,
+      "k": "작년",
+      "r": 177,
       "url": "",
-      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
-      "src": "Google Trends"
+      "img": "https://www.chosun.com/resizer/v2/GFSWEYRZMEZTEY3CMI3TMZRXME.jpg?auth=cbbdce522a53b9c803aeb1d3d56763965bcf9d89e77a41358700ff60579705cf&smart=true&width=5000&height=2078",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "수출",
+      "r": 177,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GFSWEYRZMEZTEY3CMI3TMZRXME.jpg?auth=cbbdce522a53b9c803aeb1d3d56763965bcf9d89e77a41358700ff60579705cf&smart=true&width=5000&height=2078",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "역대",
+      "r": 163,
+      "url": "",
+      "img": "https://www.chosun.com/resizer/v2/GFSWEYRZMEZTEY3CMI3TMZRXME.jpg?auth=cbbdce522a53b9c803aeb1d3d56763965bcf9d89e77a41358700ff60579705cf&smart=true&width=5000&height=2078",
+      "src": "트렌드픽 수집"
     },
     {
       "k": "신년사",
-      "r": 177,
+      "r": 163,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/10/PYH2026091017580001300_P2.jpg",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2026/09/08/PYH2026090811610001300_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "대설주의보",
+      "k": "대상",
       "r": 163,
       "url": "",
-      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "img": "https://www.chosun.com/resizer/v2/GVTGEYJYGNQTCZLDHEZDANRSHA.jpg?auth=2067c8fbe0047ce3d6994536a51ffb0e3e90c501a0bde165be27e799f1ff2005&smart=true&width=650&height=493",
       "src": "트렌드픽 수집"
     },
     {
@@ -257,25 +271,11 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "이상미",
+      "k": "버스",
       "r": 160,
       "url": "",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0jdV9iZjWUaEXm-4He7b2nr1E645cWPQN9opKnOTIrqgBnB4uwB8lPNvCskk",
       "src": "Google Trends"
-    },
-    {
-      "k": "디스패치",
-      "r": 160,
-      "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
-      "src": "Google Trends"
-    },
-    {
-      "k": "배경훈",
-      "r": 148,
-      "url": "",
-      "img": "https://pimg.mk.co.kr/news/cms/202612/31/rcv.YNA.20261223.PYH2026122310540001300_R.jpg",
-      "src": "트렌드픽 수집"
     }
   ]
 }
