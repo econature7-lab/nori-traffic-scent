@@ -1,14 +1,14 @@
 {
   "schema": "trendpick/creators/1",
-  "generated_at": "2027-01-02T10:20:17+09:00",
+  "generated_at": "2027-01-03T01:54:29+09:00",
   "site": {
     "repo": "econature7-lab/nori-traffic-scent",
     "pages_url": "https://trend.everylab.kr/"
   },
   "issue": {
-    "no": 121,
-    "label": "No.121 (01.02)",
-    "date": "2027-01-02"
+    "no": 122,
+    "label": "No.122 (01.03)",
+    "date": "2027-01-03"
   },
   "schedule": {
     "timezone": "Asia/Seoul",
@@ -20,234 +20,234 @@
   "top10": [
     {
       "rank": 1,
-      "keyword": "최근",
-      "rise": 235,
-      "source": "트렌드픽 수집",
+      "keyword": "아스널 대 입스위치",
+      "rise": 240,
+      "source": "Google Trends",
       "url": ""
     },
     {
       "rank": 2,
-      "keyword": "3년",
-      "rise": 235,
+      "keyword": "AI",
+      "rise": 206,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
       "rank": 3,
-      "keyword": "MAI부동산",
-      "rise": 235,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 4,
-      "keyword": "동아일보",
-      "rise": 200,
-      "source": "Google Trends",
-      "url": ""
-    },
-    {
-      "rank": 5,
-      "keyword": "거래",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 6,
-      "keyword": "Special Post",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 7,
-      "keyword": "스타트업 가이드",
-      "rise": 177,
-      "source": "트렌드픽 수집",
-      "url": ""
-    },
-    {
-      "rank": 8,
-      "keyword": "스타트업",
+      "keyword": "새해",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 9,
+      "rank": 4,
+      "keyword": "지속",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 5,
+      "keyword": "거래",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 6,
+      "keyword": "게임",
+      "rise": 163,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 7,
       "keyword": "FMV",
       "rise": 163,
       "source": "트렌드픽 수집",
       "url": ""
     },
     {
-      "rank": 10,
-      "keyword": "우주소녀",
+      "rank": 8,
+      "keyword": "지성오",
       "rise": 160,
       "source": "Google Trends",
+      "url": ""
+    },
+    {
+      "rank": 9,
+      "keyword": "1등",
+      "rise": 148,
+      "source": "트렌드픽 수집",
+      "url": ""
+    },
+    {
+      "rank": 10,
+      "keyword": "국민",
+      "rise": 148,
+      "source": "트렌드픽 수집",
       "url": ""
     }
   ],
   "brief": {
-    "no": "No.121",
-    "date": "2027-01-02",
-    "label": "01.02",
-    "title": "미국 공습 여파와 서울 아파트 거래 신고가 흐름",
-    "lead": "오늘 트렌드픽은 미국의 이란 대규모 공습 재개에 따른 증시·유가 변동과 서울 주요 지역 아파트의 최근 3년 신고가 거래를 중심으로 살펴봅니다.",
+    "no": "No.122",
+    "date": "2027-01-03",
+    "label": "01.03",
+    "title": "대외적 정세 불안과 AI 기술 경쟁 심화가 맞물린 새해 첫 시장",
+    "lead": "미국의 이란 공격 재개와 중동 리스크가 국제 정세와 경제를 흔드는 가운데, AI와 반도체 분야에서는 새로운 기술 패권을 쥐기 위한 움직임이 가속화되고 있습니다. 부동산 시장에서는 대출 규제와 수도권 상승세가 엇갈리고 있습니다.",
     "engine": "gemini:gemini-2.5-flash",
     "paragraphs": [
-      "오늘 시장의 가장 큰 이슈는 미국이 이란을 대규모로 공습 재개하면서 월요일 유가 급등과 주가 급락이 예고된 경제 분야와, 서울 각 구에서 최근 3년 신고가 거래가 이어진 부동산 분야입니다. 매일경제 보도에 따르면 구로구, 영등포구, 강동구 등에서 신고가 거래가 확인되었으며, 이와 함께 오픈AI의 리만 가설 확장판 증명 주장과 클로드의 사용자 추적 구현 등 IT·AI 분야의 기술적 진전도 주목받고 있습니다.",
-      "경제·증시 분야에서는 미국 이란 공습 재개에 따른 유가 급등과 주가 급락 예고가 가장 먼저 눈에 띕니다. IT·AI 분야에서는 오픈AI가 리만 가설 확장판 증명 주장을 내놓고 MIT 교수 기계 검증을 통과한 소식을 살펴봐야 합니다. 부동산·정책 분야에서는 강서구 등촌동, 구로구 럭키, 영등포구 문래힐스테이트 등 서울 주요 아파트의 최근 3년 신고가 거래를 확인하는 것이 중요합니다. 사회·생활 분야에서는 용인시의 혼인지원금 100만 원 지급 및 임신지원금 확대 소식을 먼저 확인해야 합니다.",
-      "실용 포인트로는 앱스토어 생산성 부문 1위를 기록한 Meta Muse와 2위 피클: 나만의 AI 에이전트, 5위 Claude by Anthropic의 순위 변화가 있습니다. 또한 네이트판에 올라온 에스파 윈터의 2억 원 기부 소식과 삼성서울병원 환자행복기금 전달 소식을 함께 챙겨볼 수 있습니다."
+      "오늘 뉴스 화면에서는 글로벌 안보 위기와 첨단 기술 패권 경쟁, 그리고 국내 경제 및 부동산 시장의 변화가 동시에 부각되고 있습니다. 미국이 이란 공격을 재개하고 중동 지역의 긴장이 고조되면서 청와대와 안보실이 정세를 면밀히 주시하며 대책 마련에 나섰습니다. 이와 함께 IT 및 AI 부문에서는 이재용 삼성전자 회장이 신년 사장단 만찬을 열어 미래 전략을 논의했고, 일론 머스크가 이끄는 AI 데이터센터 콜로서스 2가 오픈AI와 메타를 추격하는 등 기술 주도권을 둘러싼 움직임이 활발하게 전개되고 있습니다.",
+      "경제·증시 분야에서는 외국인의 매도 폭탄과 코스피 하락세 속에서 새해 증시의 버팀목이 될 주체와 법인 대표들이 개정 세법에 따라 점검해야 할 사항들이 주목받고 있습니다. IT·AI 분야에서는 이재용 회장의 신년 사장단 만찬과 미래전략 논의를 통해 AI와 로봇 등 핵심 기술의 향방을 먼저 살펴봐야 합니다. 부동산·정책 분야에서는 대출 규제와 성과금 등 소득 증가에도 불구하고 주택담보대출 한도가 깎이는 새해 변수와 상급지 갈아타기의 어려움을 점검하는 것이 중요합니다. 사회·생활 분야에서는 미국의 이란 공격 재개와 표적 타격 등 중동발 안보 위기가 가져오는 파장을 주시해야 합니다.",
+      "오늘 트렌드픽에서 챙겨볼 실용 포인트로는 급상승 키워드로 떠오른 아스널 대 입ส위치, AI, 새해, 지속, 거래, 게임, FMV, 지성오 등이 있습니다. 유튜브 인기 영상으로는 사계비행, 도파민 MAX 산악회 빠칭코 대전, 인 유어 미래, 기네스북 라이즈 괴물컵, 강남의 눈의 꽃 커버 영상 등이 높은 조회수를 기록하고 있습니다. 앱스토어 생산성 및 엔터테인먼트 부문에서는 Meta Muse, 피클, 버드, NetShort, Claude, DramaWave 등이 상위권을 차지하고 있습니다."
     ],
     "highlights": [
       {
         "label": "경제·증시",
-        "text": "미국의 이란 대규모 공습 재개로 인해 월요일 유가 급등과 주가 급락이 예고되었습니다.",
-        "url": "https://www.mk.co.kr/news/economy/12247957",
-        "source": "매일경제"
-      },
-      {
-        "label": "부동산·정책",
-        "text": "강서구와 구로구, 영등포구 등 서울 주요 단지에서 최근 3년 신고가 거래가 이어졌습니다.",
-        "url": "https://www.mk.co.kr/news/realestate/12247950",
-        "source": "매일경제"
+        "text": "외국인의 232조 원 매도 폭탄을 버티다 무너진 코스피의 새해 증시 버팀목을 찾고 있습니다.",
+        "url": "https://www.etnews.com/20270102000041",
+        "source": "전자신문"
       },
       {
         "label": "IT·AI",
-        "text": "오픈AI가 리만 가설 확장판 증명을 주장하며 MIT 교수 기계 검증을 통과했습니다.",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
-        "source": "AI타임스"
+        "text": "이재용 회장이 신년 사장단 만찬을 열고 AI와 로봇 등 미래전략을 논의한 것으로 전해졌습니다.",
+        "url": "https://www.yna.co.kr/view/AKR20270102070500003",
+        "source": "연합뉴스 산업"
+      },
+      {
+        "label": "부동산·정책",
+        "text": "집값이 올라도 대출이 막히면서 상급지 갈아타기를 포기하는 사례가 나타나고 있습니다.",
+        "url": "https://www.mk.co.kr/news/realestate/12248065",
+        "source": "매일경제"
       }
     ],
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20261231085600017"
+        "title": "로또 1등 31억 당첨자 10명 중 9명이 자동선택…전국 명당 판매처 보니",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/society/12248076"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
-        "source": "AI타임스",
-        "url": "https://www.aitimes.com/news/articleView.html?idxno=219105"
+        "title": "이재용, 신년 사장단 만찬…AI·로봇 등 미래전략 논의한듯",
+        "source": "연합뉴스 산업",
+        "url": "https://www.yna.co.kr/view/AKR20270102070500003"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "title": "“상급지 갈아타기, 난 포기할란다”…집값 올라도 대출 막히자 ‘한숨’",
         "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/realestate/12247950"
+        "url": "https://www.mk.co.kr/news/economy/12248070"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대",
-        "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20261230037300061"
+        "title": "美국방장관 “협상 시대는 끝났다…우리는 폭탄으로 협상할 것”",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/international/international_general/2027/01/03/MUZWCZRVGRSTMMBUGQ3DCYZWMM/"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12247957"
+        "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20270102000041"
       }
     ],
     "sections": [
       {
         "key": "econ",
         "label": "경제·증시",
-        "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
-        "body": "미국의 이란 대규모 공습 재개 소식으로 인해 월요일 유가 급등과 주가 급락이 예고되었습니다. 또한 K바이오가 새해 JP모건 출격으로 글로벌 확장 승부수에 나섰으며, 코인 거래소는 거래와 상담이 멈추며 개점휴업 상태를 보이고 있습니다.",
+        "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
+        "body": "외국인의 대규모 매도 공세에 코스피가 하락 압박을 받는 가운데, 새해 증시를 떠받칠 새로운 투자 주체에 관심이 쏠리고 있습니다. 로또 1등 당첨자의 9할이 자동 선택을 이용한 것으로 나타났으며, 법인 대표들은 개정된 세법에 따른 1월 점검 사항을 확인해야 합니다.",
         "points": [
           {
-            "text": "미국 이란 공습에 따른 유가 및 주가 전망 확인",
+            "text": "외국인 매도세 속 코스피 영향 점검",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20270102000041"
+          },
+          {
+            "text": "법인 대표 개정 세법 점검 사항 확인",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261230062800980"
+          },
+          {
+            "text": "로또 1등 당첨자 당첨 방식 분포 확인",
             "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/economy/12247957"
-          },
-          {
-            "text": "K바이오의 JP모건 출격 관련 글로벌 확장 움직임",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20261231085600017"
-          },
-          {
-            "text": "개점휴업 상태인 코인 거래소의 거래 및 상담 중단",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20270101059600002"
+            "url": "https://www.mk.co.kr/news/society/12248076"
           }
         ]
       },
       {
         "key": "ai",
         "label": "IT·AI",
-        "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
-        "body": "오픈AI가 리만 가설 확장판을 증명했다고 주장하며 MIT 교수 기계 검증을 통과했습니다. 클로드는 최신 모델일수록 사용자 추적에 적극적인 모습을 보였고, 중국 연구진은 드론으로 영농형 태양광 입지를 분석해 일사량 예측 오차 4.28퍼센트를 기록했습니다.",
+        "title": "이재용, 신년 사장단 만찬…AI·로봇 등 미래전략 논의한듯",
+        "body": "이재용 회장이 신년 사장단 만찬을 통해 AI와 로봇 등 미래전략을 점검하며 기술 혁신을 모색하고 있습니다. 일론 머스크의 그록 정책 변화와 세계 최대 AI 데이터센터 콜로서스 2의 등장 등 글로벌 AI 진영의 경쟁도 치열해지고 있습니다.",
         "points": [
           {
-            "text": "오픈AI의 리만 가설 확장판 증명 및 기계 검증 결과",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=219109"
+            "text": "삼성전자 신년 사장단 만찬 AI 전략 파악",
+            "source": "연합뉴스 산업",
+            "url": "https://www.yna.co.kr/view/AKR20270102070500003"
           },
           {
-            "text": "클로드 최신 모델의 사용자 추적 구현 여부",
+            "text": "머스크의 콜로서스 2 데이터센터 현황 확인",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=219112"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219117"
           },
           {
-            "text": "중국 연구진의 드론 활용 영농형 태양광 입지 분석",
+            "text": "소비자용 SSD 및 부품 가격 전망 확인",
             "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=219074"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219115"
           }
         ]
       },
       {
         "key": "estate",
         "label": "부동산·정책",
-        "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가",
-        "body": "서울 주요 지역에서 최근 3년 신고가 거래가 잇따라 보고되었습니다. 강서구 등촌동 우성을 비롯해 구로구 럭키, 신도림태영타운, 영등포구 문래힐스테이트 등에서 신고가 계약이 체결되었습니다.",
+        "title": "“상급지 갈아타기, 난 포기할란다”…집값 올라도 대출 막히자 ‘한숨’",
+        "body": "집값 상승세에도 불구하고 대출 규제가 강화되면서 수도권 상급지로의 이동이 어려워지고 있습니다. 강서구와 구로구 등 일부 지역에서는 신고가 거래가 발생했으나 주택담보대출 한도를 깎는 새해 변수가 갈아타기의 걸림돌이 되고 있습니다.",
         "points": [
           {
-            "text": "강서구 등촌동 우성 전용면적 66.9제곱미터 거래가",
+            "text": "수도권 및 동탄 지역 아파트값 상승률 확인",
             "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12248065"
+          },
+          {
+            "text": "주택담보대출 한도 제한 변수 점검",
+            "source": "전자신문",
+            "url": "https://www.etnews.com/20270102000030"
+          },
+          {
+            "text": "강서구 및 구로구 신고가 거래 내역 확인",
+            "source": "매일경제 부동산",
             "url": "https://www.mk.co.kr/news/realestate/12247950"
-          },
-          {
-            "text": "구로구 럭키 및 신도림태영타운 신고가 거래 가격",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12247951"
-          },
-          {
-            "text": "영등포구 문래힐스테이트 대형 면적 신고가 기록",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/realestate/12247953"
           }
         ]
       },
       {
         "key": "social",
         "label": "사회·생활",
-        "title": "용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대",
-        "body": "용인시가 올해부터 혼인지원금 100만 원을 지급하고 임신지원금을 확대한다고 밝혔습니다. 한편 인천 백령도와 대청도에 내려졌던 대설주의보는 해제되었습니다.",
+        "title": "공중엔 B-1·해상엔 항모 2척…“이란 표적 1000개 이상타격”",
+        "body": "미국의 이란 공격 재개와 함께 국방장관의 강경 발언이 이어지며 중동 정세가 극도로 악화하고 있습니다. 이에 따라 국내 정부 부처와 안보실도 국민과 기업 보호를 위한 조치를 지속하며 상황을 예의주시하고 있습니다.",
         "points": [
           {
-            "text": "용인시 혼인지원금 100만 원 지급 및 임신지원금 확대",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20261230037300061"
+            "text": "미국의 이란 표적 타격 및 군사 움직임 확인",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/world/12248078"
           },
           {
-            "text": "인천 백령도 및 대청도 대설주의보 해제 상황",
-            "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20270102028800527"
+            "text": "정부 및 안보실의 국민·기업 보호 조치 파악",
+            "source": "연합뉴스 정치",
+            "url": "https://www.yna.co.kr/view/AKR20270102065500001"
           },
           {
-            "text": "에스파 윈터 생일 맞이 2억 원 기부 소식",
-            "source": "네이트판",
-            "url": "https://pann.nate.com/talk/375806714"
+            "text": "미 국방장관 협상 관련 발언 내용 확인",
+            "source": "조선일보",
+            "url": "https://www.chosun.com/international/international_general/2027/01/03/MUZWCZRVGRSTMMBUGQ3DCYZWMM/"
           }
         ]
       }
@@ -256,109 +256,100 @@
   "topics": {
     "ai": {
       "label": "AI·부업",
-      "count": 8,
+      "count": 10,
       "items": [
         {
-          "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+          "title": "이재용, 신년 사장단 만찬…AI·로봇 등 미래전략 논의한듯",
+          "source": "연합뉴스 산업",
+          "url": "https://www.yna.co.kr/view/AKR20270102070500003",
           "kind": "news",
-          "time": "6분 전",
+          "time": "4시간 전",
           "hot": 80
         },
         {
-          "title": "[AI카툰] Bob, Senior IT guy",
+          "title": "머스크 \"그록으로 경쟁 AI 개발 허용\"...증류는 금지",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
           "kind": "news",
-          "time": "19분 전",
+          "time": "6시간 전",
           "hot": 79
         },
         {
-          "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+          "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219118",
           "kind": "news",
-          "time": "31분 전",
+          "time": "6시간 전",
           "hot": 78
         },
         {
-          "title": "[신년사] SK 곽노정 CEO \"AI가 세상 바꾸는 속도보다 더 빨리 변해야\"",
-          "source": "연합뉴스 산업",
-          "url": "https://www.yna.co.kr/view/AKR20270102022600003",
+          "title": "\"AI 시대 유토피아와 디스토피아 가르는 것은 부의 분배\"",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219120",
           "kind": "news",
-          "time": "57분 전",
+          "time": "6시간 전",
           "hot": 77
         },
         {
-          "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+          "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
           "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219119",
           "kind": "news",
-          "time": "1시간 전",
+          "time": "7시간 전",
           "hot": 76
         }
       ]
     },
     "estate": {
       "label": "부동산·경매",
-      "count": 8,
+      "count": 9,
       "items": [
         {
-          "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "title": "“상급지 갈아타기, 난 포기할란다”…집값 올라도 대출 막히자 ‘한숨’",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12247950",
+          "url": "https://www.mk.co.kr/news/economy/12248070",
           "kind": "news",
-          "time": "40분 전",
+          "time": "3시간 전",
           "hot": 72
         },
         {
-          "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "title": "지난해 수도권 아파트값 상승률 톱10 중 9곳이 경기…동탄 25% ‘껑충’",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12247951",
+          "url": "https://www.mk.co.kr/news/realestate/12248065",
           "kind": "news",
-          "time": "40분 전",
+          "time": "4시간 전",
           "hot": 71
         },
         {
-          "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12247952",
+          "title": "영천 주택 아궁이서 난 불 산불로 번져…2시간여만에 모두 진화",
+          "source": "연합뉴스 사회",
+          "url": "https://www.yna.co.kr/view/AKR20270102069700053",
           "kind": "news",
-          "time": "40분 전",
+          "time": "5시간 전",
           "hot": 70
         },
         {
-          "title": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12247953",
+          "title": "중국 헝다 부동산 결국 파산…갚을 돈 240조, 현금성 자산은 고작 761억뿐",
+          "source": "매일경제 부동산",
+          "url": "https://www.mk.co.kr/news/world/12248039",
           "kind": "news",
-          "time": "40분 전",
+          "time": "7시간 전",
           "hot": 69
         },
         {
-          "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12247954",
+          "title": "돈은 더 벌었는데 주담대 한도가…연봉·성과금 1억에도 대출 깎는 새해 변수?",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20270102000030",
           "kind": "news",
-          "time": "40분 전",
+          "time": "9시간 전",
           "hot": 68
         }
       ]
     },
     "mom": {
       "label": "맘카페·육아",
-      "count": 1,
-      "items": [
-        {
-          "title": "전 결혼한지는 올해로 10년 됐고... 초등학생 아이 하나 키우고 있어요.재작년에 남편이 다른 여...",
-          "source": "네이트판",
-          "url": "https://pann.nate.com/talk/375807211",
-          "kind": "post",
-          "time": "최근",
-          "hot": 63
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     "apptech": {
       "label": "앱테크·핫딜",
@@ -370,43 +361,43 @@
       "count": 12,
       "items": [
         {
-          "title": "절대군림",
+          "title": "육아일기",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=832677",
+          "url": "https://comic.naver.com/webtoon/list?titleId=812354",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "마도전생기",
+          "title": "별이삼샵",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=807777",
+          "url": "https://comic.naver.com/webtoon/list?titleId=737628",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "킬러 배드로",
+          "title": "권왕환생",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=816798",
+          "url": "https://comic.naver.com/webtoon/list?titleId=839568",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "대기업 탈출일지",
+          "title": "천화서고 대공자",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=855719",
+          "url": "https://comic.naver.com/webtoon/list?titleId=805193",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         },
         {
-          "title": "나태 공자, 노력 천재 되다",
+          "title": "프롤로그에서 30년이 흘렀다",
           "source": "네이버웹툰",
-          "url": "https://comic.naver.com/webtoon/list?titleId=772853",
+          "url": "https://comic.naver.com/webtoon/list?titleId=852765",
           "kind": "webtoon",
-          "time": "토요일",
+          "time": "일요일",
           "hot": 86
         }
       ]
