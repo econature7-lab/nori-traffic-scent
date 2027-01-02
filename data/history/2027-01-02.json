@@ -1,62 +1,62 @@
 {
   "date": "2027-01-02",
   "issue": {
-    "no": 120,
-    "label": "No.120 (01.02)",
+    "no": 121,
+    "label": "No.121 (01.02)",
     "date": "2027-01-02"
   },
-  "generated_at": "2027-01-02T03:10:27+09:00",
+  "generated_at": "2027-01-02T10:20:17+09:00",
   "brief": {
-    "no": "No.120",
+    "no": "No.121",
     "date": "2027-01-02",
     "label": "01.02",
     "weekday": "토",
-    "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상 · 김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\" · ‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 ",
-    "lead": "IT·AI에서는 '김민석, AI에 탄핵 질문…주진우 \"논리 없는 …' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '‘스타일난다 신화’ 김소희, 이번엔 성수동 …' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 6개 이슈를 골랐습니다.",
+    "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장  · 미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\" · 강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 ",
+    "lead": "IT·AI에서는 '미 민주당 차기 하원의장 \"첨단 AI 개발 일시…' 흐름이 이어졌습니다. 부동산·정책 쪽에서도 '강서구 등촌동 우성 66.9㎡ 8억 6300…' 소식이 눈에 띕니다. 오늘 수집한 104건에서 경제·증시·IT·AI·부동산·정책·사회·생활 분야 7개 이슈를 골랐습니다.",
     "picks": [
       {
         "rank": 1,
         "label": "경제·증시",
-        "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+        "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
         "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112205630001300_P2.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261231085600017",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231085600017_02_i_P2.jpg"
       },
       {
         "rank": 2,
         "label": "IT·AI",
-        "title": "김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\"",
-        "source": "연합뉴스 정치",
-        "url": "https://www.yna.co.kr/view/AKR20270101065400001",
-        "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/05/PYH2026110513940001300_P2.jpg"
+        "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+        "img": "https://cdn.aitimes.com/news/photo/202701/219105_223965_2457.jpg"
       },
       {
         "rank": 3,
         "label": "부동산·정책",
-        "title": "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려",
-        "source": "매일경제 부동산",
-        "url": "https://www.mk.co.kr/news/business/12247869",
-        "img": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20270101.1f7ca0a81ecd46f580ad754c22ce93f9_R.png"
+        "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/realestate/12247950",
+        "img": "https://static.mk.co.kr/facebook_mknews.jpg"
       },
       {
         "rank": 4,
         "label": "사회·생활",
-        "title": "경북 울릉도·독도에 대설주의보",
+        "title": "용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대",
         "source": "연합뉴스 사회",
-        "url": "https://www.yna.co.kr/view/AKR20270102002900527",
-        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+        "url": "https://www.yna.co.kr/view/AKR20261230037300061",
+        "img": "https://img.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230037300061_01_i_P2.jpg"
       },
       {
         "rank": 5,
         "label": "경제·증시",
-        "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
-        "source": "연합뉴스 경제",
-        "url": "https://www.yna.co.kr/view/AKR20270101062200002",
-        "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg"
+        "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12247957",
+        "img": "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20270102.bed62534cf7e40cd84efb72c7065ea61_R.jpg"
       }
     ],
     "metrics": {
-      "topics": 6,
+      "topics": 7,
       "news": 32,
       "items": 104
     },
@@ -65,23 +65,23 @@
         "key": "경제·증시",
         "label": "경제·증시",
         "emoji": "📰",
-        "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-        "body": "연합뉴스 경제·연합뉴스 정치 등이 전한 경제·증시 흐름입니다. 테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상 이어서 '[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상', '文, 김민석에 \"당내 분란에 경제 성과 묻혀 안타깝다…단결해야\"'도 함께 다뤄졌습니다.",
+        "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
+        "body": "연합뉴스 경제·매일경제 등이 전한 경제·증시 흐름입니다. [바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수 이어서 '미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고', ''나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+            "text": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
             "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20270101065500003"
+            "url": "https://www.yna.co.kr/view/AKR20261231085600017"
           },
           {
-            "text": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
-            "source": "연합뉴스 경제",
-            "url": "https://www.yna.co.kr/view/AKR20270101062200002"
+            "text": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/economy/12247957"
           },
           {
-            "text": "文, 김민석에 \"당내 분란에 경제 성과 묻혀 안타깝다…단결해야\"",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20270101055800001"
+            "text": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+            "source": "연합뉴스 경제",
+            "url": "https://www.yna.co.kr/view/AKR20261231130200004"
           }
         ]
       },
@@ -89,23 +89,23 @@
         "key": "IT·AI",
         "label": "IT·AI",
         "emoji": "📰",
-        "title": "김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\"",
-        "body": "연합뉴스 정치·매일경제·전자신문 등이 전한 IT·AI 흐름입니다. 김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\" 이어서 '“586 운동권의 비참한 말로”…주진우, AI에 ‘曺 탄핵논리’ 물은 김', '테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개'도 함께 다뤄졌습니다.",
+        "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+        "body": "AI타임스 등이 전한 IT·AI 흐름입니다. 미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\" 이어서 '[AI카툰] Bob, Senior IT guy', '클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\"",
-            "source": "연합뉴스 정치",
-            "url": "https://www.yna.co.kr/view/AKR20270101065400001"
+            "text": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219105"
           },
           {
-            "text": "“586 운동권의 비참한 말로”…주진우, AI에 ‘曺 탄핵논리’ 물은 김민석 맹공",
-            "source": "매일경제",
-            "url": "https://www.mk.co.kr/news/politics/12247888"
+            "text": "[AI카툰] Bob, Senior IT guy",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219094"
           },
           {
-            "text": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
-            "source": "전자신문",
-            "url": "https://www.etnews.com/20270101000106"
+            "text": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+            "source": "AI타임스",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219112"
           }
         ]
       },
@@ -113,23 +113,23 @@
         "key": "부동산·정책",
         "label": "부동산·정책",
         "emoji": "📰",
-        "title": "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려",
-        "body": "매일경제 부동산 등이 전한 부동산·정책 흐름입니다. ‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려 이어서 '[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란', '[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청'도 함께 다뤄졌습니다.",
+        "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제 등이 전한 부동산·정책 흐름입니다. 강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산] 이어서 '구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부', '구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 ['도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/business/12247869"
+            "text": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12247950"
           },
           {
-            "text": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247860"
+            "text": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12247951"
           },
           {
-            "text": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247857"
+            "text": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12247952"
           }
         ]
       },
@@ -137,23 +137,37 @@
         "key": "사회·생활",
         "label": "사회·생활",
         "emoji": "📰",
-        "title": "경북 울릉도·독도에 대설주의보",
-        "body": "연합뉴스 사회·조선일보 등이 전한 사회·생활 흐름입니다. 경북 울릉도·독도에 대설주의보 이어서 '미야자키 하야오의 숲… 원시 자연과 미식의 천국', '“이 꽃 이름이 뭐죠?” 하루 질문 100건 쏟아진 ‘국민꽃’ 1위는'도 함께 다뤄졌습니다.",
+        "title": "용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대",
+        "body": "연합뉴스 사회 등이 전한 사회·생활 흐름입니다. 용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대 이어서 '인천 백령도.대청도에 대설주의보 해제', '공주 등 충남 4곳 한파주의보…천안·계룡에 한파주의보 유지'도 함께 다뤄졌습니다.",
         "points": [
           {
-            "text": "경북 울릉도·독도에 대설주의보",
+            "text": "용인시, 올해부터 혼인지원금 100만원 지급…임신지원금도 확대",
             "source": "연합뉴스 사회",
-            "url": "https://www.yna.co.kr/view/AKR20270102002900527"
+            "url": "https://www.yna.co.kr/view/AKR20261230037300061"
           },
           {
-            "text": "미야자키 하야오의 숲… 원시 자연과 미식의 천국",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/culture-life/2027/01/02/A53J246N55BX5BQE4OQXWXSIZU/"
+            "text": "인천 백령도.대청도에 대설주의보 해제",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20270102028800527"
           },
           {
-            "text": "“이 꽃 이름이 뭐죠?” 하루 질문 100건 쏟아진 ‘국민꽃’ 1위는",
-            "source": "조선일보",
-            "url": "https://www.chosun.com/culture-life/culture_general/2027/01/02/Z2QSCZLXEZE6LPZVIYNN3HJFFQ/"
+            "text": "공주 등 충남 4곳 한파주의보…천안·계룡에 한파주의보 유지",
+            "source": "연합뉴스 사회",
+            "url": "https://www.yna.co.kr/view/AKR20270102028700527"
+          }
+        ]
+      },
+      {
+        "key": "mom",
+        "label": "맘카페·육아",
+        "emoji": "🌿",
+        "title": "전 결혼한지는 올해로 10년 됐고... 초등학생 아이 하나 키우고 있어요.재작년에 남편이 다른 여...",
+        "body": "네이트판에서 '전 결혼한지는 올해로 10년 됐고... 초등학생 아이 하나 키우고 있어요.재작년에 남편이 다른 여..' 글이 올라왔습니다.",
+        "points": [
+          {
+            "text": "전 결혼한지는 올해로 10년 됐고... 초등학생 아이 하나 키우고 있어요.재작년에 남편이 다른 여...",
+            "source": "네이트판",
+            "url": "https://pann.nate.com/talk/375807211"
           }
         ]
       },
@@ -161,37 +175,18 @@
         "key": "estate",
         "label": "부동산·경매",
         "emoji": "🏢",
-        "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
-        "body": "매일경제 부동산에서 '천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요' 글이 올라왔습니다. 매일경제 부동산에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
+        "title": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "body": "매일경제에서 '영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]' 글이 올라왔습니다. 매일경제에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
         "points": [
           {
-            "text": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247843"
+            "text": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12247953"
           },
           {
-            "text": "“빌라 공실, 외국인이 효자?”…마포·신촌 단기임대 몸값 들썩",
-            "source": "매일경제 부동산",
-            "url": "https://www.mk.co.kr/news/realestate/12247698"
-          }
-        ]
-      },
-      {
-        "key": "ai",
-        "label": "AI·부업",
-        "emoji": "🤖",
-        "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
-        "body": "AI타임스에서 '[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제' 글이 올라왔습니다. AI타임스에서도 비슷한 흐름의 글이 함께 수집됐습니다.",
-        "points": [
-          {
-            "text": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=219099"
-          },
-          {
-            "text": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
-            "source": "AI타임스",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=219103"
+            "text": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
+            "source": "매일경제",
+            "url": "https://www.mk.co.kr/news/realestate/12247954"
           }
         ]
       }
@@ -200,32 +195,46 @@
     "past": []
   },
   "stats": {
-    "sources": 34,
+    "sources": 32,
     "collected": 112,
     "live_sources": 25,
     "skipped_sources": 1,
-    "elapsed_sec": 27.5
+    "elapsed_sec": 33.9
   },
   "ranks": [
     {
-      "k": "임세령",
-      "r": 200,
+      "k": "최근",
+      "r": 235,
       "url": "",
-      "img": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKP5fjp23OHOqhzeW_uBg5UjllbWLn45qwPvvCpt7eC0M69kTAGdOPu0t1F3s",
-      "src": "Google Trends"
-    },
-    {
-      "k": "대설주의보",
-      "r": 192,
-      "url": "",
-      "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
       "src": "트렌드픽 수집"
     },
     {
-      "k": "AI",
+      "k": "3년",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "MAI부동산",
+      "r": 235,
+      "url": "",
+      "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+      "src": "트렌드픽 수집"
+    },
+    {
+      "k": "동아일보",
+      "r": 200,
+      "url": "",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKdqdxsWstEpZEdcP4iRrRSoLCZkv_Gi8fx8VoMS6f0r3sILgmJyxYPepvBtw",
+      "src": "Google Trends"
+    },
+    {
+      "k": "거래",
       "r": 177,
       "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/05/PYH2026110513940001300_P2.jpg",
+      "img": "https://img.yna.co.kr/photo/yna/YH/2025/12/15/PYH2025121508410001300_P2.jpg",
       "src": "트렌드픽 수집"
     },
     {
@@ -243,6 +252,13 @@
       "src": "트렌드픽 수집"
     },
     {
+      "k": "스타트업",
+      "r": 163,
+      "url": "",
+      "img": "https://www.venturesquare.net/wp-content/uploads/2026/12/01_딥테크_지분투자형_RD-789x444.png",
+      "src": "트렌드픽 수집"
+    },
+    {
       "k": "FMV",
       "r": 163,
       "url": "",
@@ -250,32 +266,11 @@
       "src": "트렌드픽 수집"
     },
     {
-      "k": "엄지성",
+      "k": "우주소녀",
       "r": 160,
       "url": "",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkTi5bxZcdLEoh2polab72AAQphhPFnT8l8oXFZ9j9IusRJeZF7-pLEpGuEXA",
+      "img": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwIasMBvrG7PFa5IX37sJ-tPGaNInNsJ5UlEOgj8_K1ZRhPsN_pC-Yn5oefEM",
       "src": "Google Trends"
-    },
-    {
-      "k": "테슬라",
-      "r": 148,
-      "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112205630001300_P2.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "가격",
-      "r": 148,
-      "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112205630001300_P2.jpg",
-      "src": "트렌드픽 수집"
-    },
-    {
-      "k": "수출",
-      "r": 148,
-      "url": "",
-      "img": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111350001300_P2.jpg",
-      "src": "트렌드픽 수집"
     }
   ]
 }
